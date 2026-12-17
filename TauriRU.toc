@@ -31,6 +31,7 @@ data/part23.lua
 data/books.lua
 data/broadcast.lua
 data/chat.lua
+data/gameobjects.lua
 data/gossip.lua
 data/npc_text.lua
 data/quests.lua

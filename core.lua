@@ -197,13 +197,15 @@ function ns.Translate(text)
 end
 
 -- Обход видимых элементов интерфейса: всё, что совпало со словарём, показываем по-русски.
+-- Возвращает true, если текст в этой ветке изменился.
 local function walk(region, depth)
-  if not region or depth > 14 then return end
+  if not region or depth > 14 then return false end
   -- pcall: у защищённых рамок (нитры, юнитфреймы) клиент отвечает ошибкой
   -- "Attempt to access forbidden object from code tainted by an AddOn".
   local seen, shown = pcall(region.IsShown, region)
-  if not seen or not shown then return end
+  if not seen or not shown then return false end
 
+  local changed = false
   local objType = region.GetObjectType and region:GetObjectType()
 
   -- Поля ввода чата и макросов не трогаем: иначе ломаются команды.
@@ -213,25 +215,27 @@ local function walk(region, depth)
     local txt = region.GetText and region:GetText()
     if txt and #txt > 40 and not (nm and (nm:find("Chat") or nm:find("Macro") or nm:find("Search"))) then
       local ru = ns.Translate(txt)
-      if ru then region:SetText(ru) end
+      if ru then region:SetText(ru); changed = true end
     end
-    return
+    return changed
   end
   local name = region.GetName and region:GetName()
-  if name and name:find("EditBox") then return end
+  if name and name:find("EditBox") then return false end
 
   -- Книги и таблички рисует SimpleHTML: он разбирает HTML на части и держит текст сам.
   if objType == "SimpleHTML" then
     local txt = region.GetText and region:GetText()
     if txt then
       local ru = ns.Translate(txt)
-      if ru then region:SetText(ru) end
+      if ru then region:SetText(ru); changed = true end
     end
     if region.GetRegions then
       local parts = { region:GetRegions() }
-      for i = 1, #parts do walk(parts[i], depth + 1) end
+      for i = 1, #parts do
+        if walk(parts[i], depth + 1) then changed = true end
+      end
     end
-    return
+    return changed
   end
 
   -- Обёрнутые Hyperlinks внутри SimpleHTML приходят кусками — ищем перевод по обрезке.
@@ -239,17 +243,22 @@ local function walk(region, depth)
     local txt = region.GetText and region:GetText()
     if txt then
       local ru = ns.Translate(txt)
-      if ru then region:SetText(ru) end
+      if ru then region:SetText(ru); changed = true end
     end
-    return
+    return changed
   end
 
   if region.GetChildren then
     local kids = { region:GetChildren() }
-    for i = 1, #kids do walk(kids[i], depth + 1) end
+    for i = 1, #kids do
+      if walk(kids[i], depth + 1) then changed = true end
+    end
     local regions = { region:GetRegions() }
-    for i = 1, #regions do walk(regions[i], depth + 1) end
+    for i = 1, #regions do
+      if walk(regions[i], depth + 1) then changed = true end
+    end
   end
+  return changed
 end
 ns.walk = walk
 
@@ -260,12 +269,186 @@ local ROOTS = {
   "ShoppingTooltip1", "ShoppingTooltip2", "FriendsTooltip",
   "QuestFrame", "QuestLogPopupDetailFrame", "QuestLogDetailFrame",
   "GossipFrame", "ItemTextFrame", "QuestChoiceFrame", "MailFrame",
+  "TalkingHeadFrame",
 }
 
+local TOOLTIP_ROOTS = {
+  "GameTooltip", "ItemRefTooltip", "ItemRefShoppingTooltip1", "ItemRefShoppingTooltip2",
+  "ShoppingTooltip1", "ShoppingTooltip2", "FriendsTooltip",
+}
+local TOOLTIP_SET = {}
+for i = 1, #TOOLTIP_ROOTS do TOOLTIP_SET[TOOLTIP_ROOTS[i]] = true end
+
+-- После замены текста подсказка не знает о новом размере: Show() пересчитывает ширину и высоту.
+local function ResizeTooltip(frame)
+  if not frame or ns.tooltipBusy then return end
+  ns.tooltipBusy = true
+  if frame.IsShown and frame:IsShown() then pcall(frame.Show, frame) end
+  ns.tooltipBusy = false
+end
+
+local tooltipPending = {}
+local tooltipHidden = {}
+
+-- Прячем содержимое подсказки (текст и фон), не трогая alpha самой рамки:
+-- DragonUI при alpha < 1 сразу вызывает GameTooltip:Hide() и подсказка пропадает.
+local function RevealTooltip(frame)
+  if not frame then return end
+  local saved = tooltipHidden[frame]
+  if saved then
+    local regs = saved.regions
+    for i = 1, #regs do
+      local r, a = regs[i][1], regs[i][2]
+      if r.SetAlpha then pcall(r.SetAlpha, r, a) end
+    end
+    if saved.backdrop and frame.SetBackdropColor then
+      local c = saved.backdrop
+      pcall(frame.SetBackdropColor, frame, c[1], c[2], c[3], c[4])
+    end
+    if saved.border and frame.SetBackdropBorderColor then
+      local c = saved.border
+      pcall(frame.SetBackdropBorderColor, frame, c[1], c[2], c[3], c[4])
+    end
+    tooltipHidden[frame] = nil
+  end
+  tooltipPending[frame] = nil
+end
+
+local function HideTooltip(frame)
+  if not frame then return end
+  if not tooltipHidden[frame] then
+    local saved = { regions = {} }
+    local function add(r)
+      if not r or not r.GetAlpha then return end
+      local ok, a = pcall(r.GetAlpha, r)
+      if ok and type(a) == "number" then
+        saved.regions[#saved.regions + 1] = { r, a }
+        if r.SetAlpha then pcall(r.SetAlpha, r, 0) end
+      end
+    end
+    local base = frame.GetName and frame:GetName()
+    if base then
+      for i = 1, 9 do
+        add(_G[base .. "TextLeft" .. i])
+        add(_G[base .. "TextRight" .. i])
+      end
+      add(_G[base .. "HeaderText"])
+      add(_G[base .. "StatusBar"])
+    end
+    if frame.GetBackdropColor and frame.SetBackdropColor then
+      local ok, r, g, b, a = pcall(frame.GetBackdropColor, frame)
+      if ok and type(r) == "number" then
+        saved.backdrop = { r, g, b, a or 1 }
+        pcall(frame.SetBackdropColor, frame, r, g, b, 0)
+      end
+    end
+    if frame.GetBackdropBorderColor and frame.SetBackdropBorderColor then
+      local ok, r, g, b, a = pcall(frame.GetBackdropBorderColor, frame)
+      if ok and type(r) == "number" then
+        saved.border = { r, g, b, a or 1 }
+        pcall(frame.SetBackdropBorderColor, frame, r, g, b, 0)
+      end
+    end
+    tooltipHidden[frame] = saved
+  end
+  tooltipPending[frame] = 0
+end
+
+local function ConcealTooltip(frame)
+  local saved = tooltipHidden[frame]
+  if not saved then return end
+  local regs = saved.regions
+  for i = 1, #regs do
+    local r = regs[i][1]
+    if r.SetAlpha then pcall(r.SetAlpha, r, 0) end
+  end
+  if saved.backdrop and frame.SetBackdropColor then
+    local c = saved.backdrop
+    pcall(frame.SetBackdropColor, frame, c[1], c[2], c[3], 0)
+  end
+  if saved.border and frame.SetBackdropBorderColor then
+    local c = saved.border
+    pcall(frame.SetBackdropBorderColor, frame, c[1], c[2], c[3], 0)
+  end
+end
+
+local function HasText(region, depth)
+  if not region or depth > 6 then return false end
+  local base = region.GetName and region:GetName()
+  if base then
+    for i = 1, 9 do
+      local fs = _G[base .. "TextLeft" .. i]
+      if fs and fs.GetText then
+        local ok, txt = pcall(fs.GetText, fs)
+        if ok and type(txt) == "string" and txt ~= "" then return true end
+      end
+    end
+  end
+  local seen, shown = pcall(region.IsShown, region)
+  if not seen or not shown then return false end
+  local tp = region.GetObjectType and region:GetObjectType()
+  if tp == "FontString" or tp == "SimpleHTML" or tp == "EditBox" then
+    local ok, txt = pcall(region.GetText, region)
+    if ok and type(txt) == "string" and txt ~= "" then return true end
+  end
+  if region.GetRegions then
+    local ok, regs = pcall(function() return { region:GetRegions() } end)
+    if ok and regs then
+      for i = 1, #regs do if HasText(regs[i], depth + 1) then return true end end
+    end
+  end
+  if region.GetChildren then
+    local ok, kids = pcall(function() return { region:GetChildren() } end)
+    if ok and kids then
+      for i = 1, #kids do if HasText(kids[i], depth + 1) then return true end end
+    end
+  end
+  return false
+end
+
+-- Подсказка может показаться раньше, чем игра выставит ей текст. Если текста ещё нет —
+-- прячем её на один кадр, чтобы английский оригинал не мигнул.
+local function OnTooltipShow(frame)
+  if not frame or ns.tooltipBusy then return end
+  local name = frame.GetName and frame:GetName()
+  if not name or not TOOLTIP_SET[name] then return end
+  ns.tooltipBusy = true
+  local changed = walk(frame, 0)
+  if changed then
+    if frame.IsShown and frame:IsShown() then pcall(frame.Show, frame) end
+    RevealTooltip(frame)
+  elseif not HasText(frame, 0) then
+    HideTooltip(frame)
+  else
+    RevealTooltip(frame)
+  end
+  ns.tooltipBusy = false
+end
+
+local function HookTooltips()
+  for i = 1, #TOOLTIP_ROOTS do
+    local frame = _G[TOOLTIP_ROOTS[i]]
+    if frame and not frame.tauriruTooltipHooked then
+      frame.tauriruTooltipHooked = true
+      if type(frame.HookScript) == "function" then
+        frame:HookScript("OnShow", function(self) OnTooltipShow(self) end)
+        frame:HookScript("OnUpdate", function(self)
+          if tooltipPending[self] then ConcealTooltip(self) end
+        end)
+      end
+    end
+  end
+end
+ns.HookTooltips = HookTooltips
+
 local function Sweep()
+  HookTooltips()
   for i = 1, #ROOTS do
     local frame = _G[ROOTS[i]]
-    if frame then walk(frame, 0) end
+    if frame then
+      local changed = walk(frame, 0)
+      if changed and TOOLTIP_SET[ROOTS[i]] then ResizeTooltip(frame) end
+    end
   end
 end
 ns.Sweep = Sweep
@@ -530,8 +713,49 @@ ns.Schedule = Schedule
 local SWEEP_INTERVAL = 0.2
 local lastSweep = -SWEEP_INTERVAL
 
+local lastCursorX, lastCursorY
+
 driver:SetScript("OnUpdate", function(_, dt)
   elapsed = elapsed + dt
+  -- Подсказки могут обновиться без Show (наведение с портала на портал): проверяем каждый кадр.
+  -- Пока курсор движется, однострочные подсказки прячем на кадр, чтобы не мигнул оригинал.
+  local cx, cy = 0, 0
+  if type(_G.GetCursorPosition) == "function" then
+    local cok, x, y = pcall(_G.GetCursorPosition)
+    if cok and type(x) == "number" and type(y) == "number" then cx, cy = x, y end
+  end
+  local moved = cx ~= lastCursorX or cy ~= lastCursorY
+  lastCursorX, lastCursorY = cx, cy
+  for i = 1, #TOOLTIP_ROOTS do
+    local frame = _G[TOOLTIP_ROOTS[i]]
+    if frame then
+      if frame.IsShown and frame:IsShown() then
+        local lines = 0
+        if frame.NumLines then
+          local lok, n = pcall(frame.NumLines, frame)
+          if lok and type(n) == "number" then lines = n end
+        end
+        if moved and lines <= 1 then
+          HideTooltip(frame)
+        elseif tooltipPending[frame] then
+          local n = (tooltipPending[frame] or 0) + 1
+          tooltipPending[frame] = n
+          ns.tooltipBusy = true
+          local changed = walk(frame, 0)
+          if changed then pcall(frame.Show, frame) end
+          ns.tooltipBusy = false
+          if changed or n >= 3 then
+            RevealTooltip(frame)
+          end
+        else
+          local changed = walk(frame, 0)
+          if changed then ResizeTooltip(frame) end
+        end
+      elseif tooltipPending[frame] then
+        RevealTooltip(frame)
+      end
+    end
+  end
   -- Всплывающие окна не всегда шлют события: раз в секунду обходим интерфейс сами.
   -- Книгу так не трогаем: её текст ставится только по ITEM_TEXT_READY.
   if elapsed - lastSweep >= 1 then
@@ -558,6 +782,7 @@ local FRAME_EVENTS = {
   "QUEST_GREETING", "GOSSIP_SHOW", "GOSSIP_UPDATE_ENDED", "GOSSIP_OPTION_GOSSIP",
   "QUEST_ITEM_UPDATE", "UPDATE_TOOLTIP", "ITEM_TEXT_BEGIN", "ITEM_TEXT_CLOSED",
   "MAIL_SHOW", "MERCHANT_SHOW", "AUCTION_HOUSE_SHOW", "TRADE_SHOW",
+  "TALKINGHEAD_REQUESTED",
 }
 
 -- Реплики NPC приходят строкой от сервера — переписываем их фильтром чата.
@@ -589,13 +814,236 @@ driver:SetScript("OnEvent", function(self, event)
     print("|cff33ff99TauriRU|r загружен: строк в словаре " .. entryCount .. ".")
     -- Книги: перевод ставим на ITEM_TEXT_READY, после клиентского обработчика.
     ns.HookBookReady()
+    HookTooltips()
     return
   end
   Schedule(0); Schedule(0.2); Schedule(0.7)
 end)
 
+-- Отчёт по экрану: /tauriru report сохраняет в TauriRU_DB.report все видимые фреймы,
+-- тексты и причину, почему перевод не подставился.
+local ROOT_SET = {}
+for i = 1, #ROOTS do ROOT_SET[ROOTS[i]] = true end
+
+local function SafeName(r)
+  if not r or not r.GetName then return nil end
+  local ok, nm = pcall(r.GetName, r)
+  if ok and type(nm) == "string" and nm ~= "" then return nm end
+  return nil
+end
+
+local function SafeType(r)
+  if not r or not r.GetObjectType then return "?" end
+  local ok, tp = pcall(r.GetObjectType, r)
+  if ok and type(tp) == "string" then return tp end
+  return "?"
+end
+
+local function SafeShown(r)
+  if not r or not r.IsShown then return false end
+  local ok, shown = pcall(r.IsShown, r)
+  return ok and shown and true or false
+end
+
+local function SafeText(r)
+  if not r or not r.GetText then return nil end
+  local ok, txt = pcall(r.GetText, r)
+  if ok and type(txt) == "string" and txt ~= "" then return txt end
+  return nil
+end
+
+local function FramePath(r)
+  local chain = {}
+  local cur = r
+  for _ = 1, 16 do
+    if not cur then break end
+    local nm = SafeName(cur)
+    local tp = SafeType(cur)
+    chain[#chain + 1] = nm or ("?" .. tp)
+    if cur == _G.UIParent or not cur.GetParent then break end
+    local ok, p = pcall(cur.GetParent, cur)
+    if not ok then break end
+    cur = p
+  end
+  local out = {}
+  for i = #chain, 1, -1 do out[#out + 1] = chain[i] end
+  return table.concat(out, " > ")
+end
+
+local function SweepRootOf(r)
+  local cur = r
+  for _ = 1, 16 do
+    if not cur then break end
+    local nm = SafeName(cur)
+    if nm and ROOT_SET[nm] then return nm end
+    if cur == _G.UIParent or not cur.GetParent then break end
+    local ok, p = pcall(cur.GetParent, cur)
+    if not ok then break end
+    cur = p
+  end
+  return nil
+end
+
+local function Diagnose(r, objType, txt, nm)
+  local info = {}
+  if not titlesCollected then CollectAddonTitles() end
+  local trimmed = txt:match("^%s*(.-)%s*$")
+  if txt:sub(1, 1) == "/" then
+    info.why = "slash"
+    return info
+  end
+  if addonTitles[txt] or (trimmed ~= "" and addonTitles[trimmed]) then
+    info.why = "addon_title"
+    return info
+  end
+  if objType == "EditBox" then
+    if #txt <= 40 then
+      info.why = "editbox_short"
+      return info
+    end
+    if nm and (nm:find("Chat") or nm:find("Macro") or nm:find("Search")) then
+      info.why = "editbox_filtered"
+      return info
+    end
+  end
+  local root = SweepRootOf(r)
+  info.root = root
+  local key, hit = Lookup(txt)
+  if not hit then
+    local name = PlayerName()
+    if name and #name >= 2 and txt:find(name, 1, true) then
+      local pat = EscapePattern(name)
+      key, hit = Lookup((txt:gsub(pat, "$N")))
+      if not hit then key, hit = Lookup((txt:gsub(pat, "$n"))) end
+    end
+  end
+  if hit then
+    info.key = key
+    info.ru = hit
+    info.why = root and "translation_exists_but_not_applied" or "translation_exists_not_swept"
+    return info
+  end
+  local canon = Canonical(txt)
+  info.canonHit = dict[canon] ~= nil
+  if canon ~= txt and trimmed ~= "" then info.trimHit = dict[trimmed] ~= nil end
+  if #txt > 200 then
+    local flat = canon:gsub("%s+", "")
+    info.flatHit = dict["\0" .. flat] ~= nil
+  end
+  info.why = root and "not_in_dict" or "not_in_dict_not_swept"
+  return info
+end
+
+local function BuildReport()
+  if not titlesCollected then CollectAddonTitles() end
+  local db = _G.TauriRU_DB
+  if type(db) ~= "table" then db = {}; _G.TauriRU_DB = db end
+  local stamp = ""
+  if type(_G.date) == "function" then
+    stamp = _G.date("%Y-%m-%d %H:%M:%S")
+  elseif type(_G.os) == "table" and _G.os.date then
+    stamp = _G.os.date("%Y-%m-%d %H:%M:%S")
+  end
+  local rep = {
+    time = stamp,
+    dict = entryCount,
+    texts = {},
+    frames = {},
+    misses = 0,
+    truncated = false,
+  }
+  local FRAME_CAP, TEXT_CAP, TEXT_MAX = 800, 400, 1000
+  local seen = {}
+  local frameCount, textCount = 0, 0
+  local function scan(r, depth)
+    if not r or depth > 14 or seen[r] then return end
+    seen[r] = true
+    if not SafeShown(r) then return end
+    local tp = SafeType(r)
+    if tp ~= "Texture" and tp ~= "FontString" then
+      local nm = SafeName(r)
+      if nm then
+        if frameCount >= FRAME_CAP then
+          rep.truncated = true
+        else
+          frameCount = frameCount + 1
+          rep.frames[frameCount] = tp .. "|" .. nm .. "|" .. FramePath(r)
+        end
+      end
+    end
+    if tp == "FontString" or tp == "SimpleHTML" or tp == "EditBox" or tp == "Button" then
+      local txt = SafeText(r)
+      if txt then
+        if textCount >= TEXT_CAP then
+          rep.truncated = true
+        else
+          local nm = SafeName(r)
+          local info = Diagnose(r, tp, txt, nm)
+          textCount = textCount + 1
+          local item = {
+            path = FramePath(r),
+            type = tp,
+            name = nm,
+            text = txt:sub(1, TEXT_MAX),
+            why = info.why,
+          }
+          if #txt > TEXT_MAX then item.fullLen = #txt end
+          if info.root then item.root = info.root end
+          if info.key then item.key = info.key:sub(1, 200) end
+          if info.ru then item.ru = info.ru:sub(1, TEXT_MAX) end
+          if info.canonHit ~= nil then item.canonHit = info.canonHit end
+          if info.trimHit ~= nil then item.trimHit = info.trimHit end
+          if info.flatHit ~= nil then item.flatHit = info.flatHit end
+          rep.texts[textCount] = item
+        end
+      end
+    end
+    if r.GetRegions then
+      local ok, regs = pcall(function() return { r:GetRegions() } end)
+      if ok and regs then
+        for i = 1, #regs do scan(regs[i], depth + 1) end
+      end
+    end
+    if r.GetChildren then
+      local ok, kids = pcall(function() return { r:GetChildren() } end)
+      if ok and kids then
+        for i = 1, #kids do scan(kids[i], depth + 1) end
+      end
+    end
+  end
+  local parent = _G.UIParent
+  if parent and parent.GetChildren then
+    local ok, tops = pcall(function() return { parent:GetChildren() } end)
+    if ok and tops then
+      for i = 1, #tops do scan(tops[i], 0) end
+    end
+  end
+  if type(_G.GetMouseFocus) == "function" then
+    local ok, mf = pcall(_G.GetMouseFocus)
+    if ok and mf then
+      rep.mouse = {
+        path = FramePath(mf),
+        type = SafeType(mf),
+        text = SafeText(mf) and SafeText(mf):sub(1, TEXT_MAX) or nil,
+      }
+    end
+  end
+  for i = 1, #rep.texts do
+    local w = rep.texts[i].why
+    if w == "not_in_dict" or w == "not_in_dict_not_swept"
+      or w == "translation_exists_not_swept" or w == "translation_exists_but_not_applied" then
+      rep.misses = rep.misses + 1
+    end
+  end
+  rep.textCount = textCount
+  rep.frameCount = frameCount
+  db.report = rep
+  return rep
+end
+
 SLASH_TAURIRU1 = "/tauriru"
 SlashCmdList["TAURIRU"] = function(msg)
+  msg = type(msg) == "string" and msg:match("^%s*(.-)%s*$"):lower() or ""
   if msg == "scan" then
     Sweep()
     print("|cff33ff99TauriRU|r: проход по интерфейсу выполнен.")
@@ -657,7 +1105,11 @@ SlashCmdList["TAURIRU"] = function(msg)
       for i = 1, #regs do scan(regs[i], depth + 1) end
     end
     scan(f, 0)
+  elseif msg == "report" then
+    local rep = BuildReport()
+    print("|cff33ff99TauriRU|r: отчёт записан: фреймов " .. rep.frameCount .. ", текстов " .. rep.textCount
+      .. ", без перевода " .. rep.misses .. ". Сделайте /reload или выйдите из игры, чтобы сохранить.")
   else
-    print("|cff33ff99TauriRU|r: строк в словаре " .. entryCount .. ". /tauriru scan — экран, /tauriru page — окно книги, /tauriru off — пауза.")
+    print("|cff33ff99TauriRU|r: строк в словаре " .. entryCount .. ". /tauriru scan — экран, /tauriru report — отчёт в лог, /tauriru page — окно книги, /tauriru off — пауза.")
   end
 end
