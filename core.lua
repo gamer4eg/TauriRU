@@ -270,6 +270,7 @@ local ROOTS = {
   "QuestFrame", "QuestLogPopupDetailFrame", "QuestLogDetailFrame",
   "GossipFrame", "ItemTextFrame", "QuestChoiceFrame", "MailFrame",
   "TalkingHeadFrame",
+  "ObjectiveTrackerFrame", "ObjectiveTrackerBonusBannerFrame",
 }
 
 local TOOLTIP_ROOTS = {
@@ -783,6 +784,8 @@ local FRAME_EVENTS = {
   "QUEST_ITEM_UPDATE", "UPDATE_TOOLTIP", "ITEM_TEXT_BEGIN", "ITEM_TEXT_CLOSED",
   "MAIL_SHOW", "MERCHANT_SHOW", "AUCTION_HOUSE_SHOW", "TRADE_SHOW",
   "TALKINGHEAD_REQUESTED",
+  "QUEST_LOG_UPDATE", "QUEST_WATCH_UPDATE", "QUEST_TURNED_IN", "CRITERIA_UPDATE",
+  "ZONE_CHANGED", "ZONE_CHANGED_NEW_AREA",
 }
 
 -- Реплики NPC приходят строкой от сервера — переписываем их фильтром чата.
