@@ -5,6 +5,43 @@ local ADDON, ns = ...
 local dict = {}
 ns.dict = dict
 local entryCount = 0
+local entryMod = {}
+ns.entryMod = entryMod
+
+-- Блоки перевода: каждый можно выключить галочкой в /tauriru options.
+-- В TauriRU_DB.options[key] = false значит «выключено»; nil или true — «включено».
+ns.MODULES = {
+  { key = "quests", label = "Задания и трекер", hint = "окна задания, журнал, трекер, выбор награды" },
+  { key = "gossip", label = "Диалоги NPC", hint = "окно разговора с NPC (сплетни)" },
+  { key = "talkinghead", label = "Говорящая голова", hint = "окно говорящей головы" },
+  { key = "npcspeech", label = "Реплики NPC в чате", hint = "фразы NPC в чате и эмоции боссов" },
+  { key = "chatlinks", label = "Ссылки в чате", hint = "имена предметов, заданий, заклинаний в ссылках чата" },
+  { key = "books", label = "Книги и таблички", hint = "страницы книг и надписей" },
+  { key = "itemdesc", label = "Описания предметов", hint = "текст описания в подсказке предмета" },
+  { key = "tooltips", label = "Подсказки (тултипы)", hint = "названия предметов, объектов, NPC и заклинаний в подсказках" },
+  { key = "mail", label = "Письма", hint = "текст писем" },
+  { key = "chatout", label = "Отправлять английские ссылки", hint = "ссылки уходят в чат с английскими названиями; у вас они видны по-русски" },
+}
+
+function ns.ModOn(key)
+  local db = _G.TauriRU_DB
+  local opts = type(db) == "table" and db.options
+  if type(opts) == "table" and opts[key] == false then return false end
+  return true
+end
+
+function ns.SetMod(key, on)
+  if type(_G.TauriRU_DB) ~= "table" then _G.TauriRU_DB = {} end
+  local db = _G.TauriRU_DB
+  if type(db.options) ~= "table" then db.options = {} end
+  if on then db.options[key] = nil else db.options[key] = false end
+end
+
+local function ModAllows(key)
+  local mod = key and entryMod[key]
+  if mod and not ns.ModOn(mod) then return false end
+  return true
+end
 
 local ESCAPES = { n = "\n", r = "\r", t = "\t", ["\\"] = "\\" }
 local SEP_PAIR, SEP_ENTRY = "\2", "\1"
@@ -18,7 +55,7 @@ ns.unescape = unescape
 -- Формат 2: пары разделены \2, внутри пары \1. Так разбор идёт одним проходом,
 -- без шаблонов и без раскодирования каждой строки — на большом словаре это в разы быстрее.
 -- Формат 1 (старый): "английский<TAB>русский" в строке с экранированием.
-function ns.Load(blob)
+function ns.Load(blob, mod)
   local pos, len = 1, #blob
 
   if blob:find(SEP_PAIR, 1, true) or blob:find(SEP_ENTRY, 1, true) then
@@ -37,8 +74,13 @@ function ns.Load(blob)
           local ru = piece:sub(mid + 1)
           if ru ~= "" and dict[key] == nil then
             dict[key] = ru
+            if mod then entryMod[key] = mod end
             entryCount = entryCount + 1
-            if #key > 200 then dict["\0" .. key:gsub("%s+", "")] = ru end
+            if #key > 200 then
+              local flat = "\0" .. key:gsub("%s+", "")
+              dict[flat] = ru
+              if mod then entryMod[flat] = mod end
+            end
           end
         end
       end
@@ -54,6 +96,7 @@ function ns.Load(blob)
       local key = unescape(en)
       if dict[key] == nil then
         dict[key] = unescape(ru)
+        if mod then entryMod[key] = mod end
         entryCount = entryCount + 1
       end
     end
@@ -62,6 +105,56 @@ end
 
 function ns.Count()
   return entryCount
+end
+
+-- Английские имена предметов по ID (data/itemnames.lua): нужны, чтобы в исходящем
+-- сообщении ссылка уходила с английским названием, а не с русским.
+local itemNames = {}
+ns.itemNames = itemNames
+local keyNames = {}
+ns.keyNames = keyNames
+-- Английские названия по ID для остальных ссылок чата (data/linknames.lua):
+-- spell, achievement, quest, talent, journal_instance, journal_encounter,
+-- journal_section, currency, battlepet, illusion.
+local linkTables = {}
+ns.linkTables = linkTables
+
+local function LoadIdNames(blob, target)
+  local pos, len = 1, #blob
+  while pos <= len do
+    local stop = blob:find("\2", pos, true)
+    local piece
+    if stop then piece = blob:sub(pos, stop - 1) else piece = blob:sub(pos) end
+    if piece ~= "" then
+      local mid = piece:find("\1", 1, true)
+      if mid then
+        local id = piece:sub(1, mid - 1)
+        local name = piece:sub(mid + 1)
+        if id ~= "" and name ~= "" then target[id] = name end
+      end
+    end
+    if not stop then break end
+    pos = stop + 1
+  end
+end
+
+function ns.LoadItemNames(blob)
+  LoadIdNames(blob, itemNames)
+end
+
+-- Английские названия подземелий по ID из MapChallengeMode (data/keynames.lua):
+-- нужны для отправки ссылок на эпохальные ключи на английском.
+function ns.LoadKeyNames(blob)
+  LoadIdNames(blob, keyNames)
+end
+
+function ns.LoadLinkNames(tag, blob)
+  local target = linkTables[tag]
+  if not target then
+    target = {}
+    linkTables[tag] = target
+  end
+  LoadIdNames(blob, target)
 end
 
 -- Названия установленных аддонов не переводим: в словаре из DB2 есть обычные слова
@@ -133,14 +226,27 @@ local function Canonical(s)
 end
 ns.Canonical = Canonical
 
+-- Описание предмета в подсказке показывается в кавычках: "Текст описания".
+-- В словаре описания лежат без кавычек, поэтому пробуем и строку без них.
+local function CheckQuoted(s)
+  if #s >= 2 and s:sub(1, 1) == '"' and s:sub(-1) == '"' then
+    return Check(s:sub(2, -2))
+  end
+  return nil
+end
+
 local function Lookup(text)
   local key, hit = Check(text)
+  if hit then return key, hit end
+  key, hit = CheckQuoted(text)
   if hit then return key, hit end
   local canon = Canonical(text)
   if canon ~= text then
     key, hit = Check(canon)
     if hit then return key, hit end
   end
+  key, hit = CheckQuoted(canon)
+  if hit then return key, hit end
   -- Игра присылает \r\n. В данных бывает n или \n — пробуем все три записи.
   if text:find("\n", 1, true) or text:find("\r", 1, true) then
     local variants = {
@@ -182,6 +288,7 @@ function ns.Translate(text)
   local trimmed = text:match("^%s*(.-)%s*$")
   if addonTitles[trimmed] then return nil end
   local key, hit = Lookup(text)
+  if hit and not ModAllows(key) then hit = nil end
   if not hit then
     -- Сервер подставляет имя игрока вместо $N/$n. Пробуем найти строку в словаре
     -- с токеном; обычный поиск сам учтёт переносы, пробелы и длинный текст.
@@ -190,9 +297,21 @@ function ns.Translate(text)
       local pat = EscapePattern(name)
       key, hit = Lookup((text:gsub(pat, "$N")))
       if not hit then key, hit = Lookup((text:gsub(pat, "$n"))) end
+      if hit and not ModAllows(key) then hit = nil end
     end
   end
-  if hit then ns.lastKey = key; return FormatOut(hit) end
+  if hit then
+    local out = FormatOut(hit)
+    -- Описание предмета в подсказке стоит в кавычках — сохраняем их вокруг перевода.
+    local trimmed = text:match("^%s*(.-)%s*$")
+    if trimmed and #trimmed >= 2 and trimmed:sub(1, 1) == '"' and trimmed:sub(-1) == '"' then
+      if not (out:sub(1, 1) == '"' and out:sub(-1) == '"') then
+        out = '"' .. out .. '"'
+      end
+    end
+    ns.lastKey = key
+    return out
+  end
   return nil
 end
 
@@ -279,6 +398,20 @@ local TOOLTIP_ROOTS = {
 }
 local TOOLTIP_SET = {}
 for i = 1, #TOOLTIP_ROOTS do TOOLTIP_SET[TOOLTIP_ROOTS[i]] = true end
+
+-- Какой блок перевода отвечает за корневую рамку.
+local ROOT_MOD = {
+  GameTooltip = "tooltips", ItemRefTooltip = "tooltips",
+  ItemRefShoppingTooltip1 = "tooltips", ItemRefShoppingTooltip2 = "tooltips",
+  ShoppingTooltip1 = "tooltips", ShoppingTooltip2 = "tooltips", FriendsTooltip = "tooltips",
+  QuestFrame = "quests", QuestLogPopupDetailFrame = "quests", QuestLogDetailFrame = "quests",
+  QuestChoiceFrame = "quests", ObjectiveTrackerFrame = "quests",
+  ObjectiveTrackerBonusBannerFrame = "quests",
+  GossipFrame = "gossip",
+  ItemTextFrame = "books",
+  MailFrame = "mail",
+  TalkingHeadFrame = "talkinghead",
+}
 
 -- После замены текста подсказка не знает о новом размере: Show() пересчитывает ширину и высоту.
 local function ResizeTooltip(frame)
@@ -413,6 +546,10 @@ local function OnTooltipShow(frame)
   if not frame or ns.tooltipBusy then return end
   local name = frame.GetName and frame:GetName()
   if not name or not TOOLTIP_SET[name] then return end
+  if not ns.ModOn("tooltips") then
+    if tooltipPending[frame] or tooltipHidden[frame] then RevealTooltip(frame) end
+    return
+  end
   ns.tooltipBusy = true
   local changed = walk(frame, 0)
   if changed then
@@ -445,10 +582,12 @@ ns.HookTooltips = HookTooltips
 local function Sweep()
   HookTooltips()
   for i = 1, #ROOTS do
-    local frame = _G[ROOTS[i]]
-    if frame then
+    local name = ROOTS[i]
+    local mod = ROOT_MOD[name]
+    local frame = _G[name]
+    if frame and (not mod or ns.ModOn(mod)) then
       local changed = walk(frame, 0)
-      if changed and TOOLTIP_SET[ROOTS[i]] then ResizeTooltip(frame) end
+      if changed and TOOLTIP_SET[name] then ResizeTooltip(frame) end
     end
   end
 end
@@ -527,7 +666,7 @@ end
 -- там берём перевод из кеша по номеру страницы.
 local function applyBookPage()
   local page = _G.ItemTextPageText
-  if ns.paused or not page or type(_G.ItemTextGetText) ~= "function" then return end
+  if ns.paused or not ns.ModOn("books") or not page or type(_G.ItemTextGetText) ~= "function" then return end
   local txt = _G.ItemTextGetText()
   local pg = _G.ItemTextGetPage and _G.ItemTextGetPage() or nil
   local ru = type(txt) == "string" and txt ~= "" and ns.Translate(txt) or nil
@@ -730,7 +869,9 @@ driver:SetScript("OnUpdate", function(_, dt)
   for i = 1, #TOOLTIP_ROOTS do
     local frame = _G[TOOLTIP_ROOTS[i]]
     if frame then
-      if frame.IsShown and frame:IsShown() then
+      if not ns.ModOn("tooltips") then
+        if tooltipPending[frame] or tooltipHidden[frame] then RevealTooltip(frame) end
+      elseif frame.IsShown and frame:IsShown() then
         local lines = 0
         if frame.NumLines then
           local lok, n = pcall(frame.NumLines, frame)
@@ -795,8 +936,13 @@ local CHAT_EVENTS = {
 }
 
 local function ChatFilter(_, _, msg, ...)
+  if not ns.ModOn("npcspeech") then return false, msg, ... end
   local ru = ns.Translate(msg)
   if ru then return false, ru, ... end
+  if type(msg) == "string" and msg:find("|H", 1, true) and type(ns.TranslateLinkMessage) == "function" then
+    local newMsg = ns.TranslateLinkMessage(msg)
+    if newMsg ~= msg then return false, newMsg, ... end
+  end
   return false, msg, ...
 end
 
@@ -813,7 +959,7 @@ driver:SetScript("OnEvent", function(self, event)
     self:RegisterEvent("UPDATE_TOOLTIP")
     if type(_G.TauriRU_DB) ~= "table" then _G.TauriRU_DB = {} end
     _G.TauriRU_DB.count = entryCount
-    _G.TauriRU_DB.version = "0.2.6"
+    _G.TauriRU_DB.version = "0.2.12"
     print("|cff33ff99TauriRU|r загружен: строк в словаре " .. entryCount .. ".")
     -- Книги: перевод ставим на ITEM_TEXT_READY, после клиентского обработчика.
     ns.HookBookReady()
@@ -1050,6 +1196,8 @@ SlashCmdList["TAURIRU"] = function(msg)
   if msg == "scan" then
     Sweep()
     print("|cff33ff99TauriRU|r: проход по интерфейсу выполнен.")
+  elseif msg == "options" or msg == "opt" or msg == "настройки" then
+    if ns.ShowOptions then ns.ShowOptions() else print("|cff33ff99TauriRU|r: окно настроек не загружено.") end
   elseif msg == "off" then
     ns.paused = not ns.paused
     print("|cff33ff99TauriRU|r вмешательство в книги: " .. (ns.paused and "выключено" or "включено"))
@@ -1113,6 +1261,6 @@ SlashCmdList["TAURIRU"] = function(msg)
     print("|cff33ff99TauriRU|r: отчёт записан: фреймов " .. rep.frameCount .. ", текстов " .. rep.textCount
       .. ", без перевода " .. rep.misses .. ". Сделайте /reload или выйдите из игры, чтобы сохранить.")
   else
-    print("|cff33ff99TauriRU|r: строк в словаре " .. entryCount .. ". /tauriru scan — экран, /tauriru report — отчёт в лог, /tauriru page — окно книги, /tauriru off — пауза.")
+    print("|cff33ff99TauriRU|r: строк в словаре " .. entryCount .. ". /tauriru options — настройки блоков, /tauriru scan — экран, /tauriru report — отчёт в лог, /tauriru page — окно книги, /tauriru off — пауза книг.")
   end
 end

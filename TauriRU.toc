@@ -1,9 +1,12 @@
 ## Interface: 70300
 ## Title: TauriRU - Russian text for 7.3.5
-## Notes: ALPHA. Russian server text for 7.3.5. Much is untested.
-## Version: 0.2.6
+## Notes: BETA. Russian server text for 7.3.5. Some features are untested.
+## Version: 0.2.12
 ## SavedVariables: TauriRU_DB
 core.lua
+links.lua
+options.lua
+minimap.lua
 data/override.lua
 data/part1.lua
 data/part2.lua
@@ -33,5 +36,9 @@ data/broadcast.lua
 data/chat.lua
 data/gameobjects.lua
 data/gossip.lua
+data/itemdesc.lua
+data/itemnames.lua
+data/keynames.lua
+data/linknames.lua
 data/npc_text.lua
 data/quests.lua
