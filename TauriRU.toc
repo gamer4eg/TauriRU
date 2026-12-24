@@ -34,6 +34,7 @@ data/part23.lua
 data/books.lua
 data/broadcast.lua
 data/chat.lua
+data/fix735.lua
 data/gameobjects.lua
 data/gossip.lua
 data/itemdesc.lua

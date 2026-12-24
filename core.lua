@@ -103,6 +103,30 @@ function ns.Load(blob, mod)
   end
 end
 
+-- Ручные пары из файлов-исправлений: ns.Add(en, ru, mod).
+function ns.Add(en, ru, mod)
+  if type(en) ~= "string" or en == "" or type(ru) ~= "string" or ru == "" then return end
+  if dict[en] == nil then
+    dict[en] = ru
+    if mod then entryMod[en] = mod end
+    entryCount = entryCount + 1
+    if #en > 200 then
+      local flat = "\0" .. en:gsub("%s+", "")
+      dict[flat] = ru
+      if mod then entryMod[flat] = mod end
+    end
+  end
+end
+
+-- Термины для составных строк в трекере и подсказках (например, Driftwood: 4/6).
+local terms = {}
+ns.terms = terms
+function ns.AddTerm(en, nom, gen)
+  if type(en) == "string" and en ~= "" and type(nom) == "string" and nom ~= "" then
+    terms[#terms + 1] = { en = en, nom = nom, gen = gen or nom }
+  end
+end
+
 function ns.Count()
   return entryCount
 end
@@ -278,6 +302,34 @@ local function EscapePattern(s)
   return (s:gsub("([%(%)%.%%%+%-%*%?%[%]%^%$])", "%%%1"))
 end
 
+local function ApplyTerms(text)
+  local out = text
+  for i = 1, #terms do
+    local t = terms[i]
+    local pat = "%f[%a]" .. EscapePattern(t.en) .. "%f[%A]"
+    local pos = 1
+    local pieces = {}
+    local changed = false
+    while true do
+      local s, e = out:find(pat, pos)
+      if not s then break end
+      local before = s > 1 and out:sub(s - 1, s - 1) or ""
+      local after = out:sub(e + 1, e + 1)
+      local useNom = (after == ":") or (e == #out and (s == 1 or before == "-" or before == "—" or before == "•"))
+      pieces[#pieces + 1] = out:sub(pos, s - 1)
+      pieces[#pieces + 1] = useNom and t.nom or t.gen
+      pos = e + 1
+      changed = true
+    end
+    if changed then
+      pieces[#pieces + 1] = out:sub(pos)
+      out = table.concat(pieces)
+    end
+  end
+  if out ~= text then return out end
+  return nil
+end
+
 -- Ищем перевод строки; возвращает nil, если строки нет в словаре.
 function ns.Translate(text)
   if type(text) ~= "string" or text == "" then return nil end
@@ -311,6 +363,11 @@ function ns.Translate(text)
     end
     ns.lastKey = key
     return out
+  end
+  local replaced = ApplyTerms(text)
+  if replaced then
+    ns.lastKey = "term"
+    return replaced
   end
   return nil
 end
@@ -421,145 +478,17 @@ local function ResizeTooltip(frame)
   ns.tooltipBusy = false
 end
 
-local tooltipPending = {}
-local tooltipHidden = {}
-
--- Прячем содержимое подсказки (текст и фон), не трогая alpha самой рамки:
--- DragonUI при alpha < 1 сразу вызывает GameTooltip:Hide() и подсказка пропадает.
-local function RevealTooltip(frame)
-  if not frame then return end
-  local saved = tooltipHidden[frame]
-  if saved then
-    local regs = saved.regions
-    for i = 1, #regs do
-      local r, a = regs[i][1], regs[i][2]
-      if r.SetAlpha then pcall(r.SetAlpha, r, a) end
-    end
-    if saved.backdrop and frame.SetBackdropColor then
-      local c = saved.backdrop
-      pcall(frame.SetBackdropColor, frame, c[1], c[2], c[3], c[4])
-    end
-    if saved.border and frame.SetBackdropBorderColor then
-      local c = saved.border
-      pcall(frame.SetBackdropBorderColor, frame, c[1], c[2], c[3], c[4])
-    end
-    tooltipHidden[frame] = nil
-  end
-  tooltipPending[frame] = nil
-end
-
-local function HideTooltip(frame)
-  if not frame then return end
-  if not tooltipHidden[frame] then
-    local saved = { regions = {} }
-    local function add(r)
-      if not r or not r.GetAlpha then return end
-      local ok, a = pcall(r.GetAlpha, r)
-      if ok and type(a) == "number" then
-        saved.regions[#saved.regions + 1] = { r, a }
-        if r.SetAlpha then pcall(r.SetAlpha, r, 0) end
-      end
-    end
-    local base = frame.GetName and frame:GetName()
-    if base then
-      for i = 1, 9 do
-        add(_G[base .. "TextLeft" .. i])
-        add(_G[base .. "TextRight" .. i])
-      end
-      add(_G[base .. "HeaderText"])
-      add(_G[base .. "StatusBar"])
-    end
-    if frame.GetBackdropColor and frame.SetBackdropColor then
-      local ok, r, g, b, a = pcall(frame.GetBackdropColor, frame)
-      if ok and type(r) == "number" then
-        saved.backdrop = { r, g, b, a or 1 }
-        pcall(frame.SetBackdropColor, frame, r, g, b, 0)
-      end
-    end
-    if frame.GetBackdropBorderColor and frame.SetBackdropBorderColor then
-      local ok, r, g, b, a = pcall(frame.GetBackdropBorderColor, frame)
-      if ok and type(r) == "number" then
-        saved.border = { r, g, b, a or 1 }
-        pcall(frame.SetBackdropBorderColor, frame, r, g, b, 0)
-      end
-    end
-    tooltipHidden[frame] = saved
-  end
-  tooltipPending[frame] = 0
-end
-
-local function ConcealTooltip(frame)
-  local saved = tooltipHidden[frame]
-  if not saved then return end
-  local regs = saved.regions
-  for i = 1, #regs do
-    local r = regs[i][1]
-    if r.SetAlpha then pcall(r.SetAlpha, r, 0) end
-  end
-  if saved.backdrop and frame.SetBackdropColor then
-    local c = saved.backdrop
-    pcall(frame.SetBackdropColor, frame, c[1], c[2], c[3], 0)
-  end
-  if saved.border and frame.SetBackdropBorderColor then
-    local c = saved.border
-    pcall(frame.SetBackdropBorderColor, frame, c[1], c[2], c[3], 0)
-  end
-end
-
-local function HasText(region, depth)
-  if not region or depth > 6 then return false end
-  local base = region.GetName and region:GetName()
-  if base then
-    for i = 1, 9 do
-      local fs = _G[base .. "TextLeft" .. i]
-      if fs and fs.GetText then
-        local ok, txt = pcall(fs.GetText, fs)
-        if ok and type(txt) == "string" and txt ~= "" then return true end
-      end
-    end
-  end
-  local seen, shown = pcall(region.IsShown, region)
-  if not seen or not shown then return false end
-  local tp = region.GetObjectType and region:GetObjectType()
-  if tp == "FontString" or tp == "SimpleHTML" or tp == "EditBox" then
-    local ok, txt = pcall(region.GetText, region)
-    if ok and type(txt) == "string" and txt ~= "" then return true end
-  end
-  if region.GetRegions then
-    local ok, regs = pcall(function() return { region:GetRegions() } end)
-    if ok and regs then
-      for i = 1, #regs do if HasText(regs[i], depth + 1) then return true end end
-    end
-  end
-  if region.GetChildren then
-    local ok, kids = pcall(function() return { region:GetChildren() } end)
-    if ok and kids then
-      for i = 1, #kids do if HasText(kids[i], depth + 1) then return true end end
-    end
-  end
-  return false
-end
-
--- Подсказка может показаться раньше, чем игра выставит ей текст. Если текста ещё нет —
--- прячем её на один кадр, чтобы английский оригинал не мигнул.
+-- Подсказку не прячем: игра и DragonUI сами скрывают её, когда указатель ушёл.
+-- Раньше текст прятали до прихода перевода, и при движении мыши по объекту
+-- подсказка пропадала и появлялась снова. Теперь её только переводим.
 local function OnTooltipShow(frame)
   if not frame or ns.tooltipBusy then return end
   local name = frame.GetName and frame:GetName()
   if not name or not TOOLTIP_SET[name] then return end
-  if not ns.ModOn("tooltips") then
-    if tooltipPending[frame] or tooltipHidden[frame] then RevealTooltip(frame) end
-    return
-  end
+  if not ns.ModOn("tooltips") then return end
   ns.tooltipBusy = true
   local changed = walk(frame, 0)
-  if changed then
-    if frame.IsShown and frame:IsShown() then pcall(frame.Show, frame) end
-    RevealTooltip(frame)
-  elseif not HasText(frame, 0) then
-    HideTooltip(frame)
-  else
-    RevealTooltip(frame)
-  end
+  if changed and frame.IsShown and frame:IsShown() then pcall(frame.Show, frame) end
   ns.tooltipBusy = false
 end
 
@@ -570,17 +499,61 @@ local function HookTooltips()
       frame.tauriruTooltipHooked = true
       if type(frame.HookScript) == "function" then
         frame:HookScript("OnShow", function(self) OnTooltipShow(self) end)
-        frame:HookScript("OnUpdate", function(self)
-          if tooltipPending[self] then ConcealTooltip(self) end
-        end)
       end
     end
   end
 end
 ns.HookTooltips = HookTooltips
 
+-- Говорящая голова: игра вызывает Show() до установки текста, а следующую реплику
+-- ставит через C_Timer.After(0.25). Поэтому переводим сразу после PlayCurrent и
+-- хуком SetText у имени и текста, плюс в OnShow.
+local talkingHeadBusy = false
+
+local function TranslateTalkingHead()
+  local frame = _G.TalkingHeadFrame
+  if talkingHeadBusy or not frame or not ns.ModOn("talkinghead") then return end
+  if not (frame.IsShown and frame:IsShown()) then return end
+  talkingHeadBusy = true
+  walk(frame, 0)
+  talkingHeadBusy = false
+end
+
+local function HookTalkingHeadFont(fontString)
+  if not fontString or fontString.tauriruTalkingHeadHooked then return end
+  if type(hooksecurefunc) ~= "function" then return end
+  fontString.tauriruTalkingHeadHooked = true
+  hooksecurefunc(fontString, "SetText", function(self, text)
+    if talkingHeadBusy or not ns.ModOn("talkinghead") then return end
+    local txt = self.GetText and self:GetText() or text
+    if type(txt) ~= "string" or txt == "" then return end
+    local ru = ns.Translate(txt)
+    if not ru or ru == txt then return end
+    talkingHeadBusy = true
+    pcall(self.SetText, self, ru)
+    talkingHeadBusy = false
+  end)
+end
+
+local function HookTalkingHead()
+  local frame = _G.TalkingHeadFrame
+  if not frame then return end
+  HookTalkingHeadFont(frame.TextFrame and frame.TextFrame.Text)
+  HookTalkingHeadFont(frame.NameFrame and frame.NameFrame.Name)
+  if not frame.tauriruTalkingHeadHooked and type(frame.HookScript) == "function" then
+    frame.tauriruTalkingHeadHooked = true
+    frame:HookScript("OnShow", function() TranslateTalkingHead() end)
+  end
+  if not ns.talkingHeadPlayHooked and type(_G.TalkingHeadFrame_PlayCurrent) == "function" and type(hooksecurefunc) == "function" then
+    ns.talkingHeadPlayHooked = true
+    hooksecurefunc("TalkingHeadFrame_PlayCurrent", function() TranslateTalkingHead() end)
+  end
+end
+ns.HookTalkingHead = HookTalkingHead
+
 local function Sweep()
   HookTooltips()
+  HookTalkingHead()
   for i = 1, #ROOTS do
     local name = ROOTS[i]
     local mod = ROOT_MOD[name]
@@ -651,11 +624,91 @@ local function toPlain(s)
 end
 ns.toPlain = toPlain
 
+-- Сборка целого HTML-документа для SimpleHTML.
+-- SimpleHTML разбирает разметку только у целого документа с закрытыми тегами,
+-- иначе показывает теги как обычный текст. В дампе часть страниц — куски без
+-- <HTML><BODY> (склеенные страницы) или без закрывающих тегов (обрыв страницы).
+-- Поэтому собираем документ заново: обёртка своя, абзацы и заголовки закрываем
+-- по стеку, <BR>, <BR></BR>, <br /> приводим к <BR/>, <IMG ...> — к <IMG .../>,
+-- лишние закрывающие теги выбрасываем, текст вне абзаца оборачиваем в <P>.
+local BLOCK_TAG = { p = true, h1 = true, h2 = true, h3 = true }
+local function rebuildHtml(s)
+  local out = {}
+  local stack = {}
+  local function emit(t)
+    out[#out + 1] = t
+  end
+  local function closeTop()
+    local top = stack[#stack]
+    if top then
+      stack[#stack] = nil
+      emit("</" .. top.name .. ">")
+    end
+  end
+  local function emitText(t)
+    if t == "" then return end
+    if #stack == 0 then
+      -- Пробелы между блоками оставляем как есть, текст без абзаца оборачиваем в <P>.
+      if t:match("^%s*$") then emit(t) return end
+      emit("<P>")
+      stack[1] = { name = "P", lname = "p" }
+    end
+    emit(t)
+  end
+  local pos = 1
+  while true do
+    local a, b = s:find("<[^>]+>", pos)
+    if not a then
+      emitText(s:sub(pos))
+      break
+    end
+    if a > pos then emitText(s:sub(pos, a - 1)) end
+    local tag = s:sub(a, b)
+    local slash, name = tag:match("^<%s*(/?)%s*([%a][%w]*)")
+    local closing = slash == "/"
+    local lname = name and name:lower() or nil
+    if not lname then
+      -- не тег, а просто угловые скобки — оставляем как текст
+      emitText(tag)
+    elseif lname == "html" or lname == "body" then
+      -- обёртку выбрасываем: свою поставим в конце
+    elseif lname == "br" then
+      if not closing then emit("<" .. name .. "/>") end
+    elseif lname == "img" or lname == "hr" then
+      if not closing then emit((tag:gsub("%s*/?>$", "")) .. "/>") end
+    elseif BLOCK_TAG[lname] then
+      if closing then
+        local k
+        for i = #stack, 1, -1 do
+          if stack[i].lname == lname then k = i break end
+        end
+        if k then
+          while #stack >= k do closeTop() end
+        end
+        -- одиночный закрывающий тег без пары выбрасываем
+      else
+        while #stack > 0 do closeTop() end
+        emit(tag)
+        stack[#stack + 1] = { name = name, lname = lname }
+      end
+    else
+      -- неподдерживаемый SimpleHTML тег убираем, текст внутри остаётся
+    end
+    pos = b + 1
+  end
+  while #stack > 0 do closeTop() end
+  local body = table.concat(out):gsub("^%s+", ""):gsub("%s+$", "")
+  return "<HTML><BODY>" .. body .. "</BODY></HTML>"
+end
+ns.rebuildHtml = rebuildHtml
+
 -- Итоговый вид страницы книги.
--- Короткие страницы — как в клиенте, полной разметкой.
--- Длинные (склеенные) — простая разметка: только <BR/>. Такой текст окно показывает всегда.
+-- Простой текст без тегов не трогаем: его окно и так показывает.
+-- Страницу с тегами собираем в целый документ, иначе SimpleHTML выводит теги как текст.
 function ns.BookText(ru)
-  return cleanWrapper(decodeBook(ru))
+  local s = decodeBook(ru)
+  if not (s:find("<%a") or s:find("</")) then return s end
+  return rebuildHtml(s)
 end
 
 -- Книга: ставим перевод после клиента. Событие ITEM_TEXT_READY приходит при открытии
@@ -853,48 +906,16 @@ ns.Schedule = Schedule
 local SWEEP_INTERVAL = 0.2
 local lastSweep = -SWEEP_INTERVAL
 
-local lastCursorX, lastCursorY
-
 driver:SetScript("OnUpdate", function(_, dt)
   elapsed = elapsed + dt
-  -- Подсказки могут обновиться без Show (наведение с портала на портал): проверяем каждый кадр.
-  -- Пока курсор движется, однострочные подсказки прячем на кадр, чтобы не мигнул оригинал.
-  local cx, cy = 0, 0
-  if type(_G.GetCursorPosition) == "function" then
-    local cok, x, y = pcall(_G.GetCursorPosition)
-    if cok and type(x) == "number" and type(y) == "number" then cx, cy = x, y end
-  end
-  local moved = cx ~= lastCursorX or cy ~= lastCursorY
-  lastCursorX, lastCursorY = cx, cy
-  for i = 1, #TOOLTIP_ROOTS do
-    local frame = _G[TOOLTIP_ROOTS[i]]
-    if frame then
-      if not ns.ModOn("tooltips") then
-        if tooltipPending[frame] or tooltipHidden[frame] then RevealTooltip(frame) end
-      elseif frame.IsShown and frame:IsShown() then
-        local lines = 0
-        if frame.NumLines then
-          local lok, n = pcall(frame.NumLines, frame)
-          if lok and type(n) == "number" then lines = n end
-        end
-        if moved and lines <= 1 then
-          HideTooltip(frame)
-        elseif tooltipPending[frame] then
-          local n = (tooltipPending[frame] or 0) + 1
-          tooltipPending[frame] = n
-          ns.tooltipBusy = true
-          local changed = walk(frame, 0)
-          if changed then pcall(frame.Show, frame) end
-          ns.tooltipBusy = false
-          if changed or n >= 3 then
-            RevealTooltip(frame)
-          end
-        else
-          local changed = walk(frame, 0)
-          if changed then ResizeTooltip(frame) end
-        end
-      elseif tooltipPending[frame] then
-        RevealTooltip(frame)
+  -- Подсказки могут обновиться без Show (наведение с объекта на объект): проверяем каждый кадр.
+  -- Только переводим текст, видимость подсказки не трогаем.
+  if ns.ModOn("tooltips") then
+    for i = 1, #TOOLTIP_ROOTS do
+      local frame = _G[TOOLTIP_ROOTS[i]]
+      if frame and frame.IsShown and frame:IsShown() then
+        local changed = walk(frame, 0)
+        if changed then ResizeTooltip(frame) end
       end
     end
   end
@@ -947,9 +968,10 @@ local function ChatFilter(_, _, msg, ...)
 end
 
 driver:RegisterEvent("PLAYER_LOGIN")
+driver:RegisterEvent("ADDON_LOADED")
 for i = 1, #FRAME_EVENTS do driver:RegisterEvent(FRAME_EVENTS[i]) end
 
-driver:SetScript("OnEvent", function(self, event)
+driver:SetScript("OnEvent", function(self, event, arg1)
   if event == "PLAYER_LOGIN" then
     CollectAddonTitles()
     for i = 1, #CHAT_EVENTS do
@@ -964,6 +986,11 @@ driver:SetScript("OnEvent", function(self, event)
     -- Книги: перевод ставим на ITEM_TEXT_READY, после клиентского обработчика.
     ns.HookBookReady()
     HookTooltips()
+    HookTalkingHead()
+    return
+  end
+  if event == "ADDON_LOADED" then
+    if arg1 == "Blizzard_TalkingHeadUI" then HookTalkingHead() end
     return
   end
   Schedule(0); Schedule(0.2); Schedule(0.7)
