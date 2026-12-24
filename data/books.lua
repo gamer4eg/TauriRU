@@ -1,6 +1,7 @@
 -- сгенерировано tools/build-pack-parts.js, не править вручную
 local ADDON, ns = ...
 ns.Load([==[
+
 Hello Morgan,$B$BBusiness in Goldshire is brisk, so brisk that I haven't had time to send you any shipments! $B$BI commissioned the person bearing this note to bring you a package of large wax candles (you know, the ones the Kobolds like to wear on their heads?). $B$BPlease give this person our thanks, and fair payment.Здравствуй, Морган,$B$BДела в Златоземье бойкие, настолько, что мне некогда отправить тебе груз!  $B$BЯ поручил подателю этой записки принести тебе упаковку больших восковых свечей (тех самых, что кобольды любят носить на голове?). $B$BПоблагодари этого человека от нас и заплати как следует.To the Honorable Headmaster Crillian,nnMy former Master, I write to you so that you might know what your apprentice has been doing of late. Paying heed to your advice, I sought to build my knowledge and wisdom through travel outside the gates of our beloved Stormwind. My journeys took me to many places but I have decided to take up residence here in the lovely town of Moonbrook. The surrounding fields of Westfall are most beautiful as the harvest approaches.Досточтимый директор Криллиан!$B$BНаставник, я пишу вам затем, чтобы поведать о своей нынешней жизни. Прислушавшись к вашему совету, я покинул наш любимый Штормград в поисках знаний. Во время своих странствий я побывал во многих местах, но решил остановиться в славном городке Луноречье. С приближением жатвы поля Западного Края становятся особенно красивы...Within just a few days of my visit I found myself tutoring the local children from the nearby farmlands. The lessons went so well that the town mayor commissioned me to run a school and construction has begun on a brand new schoolhouse! From Silverpine to Stormwind and now Moonbrook -- who would have guessed I would see so much of Azeroth!nnWarm regards,nnStalvan MistmantleВсего через несколько дней после приезда я уже учил местных детей с окрестных ферм.  Уроки шли так хорошо, что мэр города поручил мне открыть школу, и началось строительство нового школьного дома!  От Серебряного бора до Штормграда, а теперь Лунная Заводь — кто бы мог подумать, что я увижу столько Азерота!nnС наилучшими пожеланиями,nnСталван МистмантлDear Noble Sir,nnWord of your need for a tutor for your children has traveled to me here in Goldshire, where I take up temporary residence in the Lion's Pride Inn. Due to the unfortunate state of events in the region, I was forced to abandon my post as Headmaster of the Moonbrook Schoolhouse. Please accept my application to serve as tutor for your offspring. Headmaster Crillian of the Academy can speak to you of my abilities if necessary.Досточтимый господин!$B$BДо меня дошли слухи, что вы ищете учителя для своих детей. Сейчас я остановился в Златоземье, в таверне "Гордость льва" – из-за произошедших в регионе событий мне пришлось покинуть пост директора школы в Луноречье. Я хотел бы стать учителем ваших детей. При необходимости вы можете поговорить с директором Академии Крилланом о моей компетентности.I shall travel to meet you in person when the winter rains subside and the roads are suitable for travel once again.nnUntil then,nnStalvan Mistmantle of SilverpineЯ приеду, чтобы лично с вами встретиться, когда зимние ливни закончатся и по дорогам снова станет можно ездить.$B$BС уважением,$B$BСталван Мистмантл из Серебряного бора. . .Giles, the boy, seems a bit rambunctious and will be a challenge to educate. However the elder daughter, Tilloa, seems exceptionally smart. I couldn't help but to notice her captivating beauty as well. She is on the cusp of womanhood now. Supposedly the Lord has arranged her marriage for next year. But I digress. This week I will accompany the family to their summer cottage near the Eastvale Logging Camp in Elwynn, close to the Red Ridge Mountains. I hope to write more while there....Джайлс, мальчик, показался мне непослушным, с его обучением, возможно, будут проблемы. А вот девочка постарше, Тиллоа, – исключительно сообразительный ребенок. Я также обратил внимание на ее пленительную красоту. Она уже превращается из подростка в женщину. Господин, кажется, в будущем году собирается выдать ее замуж... Но я что-то отвлекся. На этой неделе я отправлюсь со всем семейством в летний домик рядом с Лесопилкой Восточной Долины в Элвиннском лесе, это совсем недалеко от Красногорья. Рассчитываю там продолжить работу.. . .most strange and uncontrollable feeling. Never have I felt the way I did today. Whilst assisting Giles with his history lesson, Tilloa was outside tending to the flower garden. After a few minutes she came inside and placed a scarlet begonia in my open palm and smiled at me in such a way that my heart felt as though it was trembling within my chest. . . ....какое странное и неконтролируемое чувство. Я никогда еще не чувствовал ничего подобного. Пока я занимался с Джайлсом историей, Тиллоа прогуливалась в палисаднике снаружи. Через несколько минут она вернулась к нам, положила мне в ладонь ярко-красную бегонию и так улыбнулась мне, что у меня чуть сердце не выскочило из груди.... . .most certain that she shares the same feelings for me now. She even placed her hand on mine this morning. When she smiles, her eyes light up like glittering diamonds. Unspoken words pass between us. I can feel her in my pounding heart and heated veins....я более чем уверен, что она испытывает те же чувства, что и я. Она даже взяла меня за руку сегодня утром. Когда она смеется, ее глаза сверкают как бриллианты. Столько невысказанных слов между нами. Мое сердце стучит, как сумасшедшее, и огонь разливается по венам.. . .anger and fury the likes of which I never knew existed! How dare she. As I was instructing Giles in the meaning of numbers, Tilloa appears before me with a suitor, holding hands in public nonetheless! What an uncouth young man. Rather than introduce me properly, Tilloa simply said, "Oh that's just my tutor, Uncle Stalvan. He's a nice old man." Old! At that word my cheeks flushed with heat. I am but a few years older and yet she betrays. . ....меня переполняют гнев и ярость! Да как она смеет! Пока я занимался с Джайлсом арифметикой, вошла Тиллоа с каким-то ухажером, они невинно держались за руки! Какой-то неотесанный молодой человек. Вместо того чтобы представить меня как подобает, Тиллоа просто сказала: "О, это мой учитель, дядя Сталван". Дядя! Услышав такое, я почувствовал как пылают мои щеки. Я всего лишь на несколько лет старше! И еще... это предательство.... . .downward spiral of despair. First she mocks me and now she is engaged. The ungracious charlatan was pretending to love when truly she desired to hurt me all along. A black void lurks with in me now and it grows with each waking moment. The blood I shall spill pales in comparison to the tears I have shed. . .. . .нисходящая спираль отчаяния. Сначала она насмехается надо мной, а теперь обручена. Неблагодарная обманщица притворялась, что любит, а на деле хотела меня ранить. Во мне теперь таится чёрная пустота, и она растёт с каждым мгновением бодрствования. Кровь, что я пролью, бледнеет рядом со слезами, что я пролил. . .Tommy Joe -$B$BWith each passing hour, my heart withers from your absence. Oh, if only our folks could see beyond the silly crimes they have done to each other, and know that the only true crime is hate. Hate consumes, and I fear in these dimming times that hate will take hold of more than just our families.$B$BIf they realized this then we could, at long last, be together. It is for that day I hope, and for that day I live.$B$BYour love,$BMaybellТомми Джо -$B$BМое сердце увядает с каждой минутой, проведенной вдали от тебя. Ах, если бы только наши родственники могли забыть о своей глупой вражде и преступлениях и понять, что единственное настоящее преступление – это их взаимная ненависть! Ненависть убивает, и, боюсь, в это тяжелое время она овладеет не только нашими семьями.$B$BЕсли они это поймут, мы сможем быть вместе. Надеюсь, так оно и будет, я живу мечтами об этом.$B$BС любовью,$BМэйбеллHello William,nnIt's been years since we've spoken, but I trust you and your brother are well, and that your apothecary thrives.nnI must ask a favor of you, William. In short, my grandson Tommy Joe has lost his heart to young Maybell Maclure. And although they adore each other... our families, well our families have been feuding for years.Здравствуй, Уильям,nnПрошло много лет с нашего разговора, но я верю, что ты и твой брат в порядке и что твоя аптека процветает.nnМне надо попросить тебя об услуге, Уильям.  Коротко: мой внук Томми Джо потерял голову от юной Мейбелл Маклур.  И хотя они любят друг друга... наши семьи, ну, наши семьи враждуют много лет.Hello William, It's been years since we've spoken, but I trust you and your brother are well, and that your apothecary thrives. I must ask a favor of you, William. In short, my grandson Tommy Joe has lost his heart to young Maybell Maclure. And although they adore each other... our families, well our families have been feuding for years.Здравствуй, Вильям!
 
 Мы уже много лет не разговариваем, но я надеюсь, что у вас с братом все в порядке и что ваша аптека процветает.
@@ -3984,5 +3985,1197 @@ I. Тумблер включения
 <P align="right">
 -Горма Певец Ветров
 </P>
-
+"Creatures of all kinds populated these waters, and they were at Azshara's beck and call. Whenever she walked the bridges of Lathar'Lazal, nearby schools of exotic fish would array themselves in colorful patterns. She even kept a colossal sea giant bound to one of the lakes. She used her scepter to make him perform tricks and feats of strength, much to the delight of the watching Highborne. Curious night elves from the far corners of the empire journeyed to Lathar'Lazal to study the mythical creature and his habits."n</P>n</BODY></HTML>"Существа всех видов населяли эти воды, и все они подчинялись воле Азшары. Когда она проходила по мостам Латар'Лазала, стайки диковинных рыб поблизости выстраивались в пёстрые узоры. Она даже держала в одном из озёр огромного морского великана. С помощью скипетра она заставляла его показывать трюки и силу, к великой радости Высокорожденных, наблюдавших за этим. Любопытные ночные эльфы со всех концов империи стекались в Латар'Лазал, чтобы изучить мифическое существо и его повадки."n</P>n</BODY></HTML><HTML><BODY> <H2 align="center">Aluneth, Part One</H2> <HR/> <P> The wise and mirthful blue dragons were the first creatures on Azeroth to discover Aluneth. While manipulating the fabric of reality, they tapped into another realm of existence and made contact with the strange arcane entity. <BR/><BR/> The blue dragons loved unraveling mysteries and delving into the secrets of the universe. They were so intrigued by Aluneth's existence that they summoned the entity into the world for further study. <BR/><BR/>Aluneth immediately went on a rampage through the blue dragons' lair, the Nexus. The arcane presence destroyed countless rare artifacts and tomes of power before finally being contained. The dragons were not angry about what had happened--they were delighted by Aluneth's capricious nature. <BR/><BR/> After years of conducting harmless experiments on Aluneth, the blue dragons satisfied their curiosity and sent the entity back to its own realm. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Алунет, часть первая</H2>
+<HR/>
+<P>
+Мудрые и веселые синие драконы первыми на Азероте обнаружили Алунет. Манипулируя тканью реальности, они соприкоснулись с иным планом бытия и вошли в контакт со странной чародейской сущностью. 
+<BR/><BR/>
+Синие драконы любили разгадывать тайны и проникать в секреты вселенной. Они были так заинтригованы существованием Алунета, что призвали сущность в мир для дальнейшего изучения. 
+<BR/><BR/>Алунет тут же устроил погром в логове синих драконов, Нексусе. Чародейская сущность уничтожила бесчисленные редкие артефакты и книги силы, прежде чем ее удалось сдержать. Драконы не злились на случившееся — их восхитил капризный нрав Алунета.
+<BR/><BR/>
+Проведя годы безобидных опытов над Алунетом, синие драконы удовлетворили любопытство и вернули сущность в ее собственный мир.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Aluneth, Part One</H2> <HR/> <P> The wise and mirthful blue dragons were the first creatures on Azeroth to discover Aluneth. While manipulating the fabric of reality, they tapped into another realm of existence and made contact with the strange arcane entity. <BR/><BR/> The blue dragons loved unraveling mysteries and delving into the secrets of the universe. They were so intrigued by Aluneth's existence that they summoned the entity into the world for further study. <BR/><BR/> Aluneth immediately went on a rampage through the blue dragons' lair, the Nexus. The arcane presence destroyed countless rare artifacts and tomes of power before finally being contained. The dragons were not angry about what had happened--they were delighted by Aluneth's capricious nature. <BR/><BR/> After years of conducting harmless experiments on Aluneth, the blue dragons satisfied their curiosity and sent the entity back to its own realm. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Алунет, часть первая</H2>
+<HR/>
+<P>
+Мудрые и веселые синие драконы первыми на Азероте обнаружили Алунет. Манипулируя тканью реальности, они соприкоснулись с иным планом бытия и вошли в контакт со странной чародейской сущностью. 
+<BR/><BR/>
+Синие драконы любили разгадывать тайны и проникать в секреты вселенной. Они были так заинтригованы существованием Алунета, что призвали сущность в мир для дальнейшего изучения. 
+<BR/><BR/>Алунет тут же устроил погром в логове синих драконов, Нексусе. Чародейская сущность уничтожила бесчисленные редкие артефакты и книги силы, прежде чем ее удалось сдержать. Драконы не злились на случившееся — их восхитил капризный нрав Алунета.
+<BR/><BR/>
+Проведя годы безобидных опытов над Алунетом, синие драконы удовлетворили любопытство и вернули сущность в ее собственный мир.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Aluneth, Part Two</H2> <HR/> <P> From chapter forty-three of Ancient Magic and How to Wield It Without Destroying the World: <BR/><BR/> "And so we come to the story of the Highborne named Meitre and the source of his power, Aluneth. Few subjects are as hotly debated. Last year alone, five magi were treated for severe burns after their discussion of Meitre escalated into a fiery brawl. Let us put the rumors to rest and focus on the facts. <BR/><BR/>"Meitre lived during the height of the night elf empire, and he was one of his race's most gifted sorcerers. As the story goes, he spent years exploring the world in search of knowledge. His extensive travels brought him into contact with an unknown blue dragon, from whom Meitre discovered the existence of the arcane being named Aluneth and the otherworldly plane where it dwelled. <BR/><BR/> "The sorcerer never enslaved Aluneth--the being was far too strong and unwieldy for that. Yet Meitre found a way to draw power from the entity, thereby using its energies to enhance his own spells." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Алунет, часть вторая</H2>
+<HR/>
+<P>
+Из сорок третьей главы «Древней магии и того, как владеть ею, не разрушив мир»:
+<BR/><BR/>
+«Итак, мы подходим к истории высокорожденного по имени Мейтре и источника его силы, Алунета. Мало тем обсуждают так горячо. Только за прошлый год пятерых магов лечили от серьезных ожогов после того, как их спор о Мейтре перерос в огненную потасовку. Давайте положим конец слухам и сосредоточимся на фактах.
+<BR/><BR/>«Мейтре жил в эпоху расцвета империи ночных эльфов и был одним из самых одаренных колдунов своего народа. По преданию, он годами странствовал по миру в поисках знаний. Его долгие путешествия привели его к встрече с неизвестным синим драконом, от которого Мейтре узнал о существовании чародейской сущности по имени Алунет и о потустороннем измерении, где она обитала.
+<BR/><BR/>
+«Колдун никогда не порабощал Алунет — существо было слишком сильным и непокорным для этого. Но Мейтре нашел способ черпать силу из сущности, используя ее энергию для усиления собственных заклинаний».
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Aluneth, Part Two</H2> <HR/> <P> From chapter forty-three of Ancient Magic and How to Wield It Without Destroying the World: <BR/><BR/> "And so we come to the story of the Highborne named Meitre and the source of his power, Aluneth. Few subjects are as hotly debated. Last year alone, five magi were treated for severe burns after their discussion of Meitre escalated into a fiery brawl. Let us put the rumors to rest and focus on the facts. <BR/><BR/> "Meitre lived during the height of the night elf empire, and he was one of his race's most gifted sorcerers. As the story goes, he spent years exploring the world in search of knowledge. His extensive travels brought him into contact with an unknown blue dragon, from whom Meitre discovered the existence of the arcane being named Aluneth and the otherworldly plane where it dwelled. <BR/><BR/> "The sorcerer never enslaved Aluneth--the being was far too strong and unwieldy for that. Yet Meitre found a way to draw power from the entity, thereby using its energies to enhance his own spells." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Алунет, часть вторая</H2>
+<HR/>
+<P>
+Из сорок третьей главы «Древней магии и того, как владеть ею, не разрушив мир»:
+<BR/><BR/>
+«Итак, мы подходим к истории высокорожденного по имени Мейтре и источника его силы, Алунета. Мало тем обсуждают так горячо. Только за прошлый год пятерых магов лечили от серьезных ожогов после того, как их спор о Мейтре перерос в огненную потасовку. Давайте положим конец слухам и сосредоточимся на фактах.
+<BR/><BR/>«Мейтре жил в эпоху расцвета империи ночных эльфов и был одним из самых одаренных колдунов своего народа. По преданию, он годами странствовал по миру в поисках знаний. Его долгие путешествия привели его к встрече с неизвестным синим драконом, от которого Мейтре узнал о существовании чародейской сущности по имени Алунет и о потустороннем измерении, где она обитала.
+<BR/><BR/>
+«Колдун никогда не порабощал Алунет — существо было слишком сильным и непокорным для этого. Но Мейтре нашел способ черпать силу из сущности, используя ее энергию для усиления собственных заклинаний».
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Aluneth, Part Three</H2> <HR/> <P> From chapter fifty of Ancient Magic and How to Wield It Without Destroying the World, concerning the Burning Legion's first invasion of Azeroth: <BR/><BR/> "Most Highborne sorcerers sided with the Burning Legion and used their powers to help the demons invade the world. Meitre did not. He joined the night elf resistance and fought to defend the world. It was during these troubling years that Meitre mastered his connection with Aluneth. <BR/><BR/>"In one battle, he and a group of night elf defenders found themselves surrounded by an overwhelming force of demons. Death was imminent, but Meitre did not abandon hope. He called on Aluneth's energies and wove a mass teleportation spell that transported him and his comrades to safety. <BR/><BR/> "Let this be a lesson that what makes magi great is not only their ability to destroy but their ability to save lives. True wisdom is knowing the right time to use one instead of the other." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Алунет, часть третья</H2>
+<HR/>
+<P>
+Из пятидесятой главы «Древней магии и того, как владеть ею, не разрушив мир», о первом вторжении Пылающего Легиона в Азерот:
+<BR/><BR/>
+«Большинство высокорожденных колдунов встало на сторону Пылающего Легиона и использовало свою силу, чтобы помочь демонам вторгнуться в мир. Мейтре не сделал этого. Он присоединился к сопротивлению ночных эльфов и сражался, защищая мир. Именно в эти тяжелые годы Мейтре овладел своей связью с Алунетом.
+<BR/><BR/>«В одной битве он и отряд защитников-ночных эльфов оказались окружены превосходящими силами демонов. Смерть была близка, но Мейтре не утратил надежды. Он воззвал к энергии Алунета и сплел заклинание массовой телепортации, перенесшее его и товарищей в безопасность.
+<BR/><BR/>
+«Пусть это послужит уроком: величие магов — не только в умении разрушать, но и в умении спасать жизни. Истинная мудрость — знать подходящее время, чтобы выбрать одно вместо другого».
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Aluneth, Part Three</H2> <HR/> <P> From chapter fifty of Ancient Magic and How to Wield It Without Destroying the World, concerning the Burning Legion's first invasion of Azeroth: <BR/><BR/> "Most Highborne sorcerers sided with the Burning Legion and used their powers to help the demons invade the world. Meitre did not. He joined the night elf resistance and fought to defend the world. It was during these troubling years that Meitre mastered his connection with Aluneth. <BR/><BR/> "In one battle, he and a group of night elf defenders found themselves surrounded by an overwhelming force of demons. Death was imminent, but Meitre did not abandon hope. He called on Aluneth's energies and wove a mass teleportation spell that transported him and his comrades to safety. <BR/><BR/> "Let this be a lesson that what makes magi great is not only their ability to destroy but their ability to save lives. True wisdom is knowing the right time to use one instead of the other." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Алунет, часть третья</H2>
+<HR/>
+<P>
+Из пятидесятой главы «Древней магии и того, как владеть ею, не разрушив мир», о первом вторжении Пылающего Легиона в Азерот:
+<BR/><BR/>
+«Большинство высокорожденных колдунов встало на сторону Пылающего Легиона и использовало свою силу, чтобы помочь демонам вторгнуться в мир. Мейтре не сделал этого. Он присоединился к сопротивлению ночных эльфов и сражался, защищая мир. Именно в эти тяжелые годы Мейтре овладел своей связью с Алунетом.
+<BR/><BR/>«В одной битве он и отряд защитников-ночных эльфов оказались окружены превосходящими силами демонов. Смерть была близка, но Мейтре не утратил надежды. Он воззвал к энергии Алунета и сплел заклинание массовой телепортации, перенесшее его и товарищей в безопасность.
+<BR/><BR/>
+«Пусть это послужит уроком: величие магов — не только в умении разрушать, но и в умении спасать жизни. Истинная мудрость — знать подходящее время, чтобы выбрать одно вместо другого».
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Aluneth, Part Eight</H2> <HR/> <P> An excerpt from Fire in the North: The Battle between Aegwynn and Sargeras, by the historian Llore: <BR/><BR/> "Of all the trials Aegwynn faced, of all the foes she fought, none rivaled Sargeras. In the frozen wastes of Northrend, the Guardian confronted the ruler of the Burning Legion. <BR/><BR/> "This was not Sargeras in his true form, only an avatar containing a portion of his strength. Even so, Aegwynn's opponent was powerful beyond measure. <BR/><BR/>"Aegwynn raised Aluneth high and called down a storm of arcane magic to annihilate Sargeras. Nothing happened. The entity bound to Aegwynn's weapon resisted her command. As she struggled to assert her will over Aluneth, Sargeras launched a furious assault against the Guardian. <BR/><BR/> "Ultimately, Aegwynn put Aluneth aside and opted for a more reliable weapon. She summoned Atiesh, a mighty staff passed from Guardian to Guardian, and renewed her attack against Sargeras." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Алунет, часть восьмая</H2>
+<HR/>
+<P>
+Фрагмент из книги «Огонь на севере: Битва между Эгвинн и Саргерасом», написанной историком Ллором:
+<BR/><BR/>
+«Из всех испытаний, с которыми столкнулась Эгвинн, и всех врагов, с которыми она сражалась, никто не был столь же грозен, как Саргерас. На ледяных пустошах Нордскола Хранительница столкнулась с правителем Пылающего Легиона.
+<BR/><BR/>
+«Это был не Саргерас в своей истинной форме, лишь аватар, вмещавший часть его силы. И всё же противник Эгвинн был ей не по силам.
+<BR/><BR/>«Эгвинн высоко подняла Алунет и призвала бурю арканной магии, чтобы уничтожить Саргераса. Ничего не произошло. Сущность, связанная с оружием Эгвинн, сопротивлялась её приказу. Пока она боролась, чтобы подчинить Алунет своей воле, Саргерас обрушил яростную атаку на Хранительницу.
+<BR/><BR/>
+"В конечном счёте Эгвинн отложила Алунет в сторону и выбрала более надёжное оружие. Она призвала Атиеш, могучий посох, передаваемый от хранителя к хранителю, и возобновила атаку против Саргераса.
+"</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Aluneth, Part Eight</H2> <HR/> <P> An excerpt from Fire in the North: The Battle between Aegwynn and Sargeras, by the historian Llore: <BR/><BR/> "Of all the trials Aegwynn faced, of all the foes she fought, none rivaled Sargeras. In the frozen wastes of Northrend, the Guardian confronted the ruler of the Burning Legion. <BR/><BR/> "This was not Sargeras in his true form, only an avatar containing a portion of his strength. Even so, Aegwynn's opponent was powerful beyond measure. <BR/><BR/> "Aegwynn raised Aluneth high and called down a storm of arcane magic to annihilate Sargeras. Nothing happened. The entity bound to Aegwynn's weapon resisted her command. As she struggled to assert her will over Aluneth, Sargeras launched a furious assault against the Guardian. <BR/><BR/> "Ultimately, Aegwynn put Aluneth aside and opted for a more reliable weapon. She summoned Atiesh, a mighty staff passed from Guardian to Guardian, and renewed her attack against Sargeras." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Алунет, часть восьмая</H2>
+<HR/>
+<P>
+Фрагмент из книги «Огонь на севере: Битва между Эгвинн и Саргерасом», написанной историком Ллором:
+<BR/><BR/>
+«Из всех испытаний, с которыми столкнулась Эгвинн, и всех врагов, с которыми она сражалась, никто не был столь же грозен, как Саргерас. На ледяных пустошах Нордскола Хранительница столкнулась с правителем Пылающего Легиона.
+<BR/><BR/>
+«Это был не Саргерас в своей истинной форме, лишь аватар, вмещавший часть его силы. И всё же противник Эгвинн был ей не по силам.
+<BR/><BR/>«Эгвинн высоко подняла Алунет и призвала бурю арканной магии, чтобы уничтожить Саргераса. Ничего не произошло. Сущность, связанная с оружием Эгвинн, сопротивлялась её приказу. Пока она боролась, чтобы подчинить Алунет своей воле, Саргерас обрушил яростную атаку на Хранительницу.
+<BR/><BR/>
+"В конечном счёте Эгвинн отложила Алунет в сторону и выбрала более надёжное оружие. Она призвала Атиеш, могучий посох, передаваемый от хранителя к хранителю, и возобновила атаку против Саргераса.
+"</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Aluneth, Part Eleven</H2> <HR/> <P> An excerpt from The Fate of Aegwynn, by the historian Llore: <BR/><BR/> "When Aegwynn learned of Medivh's actions, she confronted him. Mother and child unleashed the full fury of their magics upon each other in a battle that would decide Azeroth's future. <BR/><BR/> "Even with Aluneth at her command, Aegwynn could not best Medivh. She only narrowly survived her encounter with the corrupted Guardian. <BR/><BR/>"Medivh was later vanquished, but that brought Aegwynn little solace. She was tormented by what had become of her son-by the darkness that she had unwittingly passed to him. For a time, Aegwynn retreated from society, and she entrusted Aluneth to the Kirin Tor of Dalaran. <BR/><BR/> "To prevent anyone from abusing Aluneth's power, the Kirin Tor locked the greatstaff away. For years, it would remain in an enchanted vault, under the watchful eyes of blue dragons." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Алунет, часть одиннадцатая</H2>
+<HR/>
+<P>
+Отрывок из «Судьбы Эгвинн», историк Ллор:
+<BR/><BR/>
+«Узнав о делах Медива, Эгвинн пришла к нему. Мать и дитя обрушили друг на друга всю мощь своей магии в битве, что решила будущее Азерота. 
+<BR/><BR/>
+«Даже с Алунетом в своей власти Эгвинн не смогла одолеть Медива. Она лишь чудом выжила в схватке с оскверненным Хранителем.
+<BR/><BR/>«Медив был позже повержен, но это принесло Эгвинн мало утешения. Её терзало то, что стало с ее сыном — тьма, которую она невольно передала ему. Некоторое время Эгвинн уединилась от общества и доверила Алунет Кирин Тору Даларана.
+<BR/><BR/>
+"Чтобы никто не злоупотребил силой Алунета, Кирин Тор заперли великий посох в заколдованном хранилище. Годами он оставался там, под пристальным взглядом синих драконов.
+"</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Aluneth, Part Eleven</H2> <HR/> <P> An excerpt from The Fate of Aegwynn, by the historian Llore: <BR/><BR/> "When Aegwynn learned of Medivh's actions, she confronted him. Mother and child unleashed the full fury of their magics upon each other in a battle that would decide Azeroth's future. <BR/><BR/> "Even with Aluneth at her command, Aegwynn could not best Medivh. She only narrowly survived her encounter with the corrupted Guardian. <BR/><BR/> "Medivh was later vanquished, but that brought Aegwynn little solace. She was tormented by what had become of her son-by the darkness that she had unwittingly passed to him. For a time, Aegwynn retreated from society, and she entrusted Aluneth to the Kirin Tor of Dalaran. <BR/><BR/> "To prevent anyone from abusing Aluneth's power, the Kirin Tor locked the greatstaff away. For years, it would remain in an enchanted vault, under the watchful eyes of blue dragons." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Алунет, часть одиннадцатая</H2>
+<HR/>
+<P>
+Отрывок из «Судьбы Эгвинн», историк Ллор:
+<BR/><BR/>
+«Узнав о делах Медива, Эгвинн пришла к нему. Мать и дитя обрушили друг на друга всю мощь своей магии в битве, что решила будущее Азерота. 
+<BR/><BR/>
+«Даже с Алунетом в своей власти Эгвинн не смогла одолеть Медива. Она лишь чудом выжила в схватке с оскверненным Хранителем.
+<BR/><BR/>«Медив был позже повержен, но это принесло Эгвинн мало утешения. Её терзало то, что стало с ее сыном — тьма, которую она невольно передала ему. Некоторое время Эгвинн уединилась от общества и доверила Алунет Кирин Тору Даларана.
+<BR/><BR/>
+"Чтобы никто не злоупотребил силой Алунета, Кирин Тор заперли великий посох в заколдованном хранилище. Годами он оставался там, под пристальным взглядом синих драконов.
+"</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Felo'melorn, Part Four</H2> <HR/> <P> An account of the battle between the death knight Arthas and Anasterian Sunstrider during the attack on Quel'Thalas, from the personal writings of the former priestess Liadrin: <BR/><BR/> "All fighting came to a halt. Silence fell over the battlefield. I watched from a distance, helpless as the former prince Arthas cast a spell freezing Anasterian in a coat of ice. The king cast a counterspell, freeing himself as the death knight advanced. Felo'melorn and Frostmourne met, the strident clash of their impact rolling out over the ice and across the blood-drenched tiles. <BR/><BR/>"The force of their meeting cleaved Felo'melorn, Flamestrike, in half. Arthas's swing continued, severing the right leg of our aged, beloved king. Even as Anasterian dropped to his remaining knee, he struck out, burying his broken blade in the death knight's thigh. Arthas whirled Frostmourne up, over, and down, thrusting it to the hilt behind Anasterian's collarbone and deep into his chest. <BR/><BR/> "The death knight yanked his blade free; Anasterian pitched forward onto the ice. <BR/><BR/> "The great king of the high elves was dead. And for many of us that day, our hopes and our hearts died with him." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Фело'мелорн, часть четвёртая</H2>
+<HR/>
+<P>
+Отчёт о битве между рыцарем смерти Артасом и Анастерианом Солнечным Странником во время нападения на Кель'Талас, из личных записей бывшей жрицы Лиадрин:
+<BR/><BR/>
+«Все сражения прекратились. Тишина опустилась на поле боя. Я наблюдала издалека, бессильная, как бывший принц Артас наложил заклинание, замораживая Анастериана в ледяную оболочку. Король наложил контрзаклинание, освободив себя, пока рыцарь смерти продвигался вперёд. Фело'мелорн и Ледяная Скорбь столкнулись, их громовой удар отозвался по льду и по кроваво‑пропитанным плиткам.
+<BR/><BR/>Сила их столкновения расколола Фело'мелорн, Огненный столб, надвое. Удар Артаса продолжился и отсёк правую ногу нашего старого любимого короля. Даже когда Анастериан опустился на оставшееся колено, он нанёс удар, вонзив обломок клинка в бедро рыцаря смерти. Артас взмахнул Ледяной Скорбью — вверх, через голову и вниз, — вонзая её по рукоять за ключицей Анастериана и глубоко в грудь.
+<BR/><BR/>
+«Рыцарь смерти вырвал свой клинок; Анастериан бросился вперёд на лёд.
+<BR/><BR/>
+«Великий король высших эльфов умер. И для многих из нас в тот день наши надежды и сердца умерли вместе с ним».
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Felo'melorn, Part Four</H2> <HR/> <P> An account of the battle between the death knight Arthas and Anasterian Sunstrider during the attack on Quel'Thalas, from the personal writings of the former priestess Liadrin: <BR/><BR/> "All fighting came to a halt. Silence fell over the battlefield. I watched from a distance, helpless as the former prince Arthas cast a spell freezing Anasterian in a coat of ice. The king cast a counterspell, freeing himself as the death knight advanced. Felo'melorn and Frostmourne met, the strident clash of their impact rolling out over the ice and across the blood-drenched tiles. <BR/><BR/> "The force of their meeting cleaved Felo'melorn, Flamestrike, in half. Arthas's swing continued, severing the right leg of our aged, beloved king. Even as Anasterian dropped to his remaining knee, he struck out, burying his broken blade in the death knight's thigh. Arthas whirled Frostmourne up, over, and down, thrusting it to the hilt behind Anasterian's collarbone and deep into his chest. <BR/><BR/> "The death knight yanked his blade free; Anasterian pitched forward onto the ice. <BR/><BR/> "The great king of the high elves was dead. And for many of us that day, our hopes and our hearts died with him." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Фело'мелорн, часть четвёртая</H2>
+<HR/>
+<P>
+Отчёт о битве между рыцарем смерти Артасом и Анастерианом Солнечным Странником во время нападения на Кель'Талас, из личных записей бывшей жрицы Лиадрин:
+<BR/><BR/>
+«Все сражения прекратились. Тишина опустилась на поле боя. Я наблюдала издалека, бессильная, как бывший принц Артас наложил заклинание, замораживая Анастериана в ледяную оболочку. Король наложил контрзаклинание, освободив себя, пока рыцарь смерти продвигался вперёд. Фело'мелорн и Ледяная Скорбь столкнулись, их громовой удар отозвался по льду и по кроваво‑пропитанным плиткам.
+<BR/><BR/>Сила их столкновения расколола Фело'мелорн, Огненный столб, надвое. Удар Артаса продолжился и отсёк правую ногу нашего старого любимого короля. Даже когда Анастериан опустился на оставшееся колено, он нанёс удар, вонзив обломок клинка в бедро рыцаря смерти. Артас взмахнул Ледяной Скорбью — вверх, через голову и вниз, — вонзая её по рукоять за ключицей Анастериана и глубоко в грудь.
+<BR/><BR/>
+«Рыцарь смерти вырвал свой клинок; Анастериан бросился вперёд на лёд.
+<BR/><BR/>
+«Великий король высших эльфов умер. И для многих из нас в тот день наши надежды и сердца умерли вместе с ним».
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Felo'melorn, Part Eight</H2> <HR/> <P> An account of Kael'thas Sunstrider's battle with the death knight Arthas, from the personal writings of Kael'thas: <BR/><BR/> "The death knight charged, his blade, Frostmourne, arcing down. I blocked with my staff, but it was no use; the stave shattered. It was then that I revealed my surprise... <BR/><BR/> "Felo'melorn. Flamestrike, mended, made whole once again. It burned with righteous fury as our two swords clashed. Each of us held steady, blades pressed tight. I smiled and asked Arthas if he remembered Felo'melorn. <BR/><BR/> "He snidely replied that he saw it snap beneath Frostmourne in the instant before he slew my father. When he shoved me back, I told him that I had found the blade, had it reforged... <BR/><BR/>"'Broken swords are weak where they are mended, elf,' the despicable former prince said. <BR/><BR/> "'Human swords, perhaps,' I replied. And I knew... that day I knew this one thing at least: I might not win, but Felo'melorn would not be broken again. <BR/><BR/> "Filled with renewed purpose, I attacked." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Фело'мелорн, часть восьмая</H2>
+<HR/>
+<P>
+Отчёт о битве Кель'таса Солнечного Странника с рыцарем смерти Артасом, из личных записей Кель'таса:
+<BR/><BR/>
+"Рыцарь смерти бросился вперёд, занося Ледяную Скорбь для удара сверху. Я попытался блокировать удар своим посохом, но это было бесполезно: посох раскололся. И тогда я раскрыл свой сюрприз...
+<BR/><BR/>
+"Фело'мелорн. Огненный столб, отремонтирован, снова цел. Он горел праведным гневом, когда наши два меча столкнулись. Мы оба держались стойко, клинки скрестились. Я улыбнулся и спросил Артаса, помнит ли он Фело'мелорн.
+<BR/><BR/>
+"Он с усмешкой ответил, что видел, как тот сломался под ударом Ледяной Скорби, когда убивал моего отца. Когда он оттолкнул меня, я сказал, что нашёл клинок и отдал его на перековку...
+<BR/><BR/>"«Сломанные мечи слабы там, где их склеили, эльф», — сказал презренный бывший принц.
+<BR/><BR/>
+"«Людские мечи — возможно», — ответил я. И я знал... в тот день я знал хотя бы одно: могу и не победить, но Фело'мелорн больше не сломают. 
+<BR/><BR/>
+"Исполнившись новой цели, я пошёл в атаку." 
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Felo'melorn, Part Eight</H2> <HR/> <P> An account of Kael'thas Sunstrider's battle with the death knight Arthas, from the personal writings of Kael'thas: <BR/><BR/> "The death knight charged, his blade, Frostmourne, arcing down. I blocked with my staff, but it was no use; the stave shattered. It was then that I revealed my surprise... <BR/><BR/> "Felo'melorn. Flamestrike, mended, made whole once again. It burned with righteous fury as our two swords clashed. Each of us held steady, blades pressed tight. I smiled and asked Arthas if he remembered Felo'melorn. <BR/><BR/> "He snidely replied that he saw it snap beneath Frostmourne in the instant before he slew my father. When he shoved me back, I told him that I had found the blade, had it reforged... <BR/><BR/> "'Broken swords are weak where they are mended, elf,' the despicable former prince said. <BR/><BR/> "'Human swords, perhaps,' I replied. And I knew... that day I knew this one thing at least: I might not win, but Felo'melorn would not be broken again. <BR/><BR/> "Filled with renewed purpose, I attacked." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Фело'мелорн, часть восьмая</H2>
+<HR/>
+<P>
+Отчёт о битве Кель'таса Солнечного Странника с рыцарем смерти Артасом, из личных записей Кель'таса:
+<BR/><BR/>
+"Рыцарь смерти бросился вперёд, занося Ледяную Скорбь для удара сверху. Я попытался блокировать удар своим посохом, но это было бесполезно: посох раскололся. И тогда я раскрыл свой сюрприз...
+<BR/><BR/>
+"Фело'мелорн. Огненный столб, отремонтирован, снова цел. Он горел праведным гневом, когда наши два меча столкнулись. Мы оба держались стойко, клинки скрестились. Я улыбнулся и спросил Артаса, помнит ли он Фело'мелорн.
+<BR/><BR/>
+"Он с усмешкой ответил, что видел, как тот сломался под ударом Ледяной Скорби, когда убивал моего отца. Когда он оттолкнул меня, я сказал, что нашёл клинок и отдал его на перековку...
+<BR/><BR/>"«Сломанные мечи слабы там, где их склеили, эльф», — сказал презренный бывший принц.
+<BR/><BR/>
+"«Людские мечи — возможно», — ответил я. И я знал... в тот день я знал хотя бы одно: могу и не победить, но Фело'мелорн больше не сломают. 
+<BR/><BR/>
+"Исполнившись новой цели, я пошёл в атаку." 
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Felo'melorn, Part Eleven</H2> <HR/> <P> Excerpt from a speech given by Aethas Sunreaver: <BR/><BR/> "My brothers, in the time since the Sunreavers' expulsion from the Kirin Tor, we have endeavored to secure readmission. I tell you now that the key to our salvation exists... it exists within the frozen black halls of Icecrown Citadel, in the possession of a fallen elf--Lyandra Sunstrider. <BR/><BR/>"She dwells there now as a reanimated shell of her former self, but I have learned that it is Lyandra who holds the infamous blade of kings, Felo'melorn. Flamestrike. It has been trusted to remain in her keeping by the Lich King himself, to aid in battle against the Legion. Lyandra was obsessed with the blade while she was among the living, and when she ventured to Icecrown to claim it, that obsession proved to be her downfall. However, Lyandra's tragic misstep provides us with an opportunity... <BR/><BR/> "An opportunity for the Sunreavers to retake our rightful place... among the Kirin Tor!" </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Фело'мелорн, часть одиннадцатая</H2>
+<HR/>
+<P>
+Отрывок из речи Этаса, Похитителя Солнца:
+<BR/><BR/>
+"Братья мои, с тех пор как Похитители Солнца были изгнаны из Кирин Тора, мы стремились вернуться в Кирин Тор. Я говорю вам сейчас, что ключ к нашему спасению существует... он находится в замёрзших чёрных залах Цитадели Ледяной Короны, во владении падшей эльфийки — Лиандры Солнечной Странницы.
+"<BR/><BR/>«Теперь она обитает там как ожившая оболочка себя прежней, но я узнал, что именно Лиандра владеет печально известным клинком королей, Фело'мелорном. Огненный столб. Сам Король-лич оставил его на её попечении, чтобы помочь в битве против Легиона. Лиандра была одержима клинком, пока была жива, и когда она отправилась в Ледяную Корону, чтобы завладеть им, эта одержимость стала причиной её падения. Однако трагическая ошибка Лиандры предоставляет нам возможность...
+<BR/><BR/>
+"Возможность для Похитителей Солнца вернуть себе законное место... в Кирин Торе!
+"</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Felo'melorn, Part Eleven</H2> <HR/> <P> Excerpt from a speech given by Aethas Sunreaver: <BR/><BR/> "My brothers, in the time since the Sunreavers' expulsion from the Kirin Tor, we have endeavored to secure readmission. I tell you now that the key to our salvation exists... it exists within the frozen black halls of Icecrown Citadel, in the possession of a fallen elf--Lyandra Sunstrider. <BR/><BR/> "She dwells there now as a reanimated shell of her former self, but I have learned that it is Lyandra who holds the infamous blade of kings, Felo'melorn. Flamestrike. It has been trusted to remain in her keeping by the Lich King himself, to aid in battle against the Legion. Lyandra was obsessed with the blade while she was among the living, and when she ventured to Icecrown to claim it, that obsession proved to be her downfall. However, Lyandra's tragic misstep provides us with an opportunity... <BR/><BR/> "An opportunity for the Sunreavers to retake our rightful place... among the Kirin Tor!" </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Фело'мелорн, часть одиннадцатая</H2>
+<HR/>
+<P>
+Отрывок из речи Этаса, Похитителя Солнца:
+<BR/><BR/>
+"Братья мои, с тех пор как Похитители Солнца были изгнаны из Кирин Тора, мы стремились вернуться в Кирин Тор. Я говорю вам сейчас, что ключ к нашему спасению существует... он находится в замёрзших чёрных залах Цитадели Ледяной Короны, во владении падшей эльфийки — Лиандры Солнечной Странницы.
+"<BR/><BR/>«Теперь она обитает там как ожившая оболочка себя прежней, но я узнал, что именно Лиандра владеет печально известным клинком королей, Фело'мелорном. Огненный столб. Сам Король-лич оставил его на её попечении, чтобы помочь в битве против Легиона. Лиандра была одержима клинком, пока была жива, и когда она отправилась в Ледяную Корону, чтобы завладеть им, эта одержимость стала причиной её падения. Однако трагическая ошибка Лиандры предоставляет нам возможность...
+<BR/><BR/>
+"Возможность для Похитителей Солнца вернуть себе законное место... в Кирин Торе!
+"</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Ebonchill, Part Four</H2> <HR/> <P> During Alodi's tenure as Guardian, he used Ebonchill to hunt down every demon that stalked the lands of Azeroth. Many records tell of him calling down vicious ice storms to overwhelm his enemies, or encasing the Legion's agents in solid blocks of ice before exiling them from the world. <BR/><BR/> Near the end of Alodi's one hundred years of service as Guardian, he turned his attention to his apprentices. He had trained and tutored many young magi in the ways of the arcane. They had become the family that he had never had, and he treated them all as his own sons and daughters. <BR/><BR/>Alodi decided to pass on Ebonchill to one of these learned apprentices. He did not choose the most powerful. More important to Alodi were compassion, wisdom, and comradery. After much consideration, he entrusted his greatstaff to the apprentice who most embodied these traits. <BR/><BR/> So began a tradition of bequeathing Ebonchill that would endure for millennia. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Эбончилл, часть четвёртая</H2>
+<HR/>
+<P>
+Во время правления Алоди в качестве Стража он использовал Эбончилл, чтобы выслеживать каждого демона, преследующего земли Азерота. Многочисленные хроники рассказывают, как он вызывал свирепые ледяные бури, чтобы подавить своих врагов, или заключал прислужников Легиона в глыбы льда, прежде чем изгонять их из мира.
+<BR/><BR/>
+Ближе к концу ста лет службы Алоди в качестве Стража он переключил внимание на своих учеников. Он обучал и наставлял многих молодых магов тайнам арканы. Они стали семьёй, которой у него никогда не было, и он относился к ним как к своим сыновьям и дочерям.
+<BR/><BR/>Алоди решил передать Эбонохлад одному из этих учёных учеников. Он выбрал не самого сильного. Для Алоди важнее были сострадание, мудрость и товарищество. После долгих раздумий он вверил свой великий посох ученику, что воплощал эти качества лучше всех.
+<BR/><BR/>
+Так началась традиция передавать Эбонохлад, что продлится тысячелетия.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Ebonchill, Part Four</H2> <HR/> <P> During Alodi's tenure as Guardian, he used Ebonchill to hunt down every demon that stalked the lands of Azeroth. Many records tell of him calling down vicious ice storms to overwhelm his enemies, or encasing the Legion's agents in solid blocks of ice before exiling them from the world. <BR/><BR/> Near the end of Alodi's one hundred years of service as Guardian, he turned his attention to his apprentices. He had trained and tutored many young magi in the ways of the arcane. They had become the family that he had never had, and he treated them all as his own sons and daughters. <BR/><BR/> Alodi decided to pass on Ebonchill to one of these learned apprentices. He did not choose the most powerful. More important to Alodi were compassion, wisdom, and comradery. After much consideration, he entrusted his greatstaff to the apprentice who most embodied these traits. <BR/><BR/> So began a tradition of bequeathing Ebonchill that would endure for millennia. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Эбончилл, часть четвёртая</H2>
+<HR/>
+<P>
+Во время правления Алоди в качестве Стража он использовал Эбончилл, чтобы выслеживать каждого демона, преследующего земли Азерота. Многочисленные хроники рассказывают, как он вызывал свирепые ледяные бури, чтобы подавить своих врагов, или заключал прислужников Легиона в глыбы льда, прежде чем изгонять их из мира.
+<BR/><BR/>
+Ближе к концу ста лет службы Алоди в качестве Стража он переключил внимание на своих учеников. Он обучал и наставлял многих молодых магов тайнам арканы. Они стали семьёй, которой у него никогда не было, и он относился к ним как к своим сыновьям и дочерям.
+<BR/><BR/>Алоди решил передать Эбонохлад одному из этих учёных учеников. Он выбрал не самого сильного. Для Алоди важнее были сострадание, мудрость и товарищество. После долгих раздумий он вверил свой великий посох ученику, что воплощал эти качества лучше всех.
+<BR/><BR/>
+Так началась традиция передавать Эбонохлад, что продлится тысячелетия.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Ebonchill, Part Five</H2> <HR/> <P> All was well with the Council of Tirisfal until the rise of Guardian Aegwynn. The gifted mage grew suspicious of the order. She believed that the council was abusing its power by manipulating the politics of human kingdoms. At the end of her one hundred years of service, she refused to step down as Guardian. <BR/><BR/> Aegwynn's disobedience eventually forced the council's hand. It formed the Tirisgarde, a group of talented magi charged with hunting down and subduing the wayward Guardian. <BR/><BR/> Among the Tirisgarde was a promising but arrogant young spellcaster named Tarthen. His aging master had long ago inherited Ebonchill, and he was in the process of choosing which apprentice would take it up next. <BR/><BR/>Tarthen fully expected to receive the greatstaff. He eclipsed his fellow apprentices in raw power and potential. But Tarthen's master put little weight in such things. <BR/><BR/> When the day of the ceremony came, the elderly mage gave Ebonchill to another apprentice--one who embodied the qualities of compassion, wisdom, and comradery. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Эбончилл, часть пятая</H2>
+<HR/>
+<P>
+В Совете Тирисфаля всё было спокойно, пока не появилась Хранительница Эгвинн. Одарённая чародейка стала подозревать орден в злоупотреблении властью. Она полагала, что Совет вмешивается в политику человеческих королевств. По завершении ста лет службы она отказалась покинуть пост Хранителя.
+<BR/><BR/>
+Неповиновение Эгвинн в конечном итоге заставило совет действовать. Был создан Тирисгард — группа талантливых магов, которым поручили найти и подчинить непокорную Хранительницу.
+<BR/><BR/>
+Среди Тирисгарда был многообещающий, но надменный молодой заклинатель по имени Тартен. Его стареющий наставник давно унаследовал Эбончилл, и как раз выбирал ученика, которому передаст посох.
+<BR/><BR/>Тартен был совершенно уверен, что получит великий посох. Он превосходил своих товарищей-учеников грубой силой и задатками. Но наставник Тартена мало ценил такое. 
+<BR/><BR/>
+Когда настал день обряда, пожилой маг отдал Эбонохлад другому ученику — тому, кто воплощал сострадание, мудрость и товарищество.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Ebonchill, Part Five</H2> <HR/> <P> All was well with the Council of Tirisfal until the rise of Guardian Aegwynn. The gifted mage grew suspicious of the order. She believed that the council was abusing its power by manipulating the politics of human kingdoms. At the end of her one hundred years of service, she refused to step down as Guardian. <BR/><BR/> Aegwynn's disobedience eventually forced the council's hand. It formed the Tirisgarde, a group of talented magi charged with hunting down and subduing the wayward Guardian. <BR/><BR/> Among the Tirisgarde was a promising but arrogant young spellcaster named Tarthen. His aging master had long ago inherited Ebonchill, and he was in the process of choosing which apprentice would take it up next. <BR/><BR/> Tarthen fully expected to receive the greatstaff. He eclipsed his fellow apprentices in raw power and potential. But Tarthen's master put little weight in such things. <BR/><BR/> When the day of the ceremony came, the elderly mage gave Ebonchill to another apprentice--one who embodied the qualities of compassion, wisdom, and comradery. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Эбончилл, часть пятая</H2>
+<HR/>
+<P>
+В Совете Тирисфаля всё было спокойно, пока не появилась Хранительница Эгвинн. Одарённая чародейка стала подозревать орден в злоупотреблении властью. Она полагала, что Совет вмешивается в политику человеческих королевств. По завершении ста лет службы она отказалась покинуть пост Хранителя.
+<BR/><BR/>
+Неповиновение Эгвинн в конечном итоге заставило совет действовать. Был создан Тирисгард — группа талантливых магов, которым поручили найти и подчинить непокорную Хранительницу.
+<BR/><BR/>
+Среди Тирисгарда был многообещающий, но надменный молодой заклинатель по имени Тартен. Его стареющий наставник давно унаследовал Эбончилл, и как раз выбирал ученика, которому передаст посох.
+<BR/><BR/>Тартен был совершенно уверен, что получит великий посох. Он превосходил своих товарищей-учеников грубой силой и задатками. Но наставник Тартена мало ценил такое. 
+<BR/><BR/>
+Когда настал день обряда, пожилой маг отдал Эбонохлад другому ученику — тому, кто воплощал сострадание, мудрость и товарищество.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Ebonchill, Part Seven</H2> <HR/> <P> An excerpt from a missive sent to the Council of Tirisfal: <BR/><BR/> "We have studied the residual magics at the battle site. Here is our assessment of what transpired. <BR/><BR/> "Tarthen confronted Aegwynn in Stranglethorn Vale. In terms of the power used by the two magi, the duel that ensued was one of the greatest to have ever occurred between a Tirisgarde and the renegade Guardian. But it was also one of the shortest. <BR/><BR/>"Tarthen bore Ebonchill in battle--the greatstaff reported stolen some months ago. When he unleashed the weapon's stored power on Aegwynn, she immediately turned the energies back on him with a counterspell. A storm of frost magic surged over Tarthen, encasing him in a layer of diamond-hard ice. <BR/><BR/> "Despite the hot weather in the region, Tarthen was still frozen solid when we found him. It took considerable effort to thaw his corpse and free Ebonchill from his lifeless hand." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Черный Хлад, часть седьмая</H2>
+<HR/>
+<P>
+Отрывок из послания Совету Тирисфаля:
+<BR/><BR/>
+«Мы изучили остаточную магию на месте битвы. Вот наша оценка случившегося.
+<BR/><BR/>
+«Тартен сошелся с Эгвинн в Тернистой долине. Судя по силе двух магов, последовавшая дуэль была одной из величайших между тирисгардом и отступным Хранителем. Но и одной из самых коротких. 
+<BR/><BR/>«Тартен нес в бой Черный Хлад — великий посох, о краже которого сообщали несколько месяцев назад. Когда он обрушил на Эгвинн накопленную силу оружия, она сразу обратила энергию на него контрзаклинанием. Буря магии льда накрыла Тартена, сковав его коркой льда твердости алмаза.
+<BR/><BR/>
+«Несмотря на жару в тех краях, Тартен был полностью заморожен, когда мы его нашли. Нам пришлось немало потрудиться, чтобы разморозить его тело и вынуть Черный Хлад из его безжизненной руки.»
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Ebonchill, Part Seven</H2> <HR/> <P> An excerpt from a missive sent to the Council of Tirisfal: <BR/><BR/> "We have studied the residual magics at the battle site. Here is our assessment of what transpired. <BR/><BR/> "Tarthen confronted Aegwynn in Stranglethorn Vale. In terms of the power used by the two magi, the duel that ensued was one of the greatest to have ever occurred between a Tirisgarde and the renegade Guardian. But it was also one of the shortest. <BR/><BR/> "Tarthen bore Ebonchill in battle--the greatstaff reported stolen some months ago. When he unleashed the weapon's stored power on Aegwynn, she immediately turned the energies back on him with a counterspell. A storm of frost magic surged over Tarthen, encasing him in a layer of diamond-hard ice. <BR/><BR/> "Despite the hot weather in the region, Tarthen was still frozen solid when we found him. It took considerable effort to thaw his corpse and free Ebonchill from his lifeless hand." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Черный Хлад, часть седьмая</H2>
+<HR/>
+<P>
+Отрывок из послания Совету Тирисфаля:
+<BR/><BR/>
+«Мы изучили остаточную магию на месте битвы. Вот наша оценка случившегося.
+<BR/><BR/>
+«Тартен сошелся с Эгвинн в Тернистой долине. Судя по силе двух магов, последовавшая дуэль была одной из величайших между тирисгардом и отступным Хранителем. Но и одной из самых коротких. 
+<BR/><BR/>«Тартен нес в бой Черный Хлад — великий посох, о краже которого сообщали несколько месяцев назад. Когда он обрушил на Эгвинн накопленную силу оружия, она сразу обратила энергию на него контрзаклинанием. Буря магии льда накрыла Тартена, сковав его коркой льда твердости алмаза.
+<BR/><BR/>
+«Несмотря на жару в тех краях, Тартен был полностью заморожен, когда мы его нашли. Нам пришлось немало потрудиться, чтобы разморозить его тело и вынуть Черный Хлад из его безжизненной руки.»
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Ebonchill, Part Eight</H2> <HR/> <P> The Council of Tirisfal magi who recovered Ebonchill returned the greatstaff to its owner. Over the following years, the tradition of handing down the weapon from master to apprentice continued. Many of these magi used Ebonchill to protect Azeroth from demons, but not the human named Arrexis. <BR/><BR/> Arrexis was a lover of knowledge. For days on end, he would lock himself in his personal archives, poring over ancient tomes and scrolls. When Ebonchill passed to him, he decided to study the greatstaff rather than wield it in battle. Arrexis knew well the weapon's history and deadly potential. <BR/><BR/>From his examinations, Arrexis believed that he could employ Ebonchill as a catalyst to power great spells--feats of magic that normally only a Guardian would be capable of. Over time, he harnessed the weapon's energies and used them to research new types of warding spells. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Эбончилл, часть восьмая</H2>
+<HR/>
+<P>
+Совет магов Тирисфаля, восстановивший Эбончилл, вернул великий посох его владельцу. В последующие годы традиция передачи оружия от мастера к ученику продолжалась. Многие из этих магов использовали Эбончилл для защиты Азерота от демонов, но не человек по имени Аррексис.
+<BR/><BR/>
+Аррексис был любителем знаний. Дни и ночи он запирался в своих личных архивах, изучая древние тома и свитки. Когда Эбончилл перешёл к нему, он решил изучать великий посох, а не использовать его в бою. Аррексис хорошо знал историю оружия и его смертоносный потенциал.
+<BR/><BR/>По своим исследованиям Аррексис считал, что может использовать Эбонохлад как катализатор для великих заклинаний — тех, что обычно под силу лишь Хранителю. Со временем он обуздал энергии оружия и направил их на изучение новых видов защитных чар.</BODY></HTML><HTML><BODY> <H2 align="center">Ebonchill, Part Eight</H2> <HR/> <P> The Council of Tirisfal magi who recovered Ebonchill returned the greatstaff to its owner. Over the following years, the tradition of handing down the weapon from master to apprentice continued. Many of these magi used Ebonchill to protect Azeroth from demons, but not the human named Arrexis. <BR/><BR/> Arrexis was a lover of knowledge. For days on end, he would lock himself in his personal archives, poring over ancient tomes and scrolls. When Ebonchill passed to him, he decided to study the greatstaff rather than wield it in battle. Arrexis knew well the weapon's history and deadly potential. <BR/><BR/> From his examinations, Arrexis believed that he could employ Ebonchill as a catalyst to power great spells--feats of magic that normally only a Guardian would be capable of. Over time, he harnessed the weapon's energies and used them to research new types of warding spells. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Эбончилл, часть восьмая</H2>
+<HR/>
+<P>
+Совет магов Тирисфаля, восстановивший Эбончилл, вернул великий посох его владельцу. В последующие годы традиция передачи оружия от мастера к ученику продолжалась. Многие из этих магов использовали Эбончилл для защиты Азерота от демонов, но не человек по имени Аррексис.
+<BR/><BR/>
+Аррексис был любителем знаний. Дни и ночи он запирался в своих личных архивах, изучая древние тома и свитки. Когда Эбончилл перешёл к нему, он решил изучать великий посох, а не использовать его в бою. Аррексис хорошо знал историю оружия и его смертоносный потенциал.
+<BR/><BR/>По своим исследованиям Аррексис считал, что может использовать Эбонохлад как катализатор для великих заклинаний — тех, что обычно под силу лишь Хранителю. Со временем он обуздал энергии оружия и направил их на изучение новых видов защитных чар.</BODY></HTML><HTML><BODY> <H2 align="center">Ebonchill, Part Eleven</H2> <HR/> <P> No one knows for sure what Medivh did during his visit with Arrexis. The details are shrouded in mystery and hearsay. Some rumors claim that the Guardian altered Ebonchill so that it would disrupt Arrexis's warding spells and destroy the venerated mage. <BR/><BR/> Whatever the truth, it is known that Arrexis heeded Medivh's advice. The elderly mage and his followers conducted a great ritual to protect an area from demonic incursions. The spell was only meant to be a test, but it had disastrous consequences. <BR/><BR/>When the magi began their casting, they inadvertently opened a path between Azeroth and the realm of demons, the Twisting Nether. Arrexis and all of his followers were ripped through the gateway and were never seen again. One account states that within the Twisting Nether, a handful of demons fell upon the shocked magi and slaughtered them to the last. <BR/><BR/> The demons were led by an eredar known as Balaadur. He took Ebonchill as a trophy of his bloody victory, and the ancient tradition of passing the greatstaff from master to apprentice died alongside Arrexis and his doomed protege. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Эбончилл, часть одиннадцатая</H2>
+<HR/>
+<P>
+Никто точно не знает, что Медив сделал во время своего визита к Аррексису. Подробности окутаны тайной и слухами. Некоторые слухи утверждают, что Страж изменил Эбончилл так, чтобы он разрушал защитные заклинания Аррексиса и погубил уважаемого мага.
+<BR/><BR/>
+Какова бы ни была правда, известно, что Аррексис последовал совету Медива. Пожилой маг и его последователи провели великий ритуал, чтобы защитить территорию от демонических вторжений. Заклинание должно было стать лишь испытанием, но привело к катастрофе.
+<BR/><BR/>Когда маги начали своё заклинание, они невольно открыли путь между Азеротом и царством демонов, Изнанкой. Аррексис и все его последователи были втянуты в врата, и больше их никто не видел. По одним сведениям, внутри Изнанки горстка демонов напала на ошарашенных магов и истребила их до последнего.
+<BR/><BR/>
+Демонов возглавлял эредар по имени Балаадур. Он забрал Эбончилл как трофей своей кровавой победы, и древняя традиция передачи великого посоха от мастера к ученику умерла вместе с Аррексом и его обречённым протеже.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Ebonchill, Part Eleven</H2> <HR/> <P> No one knows for sure what Medivh did during his visit with Arrexis. The details are shrouded in mystery and hearsay. Some rumors claim that the Guardian altered Ebonchill so that it would disrupt Arrexis's warding spells and destroy the venerated mage. <BR/><BR/> Whatever the truth, it is known that Arrexis heeded Medivh's advice. The elderly mage and his followers conducted a great ritual to protect an area from demonic incursions. The spell was only meant to be a test, but it had disastrous consequences. <BR/><BR/> When the magi began their casting, they inadvertently opened a path between Azeroth and the realm of demons, the Twisting Nether. Arrexis and all of his followers were ripped through the gateway and were never seen again. One account states that within the Twisting Nether, a handful of demons fell upon the shocked magi and slaughtered them to the last. <BR/><BR/> The demons were led by an eredar known as Balaadur. He took Ebonchill as a trophy of his bloody victory, and the ancient tradition of passing the greatstaff from master to apprentice died alongside Arrexis and his doomed protege. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Эбончилл, часть одиннадцатая</H2>
+<HR/>
+<P>
+Никто точно не знает, что Медив сделал во время своего визита к Аррексису. Подробности окутаны тайной и слухами. Некоторые слухи утверждают, что Страж изменил Эбончилл так, чтобы он разрушал защитные заклинания Аррексиса и погубил уважаемого мага.
+<BR/><BR/>
+Какова бы ни была правда, известно, что Аррексис последовал совету Медива. Пожилой маг и его последователи провели великий ритуал, чтобы защитить территорию от демонических вторжений. Заклинание должно было стать лишь испытанием, но привело к катастрофе.
+<BR/><BR/>Когда маги начали своё заклинание, они невольно открыли путь между Азеротом и царством демонов, Изнанкой. Аррексис и все его последователи были втянуты в врата, и больше их никто не видел. По одним сведениям, внутри Изнанки горстка демонов напала на ошарашенных магов и истребила их до последнего.
+<BR/><BR/>
+Демонов возглавлял эредар по имени Балаадур. Он забрал Эбончилл как трофей своей кровавой победы, и древняя традиция передачи великого посоха от мастера к ученику умерла вместе с Аррексом и его обречённым протеже.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Twinblades of the Deceiver, Part Four</H2> <HR/> <P> Varedis's most fateful mission was a solo task. On Outland, Lord Illidan had heard too many reports that the remnants of the Shadow Council were active. Varedis was dispatched to scout for--and steal--any information he could find. <BR/><BR/> Little blood was spilled that day. Varedis snuck into a cave complex inhabited by Shadow Council acolytes without drawing attention to himself. He found something odd, a book that radiated with demonic essence. Inside was priceless information about the nature of demons, their weaknesses, and their habits. This tome, the Book of Fel Names, contained within it tremendous power. <BR/><BR/> And it was impossible to remove. The Shadow Council had enchanted it in ways that stopped Varedis from taking it from the cave. <BR/><BR/>Thinking quickly, Varedis simply imbibed as much of the book's power as he could. He left it in place, and the Shadow Council had no idea an Illidari had even been there. <BR/><BR/> Lord Illidan praised him for his achievement. After all, using the demons' own power against them was the central purpose of a demon hunter. Varedis's pride swelled. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Парные клинки Обманщика, часть четвёртая</H2>
+<HR/>
+<P>
+Самая судьбоносная миссия Варедиса была одиночной задачей. В Запределье лорд Иллидан услышал слишком много сообщений о том, что остатки Совета Теней активны. Варедис был отправлен разузнать и выкрасть любую информацию, которую сможет найти.
+<BR/><BR/>
+В тот день пролилось мало крови. Варедис проник в пещерный комплекс, населённый аколитами Совета Теней, не привлекая к себе внимания. Он нашёл нечто странное — книгу, излучающую демоническую сущность. Внутри была бесценная информация о природе демонов, их слабостях и привычках. Этот том, Книга Имён Скверны, содержал огромную мощь.
+<BR/><BR/>
+И её было невозможно уничтожить. Совет Теней зачаровал её так, чтобы Варедис не смог вынести книгу из пещеры.
+<BR/><BR/>Быстро подумав, Варедис просто впитал как можно больше силы книги. Он оставил её на месте, и Совет Тени даже не знал, что иллидари там был.
+<BR/><BR/>
+Лорд Иллидан похвалил его за успех. В конце концов, обращать силу демонов против них самих — главная цель охотника на демонов. Гордость Варедиса выросла.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Twinblades of the Deceiver, Part Four</H2> <HR/> <P> Varedis's most fateful mission was a solo task. On Outland, Lord Illidan had heard too many reports that the remnants of the Shadow Council were active. Varedis was dispatched to scout for--and steal--any information he could find. <BR/><BR/> Little blood was spilled that day. Varedis snuck into a cave complex inhabited by Shadow Council acolytes without drawing attention to himself. He found something odd, a book that radiated with demonic essence. Inside was priceless information about the nature of demons, their weaknesses, and their habits. This tome, the Book of Fel Names, contained within it tremendous power. <BR/><BR/> And it was impossible to remove. The Shadow Council had enchanted it in ways that stopped Varedis from taking it from the cave. <BR/><BR/> Thinking quickly, Varedis simply imbibed as much of the book's power as he could. He left it in place, and the Shadow Council had no idea an Illidari had even been there. <BR/><BR/> Lord Illidan praised him for his achievement. After all, using the demons' own power against them was the central purpose of a demon hunter. Varedis's pride swelled. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Парные клинки Обманщика, часть четвёртая</H2>
+<HR/>
+<P>
+Самая судьбоносная миссия Варедиса была одиночной задачей. В Запределье лорд Иллидан услышал слишком много сообщений о том, что остатки Совета Теней активны. Варедис был отправлен разузнать и выкрасть любую информацию, которую сможет найти.
+<BR/><BR/>
+В тот день пролилось мало крови. Варедис проник в пещерный комплекс, населённый аколитами Совета Теней, не привлекая к себе внимания. Он нашёл нечто странное — книгу, излучающую демоническую сущность. Внутри была бесценная информация о природе демонов, их слабостях и привычках. Этот том, Книга Имён Скверны, содержал огромную мощь.
+<BR/><BR/>
+И её было невозможно уничтожить. Совет Теней зачаровал её так, чтобы Варедис не смог вынести книгу из пещеры.
+<BR/><BR/>Быстро подумав, Варедис просто впитал как можно больше силы книги. Он оставил её на месте, и Совет Тени даже не знал, что иллидари там был.
+<BR/><BR/>
+Лорд Иллидан похвалил его за успех. В конце концов, обращать силу демонов против них самих — главная цель охотника на демонов. Гордость Варедиса выросла.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Twinblades of the Deceiver, Part Seven</H2> <HR/> <P> It is a risk all demon hunters face. By stealing the demons' power, our souls may return to their domain--and their control--after we fall in battle. <BR/><BR/> This was Varedis Felsoul's fate. Kil'jaeden himself claimed his soul and heaped endless torment upon him. <BR/><BR/> Varedis resisted for a time. It was not the pain that broke his spirit. Kil'jaeden is called the Deceiver for a reason, after all. The eredar lord played upon his shock from that battle in the Black Temple. Champions had been prepared to face Varedis; who had told them about his borrowed power? <BR/><BR/>It had not been demons, certainly. The Legion would have preferred to have the Book of Fel Names back intact. It had not been the Shadow Council, for the same reason. "It must have been the Illidari," Kil'jaeden told him. "Only they knew of your power. They betrayed you." <BR/><BR/> Varedis would come to believe him. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Парные клинки Обманщика, часть седьмая</H2>
+<HR/>
+<P>
+Это риск, с которым сталкиваются все охотники на демонов. Воруя силу демонов, мы рискуем тем, что после гибели в бою наши души вернутся в их владения — и под их контроль.
+<BR/><BR/>
+Такова была судьба Варедиса Пламенной Души. Сам Кил'джеден захватил его душу и обрушил на него бесконечные мучения.
+<BR/><BR/>
+Варедис сопротивлялся некоторое время. Не боль сломала его дух. Кил'джеден не зря носит имя Обманщик. Эредарский лорд сыграл на его потрясении от битвы в Чёрном Храме. Чемпионы были готовы к встрече с Варедисом; кто рассказал им о его заимствованной силе?
+<BR/><BR/>Это точно были не демоны. Легион предпочёл бы вернуть Книгу имён Скверны целой. Это был не Совет Тени, по той же причине. «Это должны были быть иллидари, — сказал ему Кил'джеден. — Только они знали о твоей силе. Они тебя предали.»
+<BR/><BR/>
+Варедис поверит ему.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Twinblades of the Deceiver, Part Seven</H2> <HR/> <P> It is a risk all demon hunters face. By stealing the demons' power, our souls may return to their domain--and their control--after we fall in battle. <BR/><BR/> This was Varedis Felsoul's fate. Kil'jaeden himself claimed his soul and heaped endless torment upon him. <BR/><BR/> Varedis resisted for a time. It was not the pain that broke his spirit. Kil'jaeden is called the Deceiver for a reason, after all. The eredar lord played upon his shock from that battle in the Black Temple. Champions had been prepared to face Varedis; who had told them about his borrowed power? <BR/><BR/> It had not been demons, certainly. The Legion would have preferred to have the Book of Fel Names back intact. It had not been the Shadow Council, for the same reason. "It must have been the Illidari," Kil'jaeden told him. "Only they knew of your power. They betrayed you." <BR/><BR/> Varedis would come to believe him. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Парные клинки Обманщика, часть седьмая</H2>
+<HR/>
+<P>
+Это риск, с которым сталкиваются все охотники на демонов. Воруя силу демонов, мы рискуем тем, что после гибели в бою наши души вернутся в их владения — и под их контроль.
+<BR/><BR/>
+Такова была судьба Варедиса Пламенной Души. Сам Кил'джеден захватил его душу и обрушил на него бесконечные мучения.
+<BR/><BR/>
+Варедис сопротивлялся некоторое время. Не боль сломала его дух. Кил'джеден не зря носит имя Обманщик. Эредарский лорд сыграл на его потрясении от битвы в Чёрном Храме. Чемпионы были готовы к встрече с Варедисом; кто рассказал им о его заимствованной силе?
+<BR/><BR/>Это точно были не демоны. Легион предпочёл бы вернуть Книгу имён Скверны целой. Это был не Совет Тени, по той же причине. «Это должны были быть иллидари, — сказал ему Кил'джеден. — Только они знали о твоей силе. Они тебя предали.»
+<BR/><BR/>
+Варедис поверит ему.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Aldrachi Warblades, Part Two</H2> <HR/> <P> Toranaar endured years of brutal training, tests of strength meant to cull the weak from the strong. One thought propelled him through the pain and suffering: winning the right to carry warblades. <BR/><BR/> More than titles or wealth, the aldrachi coveted weapons as prized possessions and symbols of status. Warblades eclipsed all other types of arms in prestige. These mighty weapons were fashioned from rare crystals found deep below the earth. The strange minerals had many unique properties, the greatest of which was their ability to absorb the spirits of the dead. Blacksmiths employed closely guarded techniques to enchant these crystals and forge them into instruments of death. <BR/><BR/>The resultant warblades could consume the souls of their victims. Each devoured spirit imbued the weapon with greater power. The most ancient warblades contained thousands of souls, and they were revered just as much as-if not more than-the fearsome aldrachi warriors who bore them in battle. <BR/><BR/> As the young Toranaar lay in bed every night, his body bruised and broken, he pictured himself carrying warblades of his own. He willed that vision to become a reality. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Клинки Алдрачи, часть вторая</H2>
+<HR/>
+<P>
+Торанаар прошёл годы жестоких тренировок и испытаний, призванных отделить слабых от сильных. Одна мысль вела его через боль и страдания: завоевать право носить боевые клинки.
+<BR/><BR/>
+Больше, чем титулы и богатство, алдрачи жаждали оружия как драгоценного сокровища и символа статуса. Боевые клинки превзошли все другие виды вооружения по престижу. Эти могучие орудия были выкованы из редких кристаллов, найденных глубоко под землёй. Странные минералы обладали множеством уникальных свойств, самым великим из которых была способность поглощать души мёртвых. Кузнецы использовали тщательно охраняемые секреты, чтобы зачаровать эти кристаллы и превратить их в орудия смерти.
+<BR/><BR/>Из получившихся боевых клинков можно было поглощать души жертв. Каждый поглощенный дух наделял оружие большей силой. В древнейших клинках было по тысячи душ, и их чтили не меньше — если не больше — чем страшных воинов-алдрахи, что несли их в бой.
+<BR/><BR/>
+Каждую ночь юный Торанаар лежал в постели, избитый и переломанный, и представлял, как сам несет такие клинки. Он желал, чтобы это видение стало былью.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Aldrachi Warblades, Part Two</H2> <HR/> <P> Toranaar endured years of brutal training, tests of strength meant to cull the weak from the strong. One thought propelled him through the pain and suffering: winning the right to carry warblades. <BR/><BR/> More than titles or wealth, the aldrachi coveted weapons as prized possessions and symbols of status. Warblades eclipsed all other types of arms in prestige. These mighty weapons were fashioned from rare crystals found deep below the earth. The strange minerals had many unique properties, the greatest of which was their ability to absorb the spirits of the dead. Blacksmiths employed closely guarded techniques to enchant these crystals and forge them into instruments of death. <BR/><BR/> The resultant warblades could consume the souls of their victims. Each devoured spirit imbued the weapon with greater power. The most ancient warblades contained thousands of souls, and they were revered just as much as-if not more than-the fearsome aldrachi warriors who bore them in battle. <BR/><BR/> As the young Toranaar lay in bed every night, his body bruised and broken, he pictured himself carrying warblades of his own. He willed that vision to become a reality. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Клинки Алдрачи, часть вторая</H2>
+<HR/>
+<P>
+Торанаар прошёл годы жестоких тренировок и испытаний, призванных отделить слабых от сильных. Одна мысль вела его через боль и страдания: завоевать право носить боевые клинки.
+<BR/><BR/>
+Больше, чем титулы и богатство, алдрачи жаждали оружия как драгоценного сокровища и символа статуса. Боевые клинки превзошли все другие виды вооружения по престижу. Эти могучие орудия были выкованы из редких кристаллов, найденных глубоко под землёй. Странные минералы обладали множеством уникальных свойств, самым великим из которых была способность поглощать души мёртвых. Кузнецы использовали тщательно охраняемые секреты, чтобы зачаровать эти кристаллы и превратить их в орудия смерти.
+<BR/><BR/>Из получившихся боевых клинков можно было поглощать души жертв. Каждый поглощенный дух наделял оружие большей силой. В древнейших клинках было по тысячи душ, и их чтили не меньше — если не больше — чем страшных воинов-алдрахи, что несли их в бой.
+<BR/><BR/>
+Каждую ночь юный Торанаар лежал в постели, избитый и переломанный, и представлял, как сам несет такие клинки. Он желал, чтобы это видение стало былью.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Aldrachi Warblades, Part Six</H2> <HR/> <P> Wave after wave of demons slammed into the aldrachi lines. Toranaar and other seasoned warriors repelled each attack, but the Legion's numbers never diminished. For every demon defeated, another would take its place. Slowly and methodically, the Legion whittled away the aldrachi resistance and pushed them back to the towering stronghold in the heart of their war-torn capital. <BR/><BR/> Only Toranaar and a handful of champions remained. Each of them carried warblades teeming with the souls of thousands of victims they had cut down. In all directions, corpses of aldrachi and demon alike blanketed the earth. It is said that not a bare patch of ground could be seen for leagues. <BR/><BR/>Toranaar rallied his allies in preparation for another Legion attack, but it never came. To the aldrachi's confusion, the demons halted their advance. A monstrous figure then emerged from the Legion's ranks. <BR/><BR/> It was Sargeras, and he had come with an offer for Toranaar. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Клинки Алдрачи, часть шестая</H2>
+<HR/>
+<P>
+Волна за волной демоны врывались в ряды алдрачи. Торанаар и другие опытные воины отражали каждую атаку, но численность Легиона не уменьшалась. На место каждого убитого демона приходил новый. Медленно и методично Легион изнурял сопротивление алдрачи и оттеснял их к возвышенной крепости в сердце их разрушенной столицы.
+<BR/><BR/>
+Только Торанаар и несколько чемпионов оставались. Каждый из них нес в своих клинках души тысяч жертв, которых они сразили. Во всех направлениях тела алдрачи и демонов покрывали землю. Говорят, что не осталось ни одного свободного участка земли, видимого на многие лиги.
+<BR/><BR/>Торанаар собрал союзников, готовясь к новому нападению Легиона, но оно не пришло. К смятению алдраки, демоны остановили натиск. Тогда из рядов Легиона вышла чудовищная фигура.
+<BR/><BR/>
+Это был Саргерас, и он пришёл с предложением к Торанаару.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Aldrachi Warblades, Part Six</H2> <HR/> <P> Wave after wave of demons slammed into the aldrachi lines. Toranaar and other seasoned warriors repelled each attack, but the Legion's numbers never diminished. For every demon defeated, another would take its place. Slowly and methodically, the Legion whittled away the aldrachi resistance and pushed them back to the towering stronghold in the heart of their war-torn capital. <BR/><BR/> Only Toranaar and a handful of champions remained. Each of them carried warblades teeming with the souls of thousands of victims they had cut down. In all directions, corpses of aldrachi and demon alike blanketed the earth. It is said that not a bare patch of ground could be seen for leagues. <BR/><BR/> Toranaar rallied his allies in preparation for another Legion attack, but it never came. To the aldrachi's confusion, the demons halted their advance. A monstrous figure then emerged from the Legion's ranks. <BR/><BR/> It was Sargeras, and he had come with an offer for Toranaar. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Клинки Алдрачи, часть шестая</H2>
+<HR/>
+<P>
+Волна за волной демоны врывались в ряды алдрачи. Торанаар и другие опытные воины отражали каждую атаку, но численность Легиона не уменьшалась. На место каждого убитого демона приходил новый. Медленно и методично Легион изнурял сопротивление алдрачи и оттеснял их к возвышенной крепости в сердце их разрушенной столицы.
+<BR/><BR/>
+Только Торанаар и несколько чемпионов оставались. Каждый из них нес в своих клинках души тысяч жертв, которых они сразили. Во всех направлениях тела алдрачи и демонов покрывали землю. Говорят, что не осталось ни одного свободного участка земли, видимого на многие лиги.
+<BR/><BR/>Торанаар собрал союзников, готовясь к новому нападению Легиона, но оно не пришло. К смятению алдраки, демоны остановили натиск. Тогда из рядов Легиона вышла чудовищная фигура.
+<BR/><BR/>
+Это был Саргерас, и он пришёл с предложением к Торанаару.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Aldrachi Warblades, Part Eight</H2> <HR/> <P> Demons still whisper of the battle between Toranaar and Sargeras. The gathered Legion host watched with rapt attention as their ruler dueled with the aldrachi warrior. At any moment, Sargeras could have simply annihilated Toranaar, but destruction was not what he wanted. <BR/><BR/> Sargeras desired to corrupt the aldrachi champion, and he would need to exhaust Toranaar to succeed. For days, the Legion's ruler did so. Like a cruel predator toying with prey, Sargeras battered Toranaar with just enough force to wear him down. <BR/><BR/>Toranaar was a seasoned warrior, and he recognized Sargeras's ploy. He knew he could not best the Legion's commander in combat, and so he decided on one final act of defiance. Toranaar feigned submission. When Sargeras let his guard down, the aldrachi champion struck. <BR/><BR/> His warblades ripped through Sargeras's hide, and fire burst from the wound. Though it was only a minor injury, the other aldrachi howled in triumph. <BR/><BR/> It was the last time such war cries would ever echo through their once-great capital. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Клинки Алдрачи, часть восьмая</H2>
+<HR/>
+<P>
+Демоны всё ещё шепчут о битве между Торанааром и Саргерасом. Собравшиеся силы Легиона наблюдали с затаённым дыханием, как их правитель сражался с воином алдрачи. В любой момент Саргерас мог бы просто уничтожить Торанаара, но разрушение не было его целью.
+<BR/><BR/>
+Саргерас хотел совратить чемпиона алдрачи, и для этого ему нужно было измотать Торанаара. В течение нескольких дней правитель Легиона делал именно это. Как жестокий хищник, играющий с добычей, Саргерас наносил Торанаару ровно столько ударов, чтобы изнурить его.
+<BR/><BR/>Торанаар был опытным воином, и он распознал уловку Саргераса. Он знал, что не сможет одолеть командира Легиона в бою, и поэтому решился на последний акт неповиновения. Торанаар притворился покорным. Когда Саргерас расслабился, чемпион алдрачи нанес удар.
+<BR/><BR/>
+Его боевые клинки прорезали шкуру Саргераса, и из раны брызнул огонь. Хотя это была лишь незначительная рана, остальные алдрачи завыли от торжества.
+<BR/><BR/>
+Это был последний раз, когда подобные боевые кличи эхом разносились по их некогда великой столице.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Aldrachi Warblades, Part Eight</H2> <HR/> <P> Demons still whisper of the battle between Toranaar and Sargeras. The gathered Legion host watched with rapt attention as their ruler dueled with the aldrachi warrior. At any moment, Sargeras could have simply annihilated Toranaar, but destruction was not what he wanted. <BR/><BR/> Sargeras desired to corrupt the aldrachi champion, and he would need to exhaust Toranaar to succeed. For days, the Legion's ruler did so. Like a cruel predator toying with prey, Sargeras battered Toranaar with just enough force to wear him down. <BR/><BR/> Toranaar was a seasoned warrior, and he recognized Sargeras's ploy. He knew he could not best the Legion's commander in combat, and so he decided on one final act of defiance. Toranaar feigned submission. When Sargeras let his guard down, the aldrachi champion struck. <BR/><BR/> His warblades ripped through Sargeras's hide, and fire burst from the wound. Though it was only a minor injury, the other aldrachi howled in triumph. <BR/><BR/> It was the last time such war cries would ever echo through their once-great capital. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Клинки Алдрачи, часть восьмая</H2>
+<HR/>
+<P>
+Демоны всё ещё шепчут о битве между Торанааром и Саргерасом. Собравшиеся силы Легиона наблюдали с затаённым дыханием, как их правитель сражался с воином алдрачи. В любой момент Саргерас мог бы просто уничтожить Торанаара, но разрушение не было его целью.
+<BR/><BR/>
+Саргерас хотел совратить чемпиона алдрачи, и для этого ему нужно было измотать Торанаара. В течение нескольких дней правитель Легиона делал именно это. Как жестокий хищник, играющий с добычей, Саргерас наносил Торанаару ровно столько ударов, чтобы изнурить его.
+<BR/><BR/>Торанаар был опытным воином, и он распознал уловку Саргераса. Он знал, что не сможет одолеть командира Легиона в бою, и поэтому решился на последний акт неповиновения. Торанаар притворился покорным. Когда Саргерас расслабился, чемпион алдрачи нанес удар.
+<BR/><BR/>
+Его боевые клинки прорезали шкуру Саргераса, и из раны брызнул огонь. Хотя это была лишь незначительная рана, остальные алдрачи завыли от торжества.
+<BR/><BR/>
+Это был последний раз, когда подобные боевые кличи эхом разносились по их некогда великой столице.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Scythe of Elune, Part Ten</H2> <HR/> <P> From Priestess Belysra Starbreeze's account of the death of Alpha Prime, leader of the Wolf Cult: <BR/><BR/> "It had been Alpha Prime's foremost goal to retake the Scythe of Elune. He still harbored resentment toward the archdruid Malfurion for spurning him when he was simply Ralaar Fangfire, the druid who wanted to take on the pack form during the War of the Satyr. Prime wished to use the scythe to call forth his brethren from the Emerald Dream, to besiege our beloved home of Darnassus. <BR/><BR/>"I battled Alpha Prime to the limit of my abilities, but even my greatest efforts proved insufficient. Prime took up the scythe and was prepared to summon his worgen brethren, when he was vanquished by a phantom... the spirit essence of my fallen love, Arvell, who had promised millennia ago that not even death would keep us apart. <BR/><BR/> "My love kept his promise, and the Scythe of Elune remained in my keeping." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Коса Элуны, часть десятая</H2>
+<HR/>
+<P>
+Из рассказа жрицы Белисры Звездного Ветра о смерти Альфа-Прайма, главы культа Волка:
+<BR/><BR/>
+«Главной целью Альфа-Прайма было вернуть Косу Элуны. Он всё ещё питал обиду к архидруиду Малфуриону за то, что тот отверг его, когда он был всего лишь Ралааром Огоньклыком, друидом, желавшим принять форму стаи во время Войны Сатиров. Прайм хотел использовать косу, чтобы вызвать своих собратьев из Изумрудного Сна и осадить наш любимый дом, Дарнассус.
+»<BR/><BR/>«Я сражался с Альфа-Прайм на пределе своих возможностей, но даже мои величайшие усилия оказались тщетны. Прайм поднял косу и был готов призвать своих сородичей-воргенов, когда его сразил призрак... духовная сущность моей погибшей возлюбленной, Арвелл, которая много тысячелетий назад поклялась, что даже смерть не разлучит нас.
+<BR/><BR/>
+"Моя возлюбленная сдержала обещание, и Коса Элуны осталась у меня.
+"</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Scythe of Elune, Part Ten</H2> <HR/> <P> From Priestess Belysra Starbreeze's account of the death of Alpha Prime, leader of the Wolf Cult: <BR/><BR/> "It had been Alpha Prime's foremost goal to retake the Scythe of Elune. He still harbored resentment toward the archdruid Malfurion for spurning him when he was simply Ralaar Fangfire, the druid who wanted to take on the pack form during the War of the Satyr. Prime wished to use the scythe to call forth his brethren from the Emerald Dream, to besiege our beloved home of Darnassus. <BR/><BR/> "I battled Alpha Prime to the limit of my abilities, but even my greatest efforts proved insufficient. Prime took up the scythe and was prepared to summon his worgen brethren, when he was vanquished by a phantom... the spirit essence of my fallen love, Arvell, who had promised millennia ago that not even death would keep us apart. <BR/><BR/> "My love kept his promise, and the Scythe of Elune remained in my keeping." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Коса Элуны, часть десятая</H2>
+<HR/>
+<P>
+Из рассказа жрицы Белисры Звездного Ветра о смерти Альфа-Прайма, главы культа Волка:
+<BR/><BR/>
+«Главной целью Альфа-Прайма было вернуть Косу Элуны. Он всё ещё питал обиду к архидруиду Малфуриону за то, что тот отверг его, когда он был всего лишь Ралааром Огоньклыком, друидом, желавшим принять форму стаи во время Войны Сатиров. Прайм хотел использовать косу, чтобы вызвать своих собратьев из Изумрудного Сна и осадить наш любимый дом, Дарнассус.
+»<BR/><BR/>«Я сражался с Альфа-Прайм на пределе своих возможностей, но даже мои величайшие усилия оказались тщетны. Прайм поднял косу и был готов призвать своих сородичей-воргенов, когда его сразил призрак... духовная сущность моей погибшей возлюбленной, Арвелл, которая много тысячелетий назад поклялась, что даже смерть не разлучит нас.
+<BR/><BR/>
+"Моя возлюбленная сдержала обещание, и Коса Элуны осталась у меня.
+"</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Fangs of Ashamane, Part One</H2> <HR/> <P> Azeroth was once smothered in darkness. But after the titans broke the Old Gods' Black Empire, natural creatures finally had a chance to grow and flourish. A keeper named Freya was tasked with seeding the world with life. She created lush enclaves all across Azeroth that gave rise to countless animals. <BR/><BR/> On occasion, extraordinary creatures captured Freya's attention. <BR/><BR/> As Freya traveled, she found a wolf pack that had killed a panther and was trying to finish off her lone surviving cub. Though the wolves had wounded the tiny creature, she still fought fiercely, swiping viciously with her claws at the bigger predators. Freya was astonished to see that, before long, the wolves were driven away, unwilling to suffer further injuries for their meal. <BR/><BR/>When Freya picked up the cub, the keeper endured a flurry of small scratches for her trouble. That did not anger her. Quite the contrary. Delighted by the creature's unrelenting wildness, the keeper healed the cub's injuries and named her Ashamane, for the color of her striking black fur. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Клыки Ашмане, часть первая</H2>
+<HR/>
+<P>
+Азерот когда-то был поглощён тьмой. Но после того, как титаны разрушили Черную Империю Старых Богов, природные существа наконец получили шанс расти и процветать. Хранительница по имени Фрейя получила задание посеять жизнь по всему Азероту. Она создала пышные анклавы по всей земле, в которых появилось бесчисленное множество животных.
+<BR/><BR/>
+Время от времени необычные существа привлекали внимание Фрейи.
+<BR/><BR/>
+Когда Фрейя путешествовала, она нашла волчью стаю, которая убила пантеру и пыталась прикончить её единственного оставшегося детёныша. Хотя волки ранили малышку, она всё равно яростно сражалась, полосуя когтями крупных хищников. Фрейя была поражена, увидев, как вскоре волки отступили, не желая больше нарываться на её когти.
+<BR/><BR/>Когда Фрейя взяла детёныша, хранительница стерпела град мелких царапин. Это её не рассердило. Наоборот. Восхищённая неуёмной дикостью зверя, хранительница залечила его раны и назвала Ашамейн — по цвету её ослепительно чёрной шерсти. 
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Fangs of Ashamane, Part One</H2> <HR/> <P> Azeroth was once smothered in darkness. But after the titans broke the Old Gods' Black Empire, natural creatures finally had a chance to grow and flourish. A keeper named Freya was tasked with seeding the world with life. She created lush enclaves all across Azeroth that gave rise to countless animals. <BR/><BR/> On occasion, extraordinary creatures captured Freya's attention. <BR/><BR/> As Freya traveled, she found a wolf pack that had killed a panther and was trying to finish off her lone surviving cub. Though the wolves had wounded the tiny creature, she still fought fiercely, swiping viciously with her claws at the bigger predators. Freya was astonished to see that, before long, the wolves were driven away, unwilling to suffer further injuries for their meal. <BR/><BR/> When Freya picked up the cub, the keeper endured a flurry of small scratches for her trouble. That did not anger her. Quite the contrary. Delighted by the creature's unrelenting wildness, the keeper healed the cub's injuries and named her Ashamane, for the color of her striking black fur. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Клыки Ашмане, часть первая</H2>
+<HR/>
+<P>
+Азерот когда-то был поглощён тьмой. Но после того, как титаны разрушили Черную Империю Старых Богов, природные существа наконец получили шанс расти и процветать. Хранительница по имени Фрейя получила задание посеять жизнь по всему Азероту. Она создала пышные анклавы по всей земле, в которых появилось бесчисленное множество животных.
+<BR/><BR/>
+Время от времени необычные существа привлекали внимание Фрейи.
+<BR/><BR/>
+Когда Фрейя путешествовала, она нашла волчью стаю, которая убила пантеру и пыталась прикончить её единственного оставшегося детёныша. Хотя волки ранили малышку, она всё равно яростно сражалась, полосуя когтями крупных хищников. Фрейя была поражена, увидев, как вскоре волки отступили, не желая больше нарываться на её когти.
+<BR/><BR/>Когда Фрейя взяла детёныша, хранительница стерпела град мелких царапин. Это её не рассердило. Наоборот. Восхищённая неуёмной дикостью зверя, хранительница залечила его раны и назвала Ашамейн — по цвету её ослепительно чёрной шерсти. 
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Fangs of Ashamane, Part Two</H2> <HR/> <P> Over the years, Ashamane grew into a massive panther. No wolf pack dared to hunt her now. Freya was pleased to see that the panther did not succumb to desires for vengeance. Ashamane could have stalked and killed every wolf in her valley. Easily. But she didn't. <BR/><BR/> Her wild nature granted her understanding. Was she not a predator as well? Did she not hunt prey? The wolves had had no vendetta against Ashamane; they had been hungry. She bore no malice toward them. <BR/><BR/> But she did enjoy toying with them. The wolf pack that had attacked her would sometimes be woken from sleep by an ear-shattering roar. Ashamane would creep up to their den and announce her presence loudly, sending them fleeing. <BR/><BR/>Over time, Ashamane realized that she had become more powerful than any other panther she had ever seen. The passing years did not age her but instead made her stronger. Generations of wildlife came and went before her eyes. <BR/><BR/> There were other animals like her. Powerful, iconic creatures who seemed to live a different existence than the rest of nature. Mortals would soon refer to them as Wild Gods. <BR/><BR/> Ashamane was one of them. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Клыки Ашмане, часть вторая</H2>
+<HR/>
+<P>
+За годы Ашмане выросла в огромную пантеру. Ни одна волчья стая не осмеливалась охотиться на неё. Фрейя была довольна тем, что пантера не поддалась желанию мести. Ашмане могла бы выслеживать и убить каждого волка в своей долине. Легко. Но она не сделала этого.
+<BR/><BR/>
+Её дикая природа дарила ей понимание. Разве она не хищница? Разве она не охотилась на добычу? У волков не было вражды к Ашмане; они были голодны. Она не питала к ним злобы.
+<BR/><BR/>
+Но ей нравилось играть с ними. Волчья стая, которая напала на неё, иногда просыпалась от оглушительного рёва. Ашмане подкрадывалась к их логову и громко объявляла о своём присутствии, заставляя их бежать.
+<BR/><BR/>Со временем Ашамена поняла, что стала сильнее любой другой пантеры, которую когда-либо видела. Годы не старили ее, а делали сильнее. Поколения лесных зверей сменялись на ее глазах.
+<BR/><BR/>
+Были и другие звери, похожие на нее. Могучие, знаковые существа, чье бытие казалось иным, чем у остальной природы. Смертные вскоре назовут их дикими богами.
+<BR/><BR/>
+Ашамена была одной из них.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Fangs of Ashamane, Part Two</H2> <HR/> <P> Over the years, Ashamane grew into a massive panther. No wolf pack dared to hunt her now. Freya was pleased to see that the panther did not succumb to desires for vengeance. Ashamane could have stalked and killed every wolf in her valley. Easily. But she didn't. <BR/><BR/> Her wild nature granted her understanding. Was she not a predator as well? Did she not hunt prey? The wolves had had no vendetta against Ashamane; they had been hungry. She bore no malice toward them. <BR/><BR/> But she did enjoy toying with them. The wolf pack that had attacked her would sometimes be woken from sleep by an ear-shattering roar. Ashamane would creep up to their den and announce her presence loudly, sending them fleeing. <BR/><BR/> Over time, Ashamane realized that she had become more powerful than any other panther she had ever seen. The passing years did not age her but instead made her stronger. Generations of wildlife came and went before her eyes. <BR/><BR/> There were other animals like her. Powerful, iconic creatures who seemed to live a different existence than the rest of nature. Mortals would soon refer to them as Wild Gods. <BR/><BR/> Ashamane was one of them. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Клыки Ашмане, часть вторая</H2>
+<HR/>
+<P>
+За годы Ашмане выросла в огромную пантеру. Ни одна волчья стая не осмеливалась охотиться на неё. Фрейя была довольна тем, что пантера не поддалась желанию мести. Ашмане могла бы выслеживать и убить каждого волка в своей долине. Легко. Но она не сделала этого.
+<BR/><BR/>
+Её дикая природа дарила ей понимание. Разве она не хищница? Разве она не охотилась на добычу? У волков не было вражды к Ашмане; они были голодны. Она не питала к ним злобы.
+<BR/><BR/>
+Но ей нравилось играть с ними. Волчья стая, которая напала на неё, иногда просыпалась от оглушительного рёва. Ашмане подкрадывалась к их логову и громко объявляла о своём присутствии, заставляя их бежать.
+<BR/><BR/>Со временем Ашамена поняла, что стала сильнее любой другой пантеры, которую когда-либо видела. Годы не старили ее, а делали сильнее. Поколения лесных зверей сменялись на ее глазах.
+<BR/><BR/>
+Были и другие звери, похожие на нее. Могучие, знаковые существа, чье бытие казалось иным, чем у остальной природы. Смертные вскоре назовут их дикими богами.
+<BR/><BR/>
+Ашамена была одной из них.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Fangs of Ashamane, Part Three</H2> <HR/> <P> Ashamane's untamed heart had difficulty accepting immortality. The chaos of the wilderness, the struggle for survival--they had been the core of Ashamane's being. Now they were irrelevant. She had ascended above her old life. There was no prey that could evade her. There was no joy in an effortless hunt. There was no predator that could challenge her. <BR/><BR/> Ashamane strode openly through the jungles of Azeroth. Other wild creatures had nothing to fear from her. Stories of a giant, majestic panther spread among the trolls who ventured into the area. Some sought to venerate her as one of their loa. Ashamane rarely let them see her. Other trolls tracked her for a different reason. Certain hunters craved the glory that would surely come from bringing down such a magnificent being. Defeating a loa... there was no greater challenge. <BR/><BR/>One by one, these ambitious trolls crept into the jungle, arrogance burning in their hearts. Ashamane was delighted. No matter how clever they were, no matter how silently they moved or how true their aim, they all returned to their tribes empty-handed, the sound of her roar still ringing in their ears, and the sight of her fangs forever haunting their dreams. <BR/><BR/> She did not need to take their lives. They understood their place in the wilds when she was done with them. That was enough. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Клыки Ашмане, часть третья</H2>
+<HR/>
+<P>
+Дикая, необузданная душа Ашмане с трудом мирилась с бессмертием. Хаос дикой природы и борьба за выживание были сутью её бытия. Теперь они потеряли значение. Она вознеслась над своей прежней жизнью. Не было добычи, которая могла бы от неё ускользнуть. Не было радости в беззаботной охоте. Не было хищника, способного бросить ей вызов.
+<BR/><BR/>
+Ашмане открыто бродила по джунглям Азерота. Другие дикие существа не знали перед ней страха. Сказания о гигантской величественной пантере распространялись среди троллей, осмелившихся зайти в эти места. Некоторые стремились почитать её как одну из своих лоа. Ашмане редко позволяла им увидеть её. Другие тролли охотились на неё по иной причине. Некоторые охотники жаждали славы, которая непременно придёт от поимки столь великолепного существа. Победа над лоа… не было испытания грандиознее.
+<BR/><BR/>Один за другим эти амбициозные тролли прокрадывались в джунгли, и в их сердцах пылало высокомерие. Ашмане была в восторге. Насколько бы они ни были хитры, насколько бы тихо ни двигались и насколько бы метко ни стреляли, все они возвращались в свои племена ни с чем, в ушах всё ещё звенел её рык, а вид её клыков навсегда преследовал их во снах.
+<BR/><BR/>
+Ей не нужно было их убивать. Они понимали своё место в дикой природе, когда она с ними заканчивала. Это было достаточно.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Fangs of Ashamane, Part Three</H2> <HR/> <P> Ashamane's untamed heart had difficulty accepting immortality. The chaos of the wilderness, the struggle for survival--they had been the core of Ashamane's being. Now they were irrelevant. She had ascended above her old life. There was no prey that could evade her. There was no joy in an effortless hunt. There was no predator that could challenge her. <BR/><BR/> Ashamane strode openly through the jungles of Azeroth. Other wild creatures had nothing to fear from her. Stories of a giant, majestic panther spread among the trolls who ventured into the area. Some sought to venerate her as one of their loa. Ashamane rarely let them see her. Other trolls tracked her for a different reason. Certain hunters craved the glory that would surely come from bringing down such a magnificent being. Defeating a loa... there was no greater challenge. <BR/><BR/> One by one, these ambitious trolls crept into the jungle, arrogance burning in their hearts. Ashamane was delighted. No matter how clever they were, no matter how silently they moved or how true their aim, they all returned to their tribes empty-handed, the sound of her roar still ringing in their ears, and the sight of her fangs forever haunting their dreams. <BR/><BR/> She did not need to take their lives. They understood their place in the wilds when she was done with them. That was enough. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Клыки Ашмане, часть третья</H2>
+<HR/>
+<P>
+Дикая, необузданная душа Ашмане с трудом мирилась с бессмертием. Хаос дикой природы и борьба за выживание были сутью её бытия. Теперь они потеряли значение. Она вознеслась над своей прежней жизнью. Не было добычи, которая могла бы от неё ускользнуть. Не было радости в беззаботной охоте. Не было хищника, способного бросить ей вызов.
+<BR/><BR/>
+Ашмане открыто бродила по джунглям Азерота. Другие дикие существа не знали перед ней страха. Сказания о гигантской величественной пантере распространялись среди троллей, осмелившихся зайти в эти места. Некоторые стремились почитать её как одну из своих лоа. Ашмане редко позволяла им увидеть её. Другие тролли охотились на неё по иной причине. Некоторые охотники жаждали славы, которая непременно придёт от поимки столь великолепного существа. Победа над лоа… не было испытания грандиознее.
+<BR/><BR/>Один за другим эти амбициозные тролли прокрадывались в джунгли, и в их сердцах пылало высокомерие. Ашмане была в восторге. Насколько бы они ни были хитры, насколько бы тихо ни двигались и насколько бы метко ни стреляли, все они возвращались в свои племена ни с чем, в ушах всё ещё звенел её рык, а вид её клыков навсегда преследовал их во снах.
+<BR/><BR/>
+Ей не нужно было их убивать. Они понимали своё место в дикой природе, когда она с ними заканчивала. Это было достаточно.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Fangs of Ashamane, Part Eight</H2> <HR/> <P> An army of demons was preparing to lay siege to Suramar. Ashamane faced it alone. She had never visited the forests near Val'sharah before, but that did not matter. They were the wilds, and thus, they were her home. <BR/><BR/> She ripped through the demons' ranks and then disappeared into the trees. She crept along the high branches and dove down upon the Legion commanders. She was a terror, a fearsome beast, and she held nothing back, offering no mercy. <BR/><BR/>It was a slaughter. And yet even a Wild God could not avoid injury at the Burning Legion's hands. Scorched by fel fire and poisoned by their tainted weapons, Ashamane fought on, thinning their ranks until their leader was forced to face her himself. <BR/><BR/> That had been her plan all along. It was one of the laws of survival: the pack was not defeated until its leader's throat was between her jaws. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Клыки Ашмане, часть восьмая</H2>
+<HR/>
+<P>
+Армия демонов готовилась осадить Сурамар. Ашмане встретила её в одиночку. Она никогда прежде не бывала в лесах возле Вал'шары, но это не имело значения. Это была дикая местность, а значит, её дом.
+<BR/><BR/>
+Она прорвалась сквозь ряды демонов, а затем исчезла в деревьях. Она пробиралась по высоким ветвям и бросалась на командиров Легиона. Она вселяла ужас, была страшным зверем и не знала ни сдержанности, ни милосердия.
+<BR/><BR/>Это была резня. И все же даже дикий бог не мог избежать ран от рук Пылающего Легиона. Обожженная огнем Скверны и отравленная их оскверненным оружием, Ашамена сражалась дальше, прореживая их ряды, пока их вожак не был вынужден выйти против нее сам.
+<BR/><BR/>
+Так она и задумала с самого начала. То был один из законов выживания: стая не побеждена, пока глотка ее вожака не в ее пасти.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Fangs of Ashamane, Part Eight</H2> <HR/> <P> An army of demons was preparing to lay siege to Suramar. Ashamane faced it alone. She had never visited the forests near Val'sharah before, but that did not matter. They were the wilds, and thus, they were her home. <BR/><BR/> She ripped through the demons' ranks and then disappeared into the trees. She crept along the high branches and dove down upon the Legion commanders. She was a terror, a fearsome beast, and she held nothing back, offering no mercy. <BR/><BR/> It was a slaughter. And yet even a Wild God could not avoid injury at the Burning Legion's hands. Scorched by fel fire and poisoned by their tainted weapons, Ashamane fought on, thinning their ranks until their leader was forced to face her himself. <BR/><BR/> That had been her plan all along. It was one of the laws of survival: the pack was not defeated until its leader's throat was between her jaws. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Клыки Ашмане, часть восьмая</H2>
+<HR/>
+<P>
+Армия демонов готовилась осадить Сурамар. Ашмане встретила её в одиночку. Она никогда прежде не бывала в лесах возле Вал'шары, но это не имело значения. Это была дикая местность, а значит, её дом.
+<BR/><BR/>
+Она прорвалась сквозь ряды демонов, а затем исчезла в деревьях. Она пробиралась по высоким ветвям и бросалась на командиров Легиона. Она вселяла ужас, была страшным зверем и не знала ни сдержанности, ни милосердия.
+<BR/><BR/>Это была резня. И все же даже дикий бог не мог избежать ран от рук Пылающего Легиона. Обожженная огнем Скверны и отравленная их оскверненным оружием, Ашамена сражалась дальше, прореживая их ряды, пока их вожак не был вынужден выйти против нее сам.
+<BR/><BR/>
+Так она и задумала с самого начала. То был один из законов выживания: стая не побеждена, пока глотка ее вожака не в ее пасти.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Fangs of Ashamane, Part Nine</H2> <HR/> <P> A Burning Legion general had volunteered to oversee the conquest of Suramar. This pit lord, Ronokon, saw endless rewards in the elven city and wanted to claim them in Sargeras's name. He became enraged by Ashamane's interference and stepped forth to personally deal with her. <BR/><BR/> The Wild God and the annihilan general dueled in the forests of Val'sharah for hours. He was a cunning fighter. He knew how fast she could kill, so he kept her at bay with his jagged, fel-wrought spear, content to inflict small, grazing wounds. <BR/><BR/> After so much war, Ashamane's strength was finally beginning to fade. Her wounds ached. Her pace slowed. But her will was unbroken. With the last of her strength, she leapt at Ronokon, allowing him to drive his spear through her chest. Yet her claws dug into his shoulders, and her fangs sank deep within his neck. <BR/><BR/>Ronokon thrashed madly, trying to pull the panther away, but she held on. Her teeth remained embedded in his throat until he died. His death brought more destruction. The fel power granted to him by the Legion exploded outward, tearing a deep gash in the land and burning Ashamane to ash. <BR/><BR/> Her sacrifice was not in vain. Suramar's residents had been given enough time to hide their city from the Legion and the world, protecting themselves from the Sundering that would follow. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Клыки Ашмане, часть девятая</H2>
+<HR/>
+<P>
+Один из генералов Пылающего Легиона добровольно взялся руководить завоеванием Сурамара. Этот повелитель преисподней Ронокон увидел несметные сокровища эльфийского города и захотел завладеть ими во имя Саргераса. Он разозлился из‑за вмешательства Ашмане и вышел, чтобы лично с ней расправиться.
+<BR/><BR/>
+Дикий Бог и генерал-аннигилят сражались в лесах Вал'шары часами. Он был коварным бойцом. Он знал, как быстро она может убить, поэтому держал её на расстоянии своим зазубренным, выкованным в адском пламени копьём, довольствуясь лишь лёгкими царапинами.
+<BR/><BR/>
+После столь многих войн сила Ашмане наконец начала ослабевать. Её раны ныли. Она двигалась всё медленнее. Но её воля оставалась несокрушимой. С последними силами она бросилась на Ронокона, позволяя ему проткнуть её грудь копьём. Однако её когти вонзились в его плечи, а клыки глубоко вонзились в его шею.
+<BR/><BR/>Ронокон бешено бился, пытаясь сбросить пантеру, но она держалась. Ее зубы оставались в его глотке, пока он не умер. Его смерть принесла новые разрушения. Сила Скверны, дарованная ему Легионом, вырвалась наружу, разорвав глубокую рану в земле и обратив Ашамену в пепел.
+<BR/><BR/>
+Ее жертва была не напрасной. У жителей Сурамара оказалось достаточно времени, чтобы скрыть свой город от Легиона и от мира, защитив себя от Раскола, что должен был прийти.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Fangs of Ashamane, Part Nine</H2> <HR/> <P> A Burning Legion general had volunteered to oversee the conquest of Suramar. This pit lord, Ronokon, saw endless rewards in the elven city and wanted to claim them in Sargeras's name. He became enraged by Ashamane's interference and stepped forth to personally deal with her. <BR/><BR/> The Wild God and the annihilan general dueled in the forests of Val'sharah for hours. He was a cunning fighter. He knew how fast she could kill, so he kept her at bay with his jagged, fel-wrought spear, content to inflict small, grazing wounds. <BR/><BR/> After so much war, Ashamane's strength was finally beginning to fade. Her wounds ached. Her pace slowed. But her will was unbroken. With the last of her strength, she leapt at Ronokon, allowing him to drive his spear through her chest. Yet her claws dug into his shoulders, and her fangs sank deep within his neck. <BR/><BR/> Ronokon thrashed madly, trying to pull the panther away, but she held on. Her teeth remained embedded in his throat until he died. His death brought more destruction. The fel power granted to him by the Legion exploded outward, tearing a deep gash in the land and burning Ashamane to ash. <BR/><BR/> Her sacrifice was not in vain. Suramar's residents had been given enough time to hide their city from the Legion and the world, protecting themselves from the Sundering that would follow. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Клыки Ашмане, часть девятая</H2>
+<HR/>
+<P>
+Один из генералов Пылающего Легиона добровольно взялся руководить завоеванием Сурамара. Этот повелитель преисподней Ронокон увидел несметные сокровища эльфийского города и захотел завладеть ими во имя Саргераса. Он разозлился из‑за вмешательства Ашмане и вышел, чтобы лично с ней расправиться.
+<BR/><BR/>
+Дикий Бог и генерал-аннигилят сражались в лесах Вал'шары часами. Он был коварным бойцом. Он знал, как быстро она может убить, поэтому держал её на расстоянии своим зазубренным, выкованным в адском пламени копьём, довольствуясь лишь лёгкими царапинами.
+<BR/><BR/>
+После столь многих войн сила Ашмане наконец начала ослабевать. Её раны ныли. Она двигалась всё медленнее. Но её воля оставалась несокрушимой. С последними силами она бросилась на Ронокона, позволяя ему проткнуть её грудь копьём. Однако её когти вонзились в его плечи, а клыки глубоко вонзились в его шею.
+<BR/><BR/>Ронокон бешено бился, пытаясь сбросить пантеру, но она держалась. Ее зубы оставались в его глотке, пока он не умер. Его смерть принесла новые разрушения. Сила Скверны, дарованная ему Легионом, вырвалась наружу, разорвав глубокую рану в земле и обратив Ашамену в пепел.
+<BR/><BR/>
+Ее жертва была не напрасной. У жителей Сурамара оказалось достаточно времени, чтобы скрыть свой город от Легиона и от мира, защитив себя от Раскола, что должен был прийти.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Light's Wrath, Part Two</H2> <HR/> <P> Ten of the Scarlet Crusade's learned priests gathered in Hearthglen to create Light's Wrath. For weeks, they practiced a ritual that would purify the dark jewel and bind it to the staff. <BR/><BR/> What they never accounted for was a demon in their midst. <BR/><BR/> A nathrezim named Balnazzar had infiltrated the Crusade and assumed the identity of its leader, Saidan Dathrohan. When the demon learned of the plans to forge Light's Wrath, he feared that such a weapon could unmask his deception and shatter his hold over the Crusade. <BR/><BR/>Balnazzar disrupted the cleansing ritual, and the crusaders lost control of their delicate spellwork. A storm of holy energy ripped through the meeting place, instantly killing the ten priests. Yet Light's Wrath was left intact. The blast had purified the jewel and affixed it to the staff. <BR/><BR/> Upon close inspection, Balnazzar found that the staff trembled with unstable energies. Wielding it with any reliability would be near impossible. Rather than destroy the weapon, the demon allowed the Scarlet Crusade to keep it. He looked forward to the mayhem it would cause in the years to come. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Ярость Света, часть вторая</H2>
+<HR/>
+<P>
+Десять учёных-жрецов Алого Ордена собрались в Хартглене, чтобы создать Ярость Света. В течение нескольких недель они практиковали ритуал, который очистит тёмный камень и привяжет его к посоху.
+<BR/><BR/>
+То, чего они не учли, — демон среди них.
+<BR/><BR/>
+Натрезим по имени Балназзар проник в Крестовый поход и принял личину его лидера, Сайдана Датрохана. Когда демон узнал о планах ковать Ярость Света, он испугался, что такое оружие может раскрыть его обман и подорвать его власть над Орденом.
+<BR/><BR/>Балназзар нарушил ритуал очищения, и крестоносцы потеряли контроль над своей неустойчивой магией. Всплеск священной энергии пронзил место встречи, мгновенно убив десять священников. Однако Ярость Света осталась нетронутой. Взрыв очистил самоцвет и закрепил его на посохе.
+<BR/><BR/>
+При тщательном осмотре Балназзар обнаружил, что посох дрожит от нестабильных энергий. Надёжно управлять им было бы почти невозможно. Вместо того чтобы уничтожить оружие, демон позволил Алому Ордену сохранить его. Он с нетерпением ждал того хаоса, который оно принесёт в последующие годы.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Light's Wrath, Part Two</H2> <HR/> <P> Ten of the Scarlet Crusade's learned priests gathered in Hearthglen to create Light's Wrath. For weeks, they practiced a ritual that would purify the dark jewel and bind it to the staff. <BR/><BR/> What they never accounted for was a demon in their midst. <BR/><BR/> A nathrezim named Balnazzar had infiltrated the Crusade and assumed the identity of its leader, Saidan Dathrohan. When the demon learned of the plans to forge Light's Wrath, he feared that such a weapon could unmask his deception and shatter his hold over the Crusade. <BR/><BR/> Balnazzar disrupted the cleansing ritual, and the crusaders lost control of their delicate spellwork. A storm of holy energy ripped through the meeting place, instantly killing the ten priests. Yet Light's Wrath was left intact. The blast had purified the jewel and affixed it to the staff. <BR/><BR/> Upon close inspection, Balnazzar found that the staff trembled with unstable energies. Wielding it with any reliability would be near impossible. Rather than destroy the weapon, the demon allowed the Scarlet Crusade to keep it. He looked forward to the mayhem it would cause in the years to come. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Ярость Света, часть вторая</H2>
+<HR/>
+<P>
+Десять учёных-жрецов Алого Ордена собрались в Хартглене, чтобы создать Ярость Света. В течение нескольких недель они практиковали ритуал, который очистит тёмный камень и привяжет его к посоху.
+<BR/><BR/>
+То, чего они не учли, — демон среди них.
+<BR/><BR/>
+Натрезим по имени Балназзар проник в Крестовый поход и принял личину его лидера, Сайдана Датрохана. Когда демон узнал о планах ковать Ярость Света, он испугался, что такое оружие может раскрыть его обман и подорвать его власть над Орденом.
+<BR/><BR/>Балназзар нарушил ритуал очищения, и крестоносцы потеряли контроль над своей неустойчивой магией. Всплеск священной энергии пронзил место встречи, мгновенно убив десять священников. Однако Ярость Света осталась нетронутой. Взрыв очистил самоцвет и закрепил его на посохе.
+<BR/><BR/>
+При тщательном осмотре Балназзар обнаружил, что посох дрожит от нестабильных энергий. Надёжно управлять им было бы почти невозможно. Вместо того чтобы уничтожить оружие, демон позволил Алому Ордену сохранить его. Он с нетерпением ждал того хаоса, который оно принесёт в последующие годы.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Light's Wrath, Part Four</H2> <HR/> <P> From The Hunt for Light's Wrath, compiled by the Kirin Tor of Dalaran: <BR/><BR/> "Detected another explosion of holy energy in the Plaguelands. The fifth in the last year. This recent disaster bears all the similarities of the others. Light's Wrath is to blame. <BR/><BR/> "From what I can gather, the Scarlet Crusade raided a small village in search of the Scourge. They used Light's Wrath to 'cleanse' the living townsfolk, thinking they were afflicted by the plague of undeath. <BR/><BR/>"This went on for some time before the priest using the staff lost control of its power. What was once the town square is now nothing more than a smoldering crater, filled to the brim with bodies. <BR/><BR/> "As before, the weapon was gone by the time I arrived. Some other fool Crusader likely has it. <BR/><BR/> "I should have never volunteered for this task. <BR/><BR/> "-Israen of the Kirin Tor" </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Ярость Света, часть четвёртая</H2>
+<HR/>
+<P>
+Из «Охоты за Яростью Света», собранной Кирин Тором из Даларана:
+<BR/><BR/>
+«Обнаружен ещё один всплеск святой энергии в Осквернённых землях. Пятый за этот год. Это бедствие похоже на остальные. Виной тому Ярость Света.
+<BR/><BR/>
+«Насколько я понимаю, Алый Орден ворвался в небольшую деревню в поисках Плети. Они использовали Ярость Света, чтобы «очистить» живых жителей, полагая, что те заражены чумой нежити.
+<BR/><BR/>Так продолжалось довольно долго, пока жрец, державший посох, не потерял над ним власть. От городской площади остался лишь тлеющий кратер, доверху полный тел. 
+<BR/><BR/>
+«Как и в прошлый раз, когда я прибыл, оружия уже не было. Скорее всего, оно у кого-то из таких же глупцов-крестоносцев. 
+<BR/><BR/>
+«Не надо было мне браться за это дело.
+<BR/><BR/>
+«- Исраэн из Кирин-Тора»
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Light's Wrath, Part Four</H2> <HR/> <P> From The Hunt for Light's Wrath, compiled by the Kirin Tor of Dalaran: <BR/><BR/> "Detected another explosion of holy energy in the Plaguelands. The fifth in the last year. This recent disaster bears all the similarities of the others. Light's Wrath is to blame. <BR/><BR/> "From what I can gather, the Scarlet Crusade raided a small village in search of the Scourge. They used Light's Wrath to 'cleanse' the living townsfolk, thinking they were afflicted by the plague of undeath. <BR/><BR/> "This went on for some time before the priest using the staff lost control of its power. What was once the town square is now nothing more than a smoldering crater, filled to the brim with bodies. <BR/><BR/> "As before, the weapon was gone by the time I arrived. Some other fool Crusader likely has it. <BR/><BR/> "I should have never volunteered for this task. <BR/><BR/> "-Israen of the Kirin Tor" </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Ярость Света, часть четвёртая</H2>
+<HR/>
+<P>
+Из «Охоты за Яростью Света», собранной Кирин Тором из Даларана:
+<BR/><BR/>
+«Обнаружен ещё один всплеск святой энергии в Осквернённых землях. Пятый за этот год. Это бедствие похоже на остальные. Виной тому Ярость Света.
+<BR/><BR/>
+«Насколько я понимаю, Алый Орден ворвался в небольшую деревню в поисках Плети. Они использовали Ярость Света, чтобы «очистить» живых жителей, полагая, что те заражены чумой нежити.
+<BR/><BR/>Так продолжалось довольно долго, пока жрец, державший посох, не потерял над ним власть. От городской площади остался лишь тлеющий кратер, доверху полный тел. 
+<BR/><BR/>
+«Как и в прошлый раз, когда я прибыл, оружия уже не было. Скорее всего, оно у кого-то из таких же глупцов-крестоносцев. 
+<BR/><BR/>
+«Не надо было мне браться за это дело.
+<BR/><BR/>
+«- Исраэн из Кирин-Тора»
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Light's Wrath, Part Five</H2> <HR/> <P> Of all the Scarlet Crusaders who bore Light's Wrath, Inquisitor Halbin had the greatest chance of success. His discipline and calculated focus were unmatched among the order's members. <BR/><BR/> In the Scarlet Monastery, Halbin put the staff's powers to use, torturing Forsaken prisoners. He seared his captives with holy fire, extracting information for the Crusade to utilize in its war against the undead. The more Halbin interacted with the Forsaken, the more he grew to loathe the cursed beings. He no longer cared about gathering intelligence from them. He simply wanted to hear their screams. <BR/><BR/>During one night of feverish torture, Halbin's anger overwhelmed his thoughts. His hold over Light's Wrath slipped. It was only for an instant. That was all it took to seal the inquisitor's doom. <BR/><BR/> An explosion rocked the torture chamber and engulfed Halbin in holy fire. It is said he died a slow death, his howls of agony ringing through the monastery for days on end. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Ярость Света, часть пятая</H2>
+<HR/>
+<P>
+Из всех крестоносцев, носивших Ярость Света, инквизитор Халбин имел наибольшие шансы на успех. Его дисциплина и расчётливая сосредоточенность не имели равных среди членов ордена.
+<BR/><BR/>
+В Алом монастыре Халбин использовал мощь посоха, истязая пленённых отступников. Он обжигал пленников священным огнём, вырывая информацию, которую Крестовый поход мог использовать в своей войне против нежити. Чем больше Халбин имел дело с отступниками, тем сильнее он начал ненавидеть этих проклятых существ. Ему больше не было дела до сбора разведданных. Он просто хотел слышать их крики.
+<BR/><BR/>В одну из ночей, среди изощрённых пыток, гнев Халбина пересилил его мысли. Он потерял власть над Гневом Света. Лишь на мгновение. Но этого хватило, чтобы погубить инквизитора.
+<BR/><BR/>
+Взрыв потряс пыточную камеру и объял Халбина святым огнём. Говорят, он умирал долго, и его вопли боли звучали в монастыре несколько дней.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Light's Wrath, Part Five</H2> <HR/> <P> Of all the Scarlet Crusaders who bore Light's Wrath, Inquisitor Halbin had the greatest chance of success. His discipline and calculated focus were unmatched among the order's members. <BR/><BR/> In the Scarlet Monastery, Halbin put the staff's powers to use, torturing Forsaken prisoners. He seared his captives with holy fire, extracting information for the Crusade to utilize in its war against the undead. The more Halbin interacted with the Forsaken, the more he grew to loathe the cursed beings. He no longer cared about gathering intelligence from them. He simply wanted to hear their screams. <BR/><BR/> During one night of feverish torture, Halbin's anger overwhelmed his thoughts. His hold over Light's Wrath slipped. It was only for an instant. That was all it took to seal the inquisitor's doom. <BR/><BR/> An explosion rocked the torture chamber and engulfed Halbin in holy fire. It is said he died a slow death, his howls of agony ringing through the monastery for days on end. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Ярость Света, часть пятая</H2>
+<HR/>
+<P>
+Из всех крестоносцев, носивших Ярость Света, инквизитор Халбин имел наибольшие шансы на успех. Его дисциплина и расчётливая сосредоточенность не имели равных среди членов ордена.
+<BR/><BR/>
+В Алом монастыре Халбин использовал мощь посоха, истязая пленённых отступников. Он обжигал пленников священным огнём, вырывая информацию, которую Крестовый поход мог использовать в своей войне против нежити. Чем больше Халбин имел дело с отступниками, тем сильнее он начал ненавидеть этих проклятых существ. Ему больше не было дела до сбора разведданных. Он просто хотел слышать их крики.
+<BR/><BR/>В одну из ночей, среди изощрённых пыток, гнев Халбина пересилил его мысли. Он потерял власть над Гневом Света. Лишь на мгновение. Но этого хватило, чтобы погубить инквизитора.
+<BR/><BR/>
+Взрыв потряс пыточную камеру и объял Халбина святым огнём. Говорят, он умирал долго, и его вопли боли звучали в монастыре несколько дней.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Light's Wrath, Part Six</H2> <HR/> <P> It is unknown exactly when Light's Wrath slipped between the Scarlet Crusade's fingers. Eventually, the staff fell to the care of a priest named Jakhar. The devout troll was a member of the Horde Expedition, a mighty force sent to wage war against the Scourge in Northrend. <BR/><BR/> Aboard a zeppelin en route to the warfront, Jakhar practiced harnessing Light's Wrath. She dreamed of smiting the Scourge with the weapon, of making the undead pay for all the lives they had destroyed. <BR/><BR/>Over Northrend, a fierce storm knocked the zeppelin from the sky, and the dirigible plummeted to the icy tundra. Though every passenger survived the crash, they had no time to celebrate. They had landed deep within Scourge territory. <BR/><BR/> Jakhar's intense training paid off. She wielded Light's Wrath with precision and decimated the Scourge. Under her guidance, the Horde fighters carved a path through the enemy lines and reached safety. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Ярость Света, часть шестая</H2>
+<HR/>
+<P>
+Точно неизвестно, когда Ярость Света выскользнула из рук Алого Ордена. В конце концов, посох попал под опеку жреца по имени Джахар. Преданная тролль была членом экспедиции Орды — могучей армии, отправленной воевать с Плетью в Нордсколе.
+<BR/><BR/>
+На борту дирижабля, летевшего к фронту, Джахар упражнялась в управлении Яростью Света. Она мечтала сокрушить Плеть этим оружием, заставить нежить заплатить за все жизни, которые они уничтожили.
+<BR/><BR/>Над Нордсколом свирепый шторм сбил дирижабль с неба, и он рухнул на ледяную тундру. Хотя все пассажиры выжили при падении, времени радоваться не было. Они оказались глубоко на территории Плети.
+<BR/><BR/>
+Напряженные тренировки Джакар дали плоды. Она владела Гневом Света с точностью и опустошала Плеть. Под ее началом бойцы Орды пробили путь сквозь вражеские линии и добрались до безопасного места.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Light's Wrath, Part Six</H2> <HR/> <P> It is unknown exactly when Light's Wrath slipped between the Scarlet Crusade's fingers. Eventually, the staff fell to the care of a priest named Jakhar. The devout troll was a member of the Horde Expedition, a mighty force sent to wage war against the Scourge in Northrend. <BR/><BR/> Aboard a zeppelin en route to the warfront, Jakhar practiced harnessing Light's Wrath. She dreamed of smiting the Scourge with the weapon, of making the undead pay for all the lives they had destroyed. <BR/><BR/> Over Northrend, a fierce storm knocked the zeppelin from the sky, and the dirigible plummeted to the icy tundra. Though every passenger survived the crash, they had no time to celebrate. They had landed deep within Scourge territory. <BR/><BR/> Jakhar's intense training paid off. She wielded Light's Wrath with precision and decimated the Scourge. Under her guidance, the Horde fighters carved a path through the enemy lines and reached safety. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Ярость Света, часть шестая</H2>
+<HR/>
+<P>
+Точно неизвестно, когда Ярость Света выскользнула из рук Алого Ордена. В конце концов, посох попал под опеку жреца по имени Джахар. Преданная тролль была членом экспедиции Орды — могучей армии, отправленной воевать с Плетью в Нордсколе.
+<BR/><BR/>
+На борту дирижабля, летевшего к фронту, Джахар упражнялась в управлении Яростью Света. Она мечтала сокрушить Плеть этим оружием, заставить нежить заплатить за все жизни, которые они уничтожили.
+<BR/><BR/>Над Нордсколом свирепый шторм сбил дирижабль с неба, и он рухнул на ледяную тундру. Хотя все пассажиры выжили при падении, времени радоваться не было. Они оказались глубоко на территории Плети.
+<BR/><BR/>
+Напряженные тренировки Джакар дали плоды. Она владела Гневом Света с точностью и опустошала Плеть. Под ее началом бойцы Орды пробили путь сквозь вражеские линии и добрались до безопасного места.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Light's Wrath, Part Eight</H2> <HR/> <P> From The Hunt for Light's Wrath, compiled by the Kirin Tor of Dalaran: <BR/><BR/> "Another incident. This time in Northrend. <BR/><BR/> "A Horde priest named Jakhar found the staff. By all accounts, very knowledgeable in the Light. Remarkably, she used the weapon for some time against the Scourge before the accident. <BR/><BR/> "Jakhar led a small force of Horde deep behind Scourge lines. The priest wreaked havoc on the undead before she lost control of Light's Wrath. A lance of holy magic erupted from the weapon, injuring the Horde soldiers and permanently blinding Jakhar. They barely made it back alive. <BR/><BR/>"The troll seems quite humbled by the ordeal. She has vowed to spend the remainder of the war using her powers to heal, rather than to destroy. <BR/><BR/> "Regarding the staff, Jakhar and the other soldiers abandoned it while retreating from Scourge territory. If I have any luck at all, the weapon will be where they left it, out there in the wastes. <BR/><BR/> "Good thing I packed my winter robes. <BR/><BR/> "-Israen of the Kirin Tor" </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Ярость Света, часть восьмая</H2>
+<HR/>
+<P>
+Из «Охоты за Яростью Света», составленной Кирин Тором Даларана:
+<BR/><BR/>
+«Ещё один инцидент. На этот раз в Нордсколе.
+<BR/><BR/>
+Жрица Орды по имени Джахар нашла посох. По всем свидетельствам, она была очень сведуща в делах Света. Удивительно, но она некоторое время использовала это оружие против Плети, прежде чем произошла авария.
+<BR/><BR/>
+Джахар повела небольшой отряд Орды в глубокий тыл Плети. Жрица сеяла хаос среди нежити, пока не потеряла контроль над Яростью Света. Из оружия вырвался луч священной магии, ранивший солдат Орды и навсегда ослепивший Джахар. Им едва удалось вернуться живыми.
+»<BR/><BR/>«Похоже, эта тролль смирилась после пережитого. Она поклялась провести остаток войны, используя свою силу для исцеления, а не для разрушения.
+<BR/><BR/>
+"Что касается посоха, Джахар и остальные солдаты оставили его, отступая с территории Плети. Если мне повезёт, оружие будет там, где они его оставили, в пустошах.
+"<BR/><BR/>
+"Хорошо, что я захватил свои зимние одеяния.
+"<BR/><BR/>
+"— Исраэн из Кирин Тора
+"</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Light's Wrath, Part Eight</H2> <HR/> <P> From The Hunt for Light's Wrath, compiled by the Kirin Tor of Dalaran: <BR/><BR/> "Another incident. This time in Northrend. <BR/><BR/> "A Horde priest named Jakhar found the staff. By all accounts, very knowledgeable in the Light. Remarkably, she used the weapon for some time against the Scourge before the accident. <BR/><BR/> "Jakhar led a small force of Horde deep behind Scourge lines. The priest wreaked havoc on the undead before she lost control of Light's Wrath. A lance of holy magic erupted from the weapon, injuring the Horde soldiers and permanently blinding Jakhar. They barely made it back alive. <BR/><BR/> "The troll seems quite humbled by the ordeal. She has vowed to spend the remainder of the war using her powers to heal, rather than to destroy. <BR/><BR/> "Regarding the staff, Jakhar and the other soldiers abandoned it while retreating from Scourge territory. If I have any luck at all, the weapon will be where they left it, out there in the wastes. <BR/><BR/> "Good thing I packed my winter robes. <BR/><BR/> "-Israen of the Kirin Tor" </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Ярость Света, часть восьмая</H2>
+<HR/>
+<P>
+Из «Охоты за Яростью Света», составленной Кирин Тором Даларана:
+<BR/><BR/>
+«Ещё один инцидент. На этот раз в Нордсколе.
+<BR/><BR/>
+Жрица Орды по имени Джахар нашла посох. По всем свидетельствам, она была очень сведуща в делах Света. Удивительно, но она некоторое время использовала это оружие против Плети, прежде чем произошла авария.
+<BR/><BR/>
+Джахар повела небольшой отряд Орды в глубокий тыл Плети. Жрица сеяла хаос среди нежити, пока не потеряла контроль над Яростью Света. Из оружия вырвался луч священной магии, ранивший солдат Орды и навсегда ослепивший Джахар. Им едва удалось вернуться живыми.
+»<BR/><BR/>«Похоже, эта тролль смирилась после пережитого. Она поклялась провести остаток войны, используя свою силу для исцеления, а не для разрушения.
+<BR/><BR/>
+"Что касается посоха, Джахар и остальные солдаты оставили его, отступая с территории Плети. Если мне повезёт, оружие будет там, где они его оставили, в пустошах.
+"<BR/><BR/>
+"Хорошо, что я захватил свои зимние одеяния.
+"<BR/><BR/>
+"— Исраэн из Кирин Тора
+"</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Light's Wrath, Part Nine</H2> <HR/> <P> After Jakhar abandoned the staff in Northrend, Light's Wrath found its way back to the Eastern Kingdoms. The staff passed from one owner to the next. Kindhearted priests and paladins bore the weapon to heal the sick and protect the innocent, but none could wield it for very long. <BR/><BR/> In time, the mysterious Dark Riders learned of its whereabouts. These hooded horsemen originated from the tower of Karazhan. They spent their days stalking the land, procuring artifacts and relics of great power. <BR/><BR/>A Dark Rider named Ariden was the first to try to take up Light's Wrath... and the last. The moment his cursed hand touched the staff, a wave of holy energy erupted from the weapon. So pure was the magic that it drove the Dark Riders away and sent them slinking back to their haunted tower. <BR/><BR/> It was one of the few artifacts they would ever willingly abandon. Perhaps the only one. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Ярость Света, часть девятая</H2>
+<HR/>
+<P>
+После того как Джахар оставила посох в Нордсколе, Ярость Света вернулась в Восточные Королевства. Посох переходил от одного владельца к другому. Добросердечные жрецы и паладины использовали оружие, чтобы исцелять больных и защищать невинных, но никто не мог долго им владеть.
+<BR/><BR/>
+Со временем таинственные Тёмные Всадники узнали, где он находится. Эти закутанные в капюшоны всадники происходили из башни Каражана. Они проводили дни, рыща по земле в поисках артефактов и реликвий огромной силы.
+<BR/><BR/>Тёмный всадник по имени Ариден первым попытался взяться за Гнев Света... и последним. Едва его проклятая рука коснулась посоха, из оружия вырвалась волна святой энергии. Магия была настолько чиста, что обратила Тёмных всадников в бегство и загнала их обратно в их проклятую башню.
+<BR/><BR/>
+Это был один из немногих артефактов, который они добровольно бросили. Возможно, единственный.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Light's Wrath, Part Nine</H2> <HR/> <P> After Jakhar abandoned the staff in Northrend, Light's Wrath found its way back to the Eastern Kingdoms. The staff passed from one owner to the next. Kindhearted priests and paladins bore the weapon to heal the sick and protect the innocent, but none could wield it for very long. <BR/><BR/> In time, the mysterious Dark Riders learned of its whereabouts. These hooded horsemen originated from the tower of Karazhan. They spent their days stalking the land, procuring artifacts and relics of great power. <BR/><BR/> A Dark Rider named Ariden was the first to try to take up Light's Wrath... and the last. The moment his cursed hand touched the staff, a wave of holy energy erupted from the weapon. So pure was the magic that it drove the Dark Riders away and sent them slinking back to their haunted tower. <BR/><BR/> It was one of the few artifacts they would ever willingly abandon. Perhaps the only one. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Ярость Света, часть девятая</H2>
+<HR/>
+<P>
+После того как Джахар оставила посох в Нордсколе, Ярость Света вернулась в Восточные Королевства. Посох переходил от одного владельца к другому. Добросердечные жрецы и паладины использовали оружие, чтобы исцелять больных и защищать невинных, но никто не мог долго им владеть.
+<BR/><BR/>
+Со временем таинственные Тёмные Всадники узнали, где он находится. Эти закутанные в капюшоны всадники происходили из башни Каражана. Они проводили дни, рыща по земле в поисках артефактов и реликвий огромной силы.
+<BR/><BR/>Тёмный всадник по имени Ариден первым попытался взяться за Гнев Света... и последним. Едва его проклятая рука коснулась посоха, из оружия вырвалась волна святой энергии. Магия была настолько чиста, что обратила Тёмных всадников в бегство и загнала их обратно в их проклятую башню.
+<BR/><BR/>
+Это был один из немногих артефактов, который они добровольно бросили. Возможно, единственный.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Light's Wrath, Part Ten</H2> <HR/> <P> From The Hunt for Light's Wrath, compiled by the Kirin Tor of Dalaran: <BR/><BR/> "Praise the Light, the staff is finally in my grasp. <BR/><BR/> "I tracked Light's Wrath to the cultists of the Twilight's Hammer. They had recovered the staff and were planning to reverse the purification ritual performed on it some years ago. In so doing, the cultists would have transformed Light's Wrath into its antithesis: a weapon of pure darkness. <BR/><BR/>"I stormed the Twilight's Hammer encampment just before the cultists completed their ritual. Their resistance was short lived, and I dealt with them quite handily. Far be it from me to brag, though I think I have earned the right to after this mad quest. <BR/><BR/> "Expect me in Dalaran shortly with this blasted staff. <BR/><BR/> "-Israen of the Kirin Tor" </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Ярость Света, часть десятая</H2>
+<HR/>
+<P>
+Из «Охоты за Яростью Света», собранной Кирин Тор из Даларана:
+<BR/><BR/>
+"Хвала Свету, посох наконец в моих руках.
+"<BR/><BR/>
+"Я отследила Ярость Света до культистов Клинка Сумерек. Они восстановили посох и планировали обратить ритуал очищения, проведённый над ним несколько лет назад. В результате культисты превратили Ярость Света в его противоположность: оружие чистой тьмы.
+"<BR/><BR/>"Я ворвался в лагерь Сумеречного Молота прямо перед тем, как культисты завершили обряд. Их сопротивление было недолгим, и я справился с ними легко. Хвастаться мне не пристало, хотя, думаю, после этого безумного похода я заслужил право. 
+<BR/><BR/>
+"Жди меня в Даларане с этим проклятым посохом.
+<BR/><BR/>
+"-Исраэн из Кирин Тора"
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Light's Wrath, Part Ten</H2> <HR/> <P> From The Hunt for Light's Wrath, compiled by the Kirin Tor of Dalaran: <BR/><BR/> "Praise the Light, the staff is finally in my grasp. <BR/><BR/> "I tracked Light's Wrath to the cultists of the Twilight's Hammer. They had recovered the staff and were planning to reverse the purification ritual performed on it some years ago. In so doing, the cultists would have transformed Light's Wrath into its antithesis: a weapon of pure darkness. <BR/><BR/> "I stormed the Twilight's Hammer encampment just before the cultists completed their ritual. Their resistance was short lived, and I dealt with them quite handily. Far be it from me to brag, though I think I have earned the right to after this mad quest. <BR/><BR/> "Expect me in Dalaran shortly with this blasted staff. <BR/><BR/> "-Israen of the Kirin Tor" </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Ярость Света, часть десятая</H2>
+<HR/>
+<P>
+Из «Охоты за Яростью Света», собранной Кирин Тор из Даларана:
+<BR/><BR/>
+"Хвала Свету, посох наконец в моих руках.
+"<BR/><BR/>
+"Я отследила Ярость Света до культистов Клинка Сумерек. Они восстановили посох и планировали обратить ритуал очищения, проведённый над ним несколько лет назад. В результате культисты превратили Ярость Света в его противоположность: оружие чистой тьмы.
+"<BR/><BR/>"Я ворвался в лагерь Сумеречного Молота прямо перед тем, как культисты завершили обряд. Их сопротивление было недолгим, и я справился с ними легко. Хвастаться мне не пристало, хотя, думаю, после этого безумного похода я заслужил право. 
+<BR/><BR/>
+"Жди меня в Даларане с этим проклятым посохом.
+<BR/><BR/>
+"-Исраэн из Кирин Тора"
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">T'uure, Beacon of the Naaru, Part Four</H2> <HR/> <P> An excerpt from The Corruption of the Eredar and the Flight of the Draenei, by the historian Llore: <BR/><BR/> "When Sargeras came to Argus to corrupt the eredar, nearly all fell under his sway. Velen and his followers were the exception. With the naaru's help, they embarked on a harrowing escape from their home. The going was not easy. Demons awaited the fleeing eredar at every corner. <BR/><BR/>"Despair gripped the renegades, and many even considered giving up. It was during this dark and trying time that Velen brought T'uure to bear. Its brilliant energies shone before the renegades and renewed their dwindling confidence. Emboldened by the artifact, Velen's followers believed that they could do the impossible, that they could complete their daring flight from Argus. And so they did. <BR/><BR/> "From that day forward, the renegades called themselves the draenei. It is a name that everyone on Azeroth now knows. But if not for T'uure, perhaps the draenei would have never come to be." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Т'ууре, Светоч наару, часть четвёртая</H2>
+<HR/>
+<P>
+Отрывок из «Порча эредаров и путь дренеев», написанной историком Ллором:
+<BR/><BR/>
+"Когда Саргерас пришёл в Аргус, чтобы совратить эредаров, почти все поддались его влиянию. Велен и его последователи стали исключением. С помощью наару они совершили отчаянный побег с родного мира. Путь был нелёгким. Демоны поджидали беглецов-эредаров на каждом шагу.
+"<BR/><BR/>«Отчаяние охватило отступников, и многие даже подумывали о сдаче. Именно в это тёмное и трудное время Велен призвал Т'ууре. Его яркие энергии сияли перед отступниками и возродили их угасающую уверенность. Воодушевлённые артефактом, последователи Велена поверили, что они способны на невозможное, что они смогут завершить своё дерзкое бегство с Аргуса. И они сделали это.
+<BR/><BR/>
+"С тех пор отступники назвали себя дренеями. Это имя теперь известно каждому на Азероте. Но если бы не Т'ууре, возможно, дренеи никогда бы не появились.
+"</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">T'uure, Beacon of the Naaru, Part Four</H2> <HR/> <P> An excerpt from The Corruption of the Eredar and the Flight of the Draenei, by the historian Llore: <BR/><BR/> "When Sargeras came to Argus to corrupt the eredar, nearly all fell under his sway. Velen and his followers were the exception. With the naaru's help, they embarked on a harrowing escape from their home. The going was not easy. Demons awaited the fleeing eredar at every corner. <BR/><BR/> "Despair gripped the renegades, and many even considered giving up. It was during this dark and trying time that Velen brought T'uure to bear. Its brilliant energies shone before the renegades and renewed their dwindling confidence. Emboldened by the artifact, Velen's followers believed that they could do the impossible, that they could complete their daring flight from Argus. And so they did. <BR/><BR/> "From that day forward, the renegades called themselves the draenei. It is a name that everyone on Azeroth now knows. But if not for T'uure, perhaps the draenei would have never come to be." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Т'ууре, Светоч наару, часть четвёртая</H2>
+<HR/>
+<P>
+Отрывок из «Порча эредаров и путь дренеев», написанной историком Ллором:
+<BR/><BR/>
+"Когда Саргерас пришёл в Аргус, чтобы совратить эредаров, почти все поддались его влиянию. Велен и его последователи стали исключением. С помощью наару они совершили отчаянный побег с родного мира. Путь был нелёгким. Демоны поджидали беглецов-эредаров на каждом шагу.
+"<BR/><BR/>«Отчаяние охватило отступников, и многие даже подумывали о сдаче. Именно в это тёмное и трудное время Велен призвал Т'ууре. Его яркие энергии сияли перед отступниками и возродили их угасающую уверенность. Воодушевлённые артефактом, последователи Велена поверили, что они способны на невозможное, что они смогут завершить своё дерзкое бегство с Аргуса. И они сделали это.
+<BR/><BR/>
+"С тех пор отступники назвали себя дренеями. Это имя теперь известно каждому на Азероте. Но если бы не Т'ууре, возможно, дренеи никогда бы не появились.
+"</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">T'uure, Beacon of the Naaru, Part Nine</H2> <HR/> <P> When the Burning Legion beset the draenei on Shar'gel, Askara finally understood the strange vision of the future she had seen so long ago. One day, her people would locate a new home, but she was not fated to join them. She would die on Shar'gel to give them a chance to find that sanctuary. <BR/><BR/> Askara and seventy other draenei volunteered to distract the Legion. With their blood, they would buy the rest of the renegades the time to escape Shar'gel. The battle between the demons and these brave defenders would go down as one of the greatest instances of self-sacrifice in draenei history. <BR/><BR/>Hundreds of demons smashed into the seventy-one like a battering ram of fel-forged steel, but the defenders gave no ground. Not a single inch. Every time a draenei teetered on the brink of death, Askara was there. She charged through the battle lines and mended the wounded with T'uure's holy Light. <BR/><BR/> Because of Askara, the seventy-one fought with the courage and strength of a thousand. Because of her, the draenei race escaped annihilation. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Т'ууре, Светоч наару, часть девятая</H2>
+<HR/>
+<P>
+Когда Пылающий Легион осадил дренеев на Шар'геле, Аскара наконец поняла странное видение будущего, которое она увидела так давно. Однажды её народ найдёт новый дом, но ей не суждено присоединиться к нему. Она погибнет на Шар'геле, чтобы дать им шанс найти это убежище.
+<BR/><BR/>
+Аскара и семьдесят других дренеев добровольно решили отвлечь Легион. Ценой своей крови они дадут остальным беглецам время уйти с Шар'гела. Битва между демонами и этими отважными защитниками войдёт в историю как один из величайших примеров самопожертвования в истории дренеев.
+<BR/><BR/>Сотни демонов обрушились на семьдесят одного защитника, словно таран из стального железа, но защитники не уступили ни на шаг. Ни на дюйм. Каждый раз, когда кто-то из дренеев был на грани смерти, Аскара была рядом. Она прорывалась сквозь линии боя и исцеляла раненых священным Светом Т'ууре.
+<BR/><BR/>
+"Благодаря Аскаре, семьдесят один сражался с отвагой и силой тысячи. Благодаря ей, раса дренеев избежала истребления.
+"</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">T'uure, Beacon of the Naaru, Part Nine</H2> <HR/> <P> When the Burning Legion beset the draenei on Shar'gel, Askara finally understood the strange vision of the future she had seen so long ago. One day, her people would locate a new home, but she was not fated to join them. She would die on Shar'gel to give them a chance to find that sanctuary. <BR/><BR/> Askara and seventy other draenei volunteered to distract the Legion. With their blood, they would buy the rest of the renegades the time to escape Shar'gel. The battle between the demons and these brave defenders would go down as one of the greatest instances of self-sacrifice in draenei history. <BR/><BR/> Hundreds of demons smashed into the seventy-one like a battering ram of fel-forged steel, but the defenders gave no ground. Not a single inch. Every time a draenei teetered on the brink of death, Askara was there. She charged through the battle lines and mended the wounded with T'uure's holy Light. <BR/><BR/> Because of Askara, the seventy-one fought with the courage and strength of a thousand. Because of her, the draenei race escaped annihilation. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Т'ууре, Светоч наару, часть девятая</H2>
+<HR/>
+<P>
+Когда Пылающий Легион осадил дренеев на Шар'геле, Аскара наконец поняла странное видение будущего, которое она увидела так давно. Однажды её народ найдёт новый дом, но ей не суждено присоединиться к нему. Она погибнет на Шар'геле, чтобы дать им шанс найти это убежище.
+<BR/><BR/>
+Аскара и семьдесят других дренеев добровольно решили отвлечь Легион. Ценой своей крови они дадут остальным беглецам время уйти с Шар'гела. Битва между демонами и этими отважными защитниками войдёт в историю как один из величайших примеров самопожертвования в истории дренеев.
+<BR/><BR/>Сотни демонов обрушились на семьдесят одного защитника, словно таран из стального железа, но защитники не уступили ни на шаг. Ни на дюйм. Каждый раз, когда кто-то из дренеев был на грани смерти, Аскара была рядом. Она прорывалась сквозь линии боя и исцеляла раненых священным Светом Т'ууре.
+<BR/><BR/>
+"Благодаря Аскаре, семьдесят один сражался с отвагой и силой тысячи. Благодаря ей, раса дренеев избежала истребления.
+"</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">T'uure, Beacon of the Naaru, Part Ten</H2> <HR/> <P> After the Battle of Shar'gel, T'uure fell into the Burning Legion's hands. The demons had witnessed Askara's heroic last stand, and they attributed her immense power to the strange artifact. Legion forces squabbled over control of the relic before Kil'jaeden the Deceiver finally decided whom it would go to. <BR/><BR/> He entrusted the artifact to an eredar priestess named Lady Calindris. She was one of the few demons who understood the draenei's holy magics. What was more, Calindris had an intimate knowledge of T'uure itself. Long ago on Argus, the priestess had acted as a caretaker of the eredar's holy relics. <BR/><BR/>It took years before Calindris finally bent T'uure to her will. After a series of grim rituals, she transformed the artifact into a dark reflection of itself. Where once T'uure inspired hope, now it would spread fear. Where once the relic healed, now it would cause wounds to fester. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Т'ууре, Светоч наару, часть десятая</H2>
+<HR/>
+<P>
+После битвы за Шар'гел Т'ууре попал в руки Пылающего Легиона. Демоны стали свидетелями героической последней стойки Аскары и приписали её огромную силу странному артефакту. Силы Легиона ссорились из-за контроля над реликвией, пока Кил'джеден Обманщик наконец не решил, кому она достанется.
+<BR/><BR/>
+Он доверил артефакт эредарской жрице по имени леди Калиндрис. Она была одной из немногих демонов, понимавших священную магию дренеев. Более того, Калиндрис имела глубокие познания о самом Т'ууре. Давно, на Аргусе, жрица служила хранительницей священных реликвий эредаров.
+<BR/><BR/>Прошли годы, прежде чем Калиндрис наконец подчинила Ту'уре своей воле. После череды мрачных обрядов она превратила артефакт в тёмное подобие его самого. Там, где Ту'уре дарил надежду, теперь он сеял страх. Там, где реликвия исцеляла, теперь она заставляла раны гноиться.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">T'uure, Beacon of the Naaru, Part Ten</H2> <HR/> <P> After the Battle of Shar'gel, T'uure fell into the Burning Legion's hands. The demons had witnessed Askara's heroic last stand, and they attributed her immense power to the strange artifact. Legion forces squabbled over control of the relic before Kil'jaeden the Deceiver finally decided whom it would go to. <BR/><BR/> He entrusted the artifact to an eredar priestess named Lady Calindris. She was one of the few demons who understood the draenei's holy magics. What was more, Calindris had an intimate knowledge of T'uure itself. Long ago on Argus, the priestess had acted as a caretaker of the eredar's holy relics. <BR/><BR/> It took years before Calindris finally bent T'uure to her will. After a series of grim rituals, she transformed the artifact into a dark reflection of itself. Where once T'uure inspired hope, now it would spread fear. Where once the relic healed, now it would cause wounds to fester. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Т'ууре, Светоч наару, часть десятая</H2>
+<HR/>
+<P>
+После битвы за Шар'гел Т'ууре попал в руки Пылающего Легиона. Демоны стали свидетелями героической последней стойки Аскары и приписали её огромную силу странному артефакту. Силы Легиона ссорились из-за контроля над реликвией, пока Кил'джеден Обманщик наконец не решил, кому она достанется.
+<BR/><BR/>
+Он доверил артефакт эредарской жрице по имени леди Калиндрис. Она была одной из немногих демонов, понимавших священную магию дренеев. Более того, Калиндрис имела глубокие познания о самом Т'ууре. Давно, на Аргусе, жрица служила хранительницей священных реликвий эредаров.
+<BR/><BR/>Прошли годы, прежде чем Калиндрис наконец подчинила Ту'уре своей воле. После череды мрачных обрядов она превратила артефакт в тёмное подобие его самого. Там, где Ту'уре дарил надежду, теперь он сеял страх. Там, где реликвия исцеляла, теперь она заставляла раны гноиться.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">T'uure, Beacon of the Naaru, Part Eleven</H2> <HR/> <P> Lady Calindris relished bending T'uure to her will and using its corrupted power against her foes. She loathed the draenei, and the thought of befouling their cherished artifact delighted her to no end.<BR/><BR/> Calindris grew so talented at wielding T'uure that the demon lord Kil'jaeden gave her a special task. She would serve as a torturer on the Legion's prison worlds. Calindris was well suited for this role. She made an art out of inflicting suffering on her captives, and images of T'uure filled their nightmares. <BR/><BR/>Much like Askara, Calindris eventually received a vision of the future. She foresaw the Legion invading the world of Azeroth and bathing it in fel fire. Strangely, Calindris herself was not there. <BR/><BR/> But T'uure was. A stranger wielded the artifact in its glorious true form, and its Light blinded the Legion's forces, shining over the land like a second sun. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Т'ууре, Светоч наару, часть одиннадцатая</H2>
+<HR/>
+<P>
+Леди Калиндрис наслаждалась тем, что могла подчинять Т'ууре своей воле и использовать его испорченную силу против своих врагов. Она ненавидела дренеев, и мысль о том, чтобы осквернить их драгоценный артефакт, радовала её без меры.<BR/><BR/>
+Калиндрис стала настолько искусной в обращении с Т'ууре, что лорд‑демон Кил'джеден поручил ей особую задачу. Она должна была служить палачом на тюремных мирах Легиона. Калиндрис была как раз создана для этой роли. Она превратила мучения своих пленников в искусство, а образы Т'ууре заполняли их ночные кошмары.
+<BR/><BR/>Как и Аскара, Калиндрис в конце концов получила видение будущего. Она увидела, как Легион вторгается в Азерот и заливает его огнём Скверны. Странно, но самой Калиндрис там не было.
+<BR/><BR/> 
+Но там была Т'ууре. Чужак держал артефакт в его истинной, величественной форме, и его Свет ослепил силы Легиона, озарив землю, как второе солнце.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">T'uure, Beacon of the Naaru, Part Eleven</H2> <HR/> <P> Lady Calindris relished bending T'uure to her will and using its corrupted power against her foes. She loathed the draenei, and the thought of befouling their cherished artifact delighted her to no end.<BR/><BR/> Calindris grew so talented at wielding T'uure that the demon lord Kil'jaeden gave her a special task. She would serve as a torturer on the Legion's prison worlds. Calindris was well suited for this role. She made an art out of inflicting suffering on her captives, and images of T'uure filled their nightmares. <BR/><BR/> Much like Askara, Calindris eventually received a vision of the future. She foresaw the Legion invading the world of Azeroth and bathing it in fel fire. Strangely, Calindris herself was not there. <BR/><BR/> But T'uure was. A stranger wielded the artifact in its glorious true form, and its Light blinded the Legion's forces, shining over the land like a second sun. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Т'ууре, Светоч наару, часть одиннадцатая</H2>
+<HR/>
+<P>
+Леди Калиндрис наслаждалась тем, что могла подчинять Т'ууре своей воле и использовать его испорченную силу против своих врагов. Она ненавидела дренеев, и мысль о том, чтобы осквернить их драгоценный артефакт, радовала её без меры.<BR/><BR/>
+Калиндрис стала настолько искусной в обращении с Т'ууре, что лорд‑демон Кил'джеден поручил ей особую задачу. Она должна была служить палачом на тюремных мирах Легиона. Калиндрис была как раз создана для этой роли. Она превратила мучения своих пленников в искусство, а образы Т'ууре заполняли их ночные кошмары.
+<BR/><BR/>Как и Аскара, Калиндрис в конце концов получила видение будущего. Она увидела, как Легион вторгается в Азерот и заливает его огнём Скверны. Странно, но самой Калиндрис там не было.
+<BR/><BR/> 
+Но там была Т'ууре. Чужак держал артефакт в его истинной, величественной форме, и его Свет ослепил силы Легиона, озарив землю, как второе солнце.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Xal'atath, Blade of the Black Empire,<BR/>Part Three</H2> <HR/> <P> Guided by Xal'atath's whispers, Zan'do and a handful of loyal witch doctors sought out a strange mound of blackened stone. Troll mystics had forbidden their people from disturbing this site, but Zan'do ignored the taboo. He believed the mound held great power-power he could use to defeat his rivals. <BR/><BR/> He and his followers would soon discover what the mound really was: the body of a slumbering servant of the Old Gods named Kith'ix. <BR/><BR/>Xal'atath urged Zan'do to make blood offerings to the creature. With his mind corrupted by the blade, the witch doctor did not hesitate. He dismembered some of his companions with the dagger, and then he used their blood and organs as reagents to awaken the monstrosity. In a final act, Zan'do buried his gore-stained dagger into Kith'ix's hide... and the giant rumbled to life. <BR/><BR/> Zan'do and his followers were never seen again. Trolls would later visit the site and find only scattered bones picked clean of flesh. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Ксал'атат, Клинок Тёмной Империи, часть третья<BR/></H2>
+<HR/>
+<P>
+Ведомые шёпотом Ксал'атата, Зан'до и небольшая группа преданных знахарей отправились искать странный холм из чёрного камня. Тролльские мистики запретили своему народу тревожить это место, но Зан'до проигнорировал табу. Он верил, что в холме таится огромная сила, которую он мог бы использовать, чтобы победить своих соперников.
+<BR/><BR/>
+Вскоре он и его последователи узнали, что на самом деле представлял собой холм: тело спящего слуги Древних Богов по имени Кит'икс.
+<BR/><BR/>Ксал'атат подстрекала Зан'до приносить кровавые жертвы существу. С разумом, помутнённым клинком, колдун не колебался. Он расчленил некоторых из своих спутников кинжалом, а затем использовал их кровь и органы как реагенты, чтобы пробудить чудовище. В завершение Зан'до вонзил свой окровавленный кинжал в шкуру Кит'икса... и гигант с низким рыком очнулся.
+<BR/><BR/>
+Зан'до и его последователи больше никогда не были замечены. Позже тролли посещали это место и находили лишь разбросанные кости, очищенные от плоти.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Xal'atath, Blade of the Black Empire,<BR/>Part Three</H2> <HR/> <P> Guided by Xal'atath's whispers, Zan'do and a handful of loyal witch doctors sought out a strange mound of blackened stone. Troll mystics had forbidden their people from disturbing this site, but Zan'do ignored the taboo. He believed the mound held great power-power he could use to defeat his rivals. <BR/><BR/> He and his followers would soon discover what the mound really was: the body of a slumbering servant of the Old Gods named Kith'ix. <BR/><BR/> Xal'atath urged Zan'do to make blood offerings to the creature. With his mind corrupted by the blade, the witch doctor did not hesitate. He dismembered some of his companions with the dagger, and then he used their blood and organs as reagents to awaken the monstrosity. In a final act, Zan'do buried his gore-stained dagger into Kith'ix's hide... and the giant rumbled to life. <BR/><BR/> Zan'do and his followers were never seen again. Trolls would later visit the site and find only scattered bones picked clean of flesh. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Ксал'атат, Клинок Тёмной Империи, часть третья<BR/></H2>
+<HR/>
+<P>
+Ведомые шёпотом Ксал'атата, Зан'до и небольшая группа преданных знахарей отправились искать странный холм из чёрного камня. Тролльские мистики запретили своему народу тревожить это место, но Зан'до проигнорировал табу. Он верил, что в холме таится огромная сила, которую он мог бы использовать, чтобы победить своих соперников.
+<BR/><BR/>
+Вскоре он и его последователи узнали, что на самом деле представлял собой холм: тело спящего слуги Древних Богов по имени Кит'икс.
+<BR/><BR/>Ксал'атат подстрекала Зан'до приносить кровавые жертвы существу. С разумом, помутнённым клинком, колдун не колебался. Он расчленил некоторых из своих спутников кинжалом, а затем использовал их кровь и органы как реагенты, чтобы пробудить чудовище. В завершение Зан'до вонзил свой окровавленный кинжал в шкуру Кит'икса... и гигант с низким рыком очнулся.
+<BR/><BR/>
+Зан'до и его последователи больше никогда не были замечены. Позже тролли посещали это место и находили лишь разбросанные кости, очищенные от плоти.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Xal'atath, Blade of the Black Empire,<BR/>Part Five</H2> <HR/> <P> From chapter four of Modgud's Doom, concerning the day the Dark Iron sorceress acquired Xal'atath: <BR/><BR/> "Modgud embraced her clan's long history of studying arcane magic. As the wife of Sorcerer-Thane Thaurissan, she had first pick of the Dark Irons' most powerful enchanted artifacts. Yet she was never quite satisfied with the offerings on hand. Modgud would often dispatch her servants to find new relics that she could study and use as instruments in the creation of spells. <BR/><BR/>"One of these dwarves returned with a blade that thrummed with dark energy. Modgud was immediately taken by it. For days, she retreated into her archives to unravel the dagger's mysteries. At times, she could be seen talking to the weapon. When she later emerged, Modgud called for the dwarf who had brought the blade in order to thank him. <BR/><BR/> "No one could find him. No one could even remember his name or his face. It was as if he had simply vanished into thin air." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Ксал'атат, Клинок Тёмной Империи, часть пятая<BR/></H2>
+<HR/>
+<P>
+Из четвёртой главы «Погибели Модгуд», касающейся дня, когда колдунья Темного Железа получила Ксал'атат:
+<BR/><BR/>
+«Модгуд унаследовала давнюю традицию своего клана в изучении тайной магии. Как жена колдуна-тана Тауриссана, она имела первоочередной доступ к самым мощным зачарованным артефактам Тёмного Железа. Тем не менее её никогда полностью не устраивали те дары, что у неё были. Модгуд часто посылала своих слуг искать новые реликвии, которые она могла бы изучать и использовать в качестве инструментов для создания заклинаний».
+<BR/><BR/>«Один из этих гномов вернулся с клинком, гудевшим от тёмной энергии. Модгуд сразу же была очарована им. Днями напролёт она уединялась в своих архивах, пытаясь разгадать тайны кинжала. Иногда её можно было видеть, как она разговаривает с оружием. Когда она наконец вышла, Модгуд позвала гнома, принесшего клинок, чтобы поблагодарить его.
+<BR/><BR/>
+"Никто не смог его найти. Никто даже не помнил его имя или лицо. Казалось, он просто растворился в воздухе.
+"</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Xal'atath, Blade of the Black Empire,<BR/>Part Five</H2> <HR/> <P> From chapter four of Modgud's Doom, concerning the day the Dark Iron sorceress acquired Xal'atath: <BR/><BR/> "Modgud embraced her clan's long history of studying arcane magic. As the wife of Sorcerer-Thane Thaurissan, she had first pick of the Dark Irons' most powerful enchanted artifacts. Yet she was never quite satisfied with the offerings on hand. Modgud would often dispatch her servants to find new relics that she could study and use as instruments in the creation of spells. <BR/><BR/> "One of these dwarves returned with a blade that thrummed with dark energy. Modgud was immediately taken by it. For days, she retreated into her archives to unravel the dagger's mysteries. At times, she could be seen talking to the weapon. When she later emerged, Modgud called for the dwarf who had brought the blade in order to thank him. <BR/><BR/> "No one could find him. No one could even remember his name or his face. It was as if he had simply vanished into thin air." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Ксал'атат, Клинок Тёмной Империи, часть пятая<BR/></H2>
+<HR/>
+<P>
+Из четвёртой главы «Погибели Модгуд», касающейся дня, когда колдунья Темного Железа получила Ксал'атат:
+<BR/><BR/>
+«Модгуд унаследовала давнюю традицию своего клана в изучении тайной магии. Как жена колдуна-тана Тауриссана, она имела первоочередной доступ к самым мощным зачарованным артефактам Тёмного Железа. Тем не менее её никогда полностью не устраивали те дары, что у неё были. Модгуд часто посылала своих слуг искать новые реликвии, которые она могла бы изучать и использовать в качестве инструментов для создания заклинаний».
+<BR/><BR/>«Один из этих гномов вернулся с клинком, гудевшим от тёмной энергии. Модгуд сразу же была очарована им. Днями напролёт она уединялась в своих архивах, пытаясь разгадать тайны кинжала. Иногда её можно было видеть, как она разговаривает с оружием. Когда она наконец вышла, Модгуд позвала гнома, принесшего клинок, чтобы поблагодарить его.
+<BR/><BR/>
+"Никто не смог его найти. Никто даже не помнил его имя или лицо. Казалось, он просто растворился в воздухе.
+"</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Xal'atath, Blade of the Black Empire,<BR/>Part Seven</H2> <HR/> <P> From chapter twenty-seven of Modgud's Doom, recounting the final moments of the Dark Iron invasion of Grim Batol: <BR/><BR/> "By some feat of courage, Thane Khardros rallied his remaining Wildhammer warriors and launched a desperate counterattack against the Dark Irons. Khardros bulled through his enemies with the single-minded focus of a war golem, only coming to a stop when he found Modgud. <BR/><BR/> "Here, the fate of Wildhammer and Dark Iron would be decided. <BR/><BR/>"The sorceress unleashed her dark power on Khardros, but he pressed his attack. Then Modgud reached for her black blade-the weapon that had turned Grim Batol into a den of nightmare. It was not there. <BR/><BR/> "She had lost her cherished weapon. Or, as some would claim, the weapon had abandoned her. <BR/><BR/> "With one mighty blow of his hammer, Khardros mortally wounded Modgud and secured victory for the Wildhammers. It is said that as the sorceress lay dying, she repeated one phrase over and over again: 'You promised...'" </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Ксал'атат, Клинок Тёмной Империи, часть седьмая<BR/></H2>
+<HR/>
+<P>
+Из двадцать седьмой главы «Погибели Модгуд», описывающей последние мгновения вторжения Тёмного Железа в Грим Батол:
+<BR/><BR/>
+«Совершив подвиг мужества, Хардрос собрал оставшихся воинов Диких Молотов и начал отчаянную контратаку против Тёмного Железа. Хардрос прорывался сквозь врагов с непреклонной целеустремлённостью боевого голема и остановился, только когда нашёл Модгуд.
+»<BR/><BR/>
+«Здесь решится судьба Диких Молотов и Тёмного Железа.
+»<BR/><BR/>«Чародейка обрушила на Хардроса свою тёмную мощь, но он продолжал наступление. Тогда Модгуд потянулась за своим чёрным клинком — оружием, превратившим Грим Батол в логово кошмаров. Его там не было.
+<BR/><BR/>
+«Она потеряла своё любимое оружие. Или, как некоторые утверждают, оружие её бросило.
+<BR/><BR/>
+«Одним могучим ударом своего молота Хардрос смертельно ранил Модгуд и принёс победу Диким Молотам. Говорят, что когда колдунья умирала, она снова и снова повторяла одну фразу: ‘Ты обещал…’
+»</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Xal'atath, Blade of the Black Empire,<BR/>Part Seven</H2> <HR/> <P> From chapter twenty-seven of Modgud's Doom, recounting the final moments of the Dark Iron invasion of Grim Batol: <BR/><BR/> "By some feat of courage, Thane Khardros rallied his remaining Wildhammer warriors and launched a desperate counterattack against the Dark Irons. Khardros bulled through his enemies with the single-minded focus of a war golem, only coming to a stop when he found Modgud. <BR/><BR/> "Here, the fate of Wildhammer and Dark Iron would be decided. <BR/><BR/> "The sorceress unleashed her dark power on Khardros, but he pressed his attack. Then Modgud reached for her black blade-the weapon that had turned Grim Batol into a den of nightmare. It was not there. <BR/><BR/> "She had lost her cherished weapon. Or, as some would claim, the weapon had abandoned her. <BR/><BR/> "With one mighty blow of his hammer, Khardros mortally wounded Modgud and secured victory for the Wildhammers. It is said that as the sorceress lay dying, she repeated one phrase over and over again: 'You promised...'" </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Ксал'атат, Клинок Тёмной Империи, часть седьмая<BR/></H2>
+<HR/>
+<P>
+Из двадцать седьмой главы «Погибели Модгуд», описывающей последние мгновения вторжения Тёмного Железа в Грим Батол:
+<BR/><BR/>
+«Совершив подвиг мужества, Хардрос собрал оставшихся воинов Диких Молотов и начал отчаянную контратаку против Тёмного Железа. Хардрос прорывался сквозь врагов с непреклонной целеустремлённостью боевого голема и остановился, только когда нашёл Модгуд.
+»<BR/><BR/>
+«Здесь решится судьба Диких Молотов и Тёмного Железа.
+»<BR/><BR/>«Чародейка обрушила на Хардроса свою тёмную мощь, но он продолжал наступление. Тогда Модгуд потянулась за своим чёрным клинком — оружием, превратившим Грим Батол в логово кошмаров. Его там не было.
+<BR/><BR/>
+«Она потеряла своё любимое оружие. Или, как некоторые утверждают, оружие её бросило.
+<BR/><BR/>
+«Одним могучим ударом своего молота Хардрос смертельно ранил Модгуд и принёс победу Диким Молотам. Говорят, что когда колдунья умирала, она снова и снова повторяла одну фразу: ‘Ты обещал…’
+»</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Xal'atath, Blade of the Black Empire,<BR/>Part Ten</H2> <HR/> <P> By the time of the Second War, Natalie Seline had learned how to wield shadow magic from Xal'atath. She had taught her dangerous arts to other worshipers of the Light and rallied them against the Horde. Seline and her followers waged their war in secret, hunting down orcs across the human kingdoms. <BR/><BR/> Xal'atath continued whispering in Seline's mind, slowly unraveling her sanity. Despite her noble intentions, she became more and more obsessed with the blade and the mysteries of the Void. <BR/><BR/> And so did Seline's companions. They were overzealous in their campaign against the orcs, putting innocent lives at risk. Some strayed too far into shadow, forsaking the Light completely. Though Seline urged her followers to use caution, her calls were ignored and even treated with suspicion. <BR/><BR/>It is unclear exactly what happened to the former bishop, but some sources state that Xal'atath incited rebellion among her allies. It convinced them that Seline was holding them back from their true potential--holding back knowledge and power that they could have if they killed her. <BR/><BR/> In the dead of night, the conspirators murdered Seline and then took Xal'atath for themselves. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Ксал'атат, Клинок Тёмной Империи, часть десятая<BR/></H2>
+<HR/>
+<P>
+К тому времени, как началась Вторая Война, Натали Селин научилась управлять теневой магией с помощью Ксал'атат. Она обучила своему опасному искусству других последователей Света и собрала их против Орды. Селин и её последователи вели свою войну втайне, охотясь на орков в человеческих королевствах.
+<BR/><BR/>
+Ксал'атат продолжал шептать в сознании Селин, медленно разрушая её рассудок. Несмотря на её благородные намерения, она становилась всё более одержима клинком и тайнами Пустоты.
+<BR/><BR/>
+Её спутники тоже. Они всё сильнее увлекались своей кампанией против орков, ставя под угрозу невинные жизни. Некоторые ушли слишком далеко в тень, полностью отказавшись от Света. Хотя Селин призывала своих последователей к осторожности, её призывы игнорировались и даже воспринимались с подозрением.
+<BR/><BR/>Точно неизвестно, что случилось с бывшим епископом, но некоторые источники утверждают, что Ксал'атат подтолкнул союзников к мятежу. Он убедил их, что Селина держит их от истинного потенциала — удерживает знания и силу, которые они получат, если убьют её.
+<BR/><BR/>
+Глухой ночью заговорщики убили Селину и забрали Ксал'атат себе. 
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Xal'atath, Blade of the Black Empire,<BR/>Part Ten</H2> <HR/> <P> By the time of the Second War, Natalie Seline had learned how to wield shadow magic from Xal'atath. She had taught her dangerous arts to other worshipers of the Light and rallied them against the Horde. Seline and her followers waged their war in secret, hunting down orcs across the human kingdoms. <BR/><BR/> Xal'atath continued whispering in Seline's mind, slowly unraveling her sanity. Despite her noble intentions, she became more and more obsessed with the blade and the mysteries of the Void. <BR/><BR/> And so did Seline's companions. They were overzealous in their campaign against the orcs, putting innocent lives at risk. Some strayed too far into shadow, forsaking the Light completely. Though Seline urged her followers to use caution, her calls were ignored and even treated with suspicion. <BR/><BR/> It is unclear exactly what happened to the former bishop, but some sources state that Xal'atath incited rebellion among her allies. It convinced them that Seline was holding them back from their true potential--holding back knowledge and power that they could have if they killed her. <BR/><BR/> In the dead of night, the conspirators murdered Seline and then took Xal'atath for themselves. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Ксал'атат, Клинок Тёмной Империи, часть десятая<BR/></H2>
+<HR/>
+<P>
+К тому времени, как началась Вторая Война, Натали Селин научилась управлять теневой магией с помощью Ксал'атат. Она обучила своему опасному искусству других последователей Света и собрала их против Орды. Селин и её последователи вели свою войну втайне, охотясь на орков в человеческих королевствах.
+<BR/><BR/>
+Ксал'атат продолжал шептать в сознании Селин, медленно разрушая её рассудок. Несмотря на её благородные намерения, она становилась всё более одержима клинком и тайнами Пустоты.
+<BR/><BR/>
+Её спутники тоже. Они всё сильнее увлекались своей кампанией против орков, ставя под угрозу невинные жизни. Некоторые ушли слишком далеко в тень, полностью отказавшись от Света. Хотя Селин призывала своих последователей к осторожности, её призывы игнорировались и даже воспринимались с подозрением.
+<BR/><BR/>Точно неизвестно, что случилось с бывшим епископом, но некоторые источники утверждают, что Ксал'атат подтолкнул союзников к мятежу. Он убедил их, что Селина держит их от истинного потенциала — удерживает знания и силу, которые они получат, если убьют её.
+<BR/><BR/>
+Глухой ночью заговорщики убили Селину и забрали Ксал'атат себе. 
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Fist of Ra-den, Part Four</H2> <HR/> <P> An excerpt from The Banishing of the Elemental Lords, by the historian Llore: <BR/><BR/> "The elemental lords served as the Old Gods' greatest lieutenants, and the titan-forged had defeated them all. The victory was momentous, but it also presented a unique challenge. The spirits of the elemental lords were bound to Azeroth. If the titan-forged destroyed them, they would eventually manifest on the world again. To prevent this, Highkeeper Ra decided to imprison the destructive beings. <BR/><BR/>"He worked alongside the titan-forged sorceress Helya to create a pocket dimension that would be known as the Elemental Plane. It included four domains, representing the four elements: fire, air, earth, and water. Into this prison realm, Ra and Helya banished the elemental lords and almost all of their servants. <BR/><BR/> "Ra and Helya crafted a shield, the Highkeeper's Ward, to act as a key to the Elemental Plane. It thrummed with the energies of the four elements, which Ra could call upon whenever he desired." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Кулак Ра-дена, часть четвёртая</H2>
+<HR/>
+<P>
+Отрывок из книги «Изгнание Повелителей стихий» историка Ллора:
+<BR/><BR/>
+«Повелители стихий служили величайшими полководцами Древних богов, и титанорождённым удалось победить их всех. Победа была величественной, но она также поставила перед ними уникальную задачу. Духи Повелителей стихий были связаны с Азеротом. Если титанорождённые уничтожат их, те в конечном итоге вновь проявятся в мире. Чтобы предотвратить это, Высший хранитель Ра решил заточить разрушительных существ.
+<BR/><BR/>Он работал вместе с титанорождённой чародейкой Хельей, чтобы создать карманное измерение, которое стало известно как Элементарный план. Оно включало четыре области, представляющие четыре стихии: огонь, воздух, землю и воду. В эту тюрьму-измерение Ра и Хелья изгнали Повелителей стихий и почти всех их слуг.
+<BR/><BR/>
+Ра и Хелья создали щит, Оберег Высшего Хранителя, чтобы он служил ключом к Плану стихий. Он гудел от энергии четырёх стихий, которые Ра мог призывать в любой момент по желанию.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Fist of Ra-den, Part Four</H2> <HR/> <P> An excerpt from The Banishing of the Elemental Lords, by the historian Llore: <BR/><BR/> "The elemental lords served as the Old Gods' greatest lieutenants, and the titan-forged had defeated them all. The victory was momentous, but it also presented a unique challenge. The spirits of the elemental lords were bound to Azeroth. If the titan-forged destroyed them, they would eventually manifest on the world again. To prevent this, Highkeeper Ra decided to imprison the destructive beings. <BR/><BR/> "He worked alongside the titan-forged sorceress Helya to create a pocket dimension that would be known as the Elemental Plane. It included four domains, representing the four elements: fire, air, earth, and water. Into this prison realm, Ra and Helya banished the elemental lords and almost all of their servants. <BR/><BR/> "Ra and Helya crafted a shield, the Highkeeper's Ward, to act as a key to the Elemental Plane. It thrummed with the energies of the four elements, which Ra could call upon whenever he desired." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Кулак Ра-дена, часть четвёртая</H2>
+<HR/>
+<P>
+Отрывок из книги «Изгнание Повелителей стихий» историка Ллора:
+<BR/><BR/>
+«Повелители стихий служили величайшими полководцами Древних богов, и титанорождённым удалось победить их всех. Победа была величественной, но она также поставила перед ними уникальную задачу. Духи Повелителей стихий были связаны с Азеротом. Если титанорождённые уничтожат их, те в конечном итоге вновь проявятся в мире. Чтобы предотвратить это, Высший хранитель Ра решил заточить разрушительных существ.
+<BR/><BR/>Он работал вместе с титанорождённой чародейкой Хельей, чтобы создать карманное измерение, которое стало известно как Элементарный план. Оно включало четыре области, представляющие четыре стихии: огонь, воздух, землю и воду. В эту тюрьму-измерение Ра и Хелья изгнали Повелителей стихий и почти всех их слуг.
+<BR/><BR/>
+Ра и Хелья создали щит, Оберег Высшего Хранителя, чтобы он служил ключом к Плану стихий. Он гудел от энергии четырёх стихий, которые Ра мог призывать в любой момент по желанию.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Fist of Ra-den, Part Five</H2> <HR/> <P> After the Old Gods were defeated, Ra and his allies created new kinds of titan-forged to protect and reshape Azeroth. Among them were the mighty stone-skinned mogu. Led by Ra, they journeyed to the southern reaches of the world and began their long guardianship. <BR/><BR/> Aman'Thul and his fellow titans closely watched these events unfold. Confident that Azeroth was safe in the hands of their servants, they eventually departed the world. <BR/><BR/>On a stormy day, Ra and his mogu followers ascended a colossal mountain to see the titans off. The legends say that the Highkeeper slammed his weapon against his shield, and the elements answered to his will. The rains ceased and the clouds parted. The mountain at their feet rose higher, and lightning and fire illuminated the skies so that Ra and his followers could better glimpse the titans. <BR/><BR/> Lastly, the winds howled a sorrowful farewell. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Кулак Ра-дена, часть пятая</H2>
+<HR/>
+<P>
+После того как Древние Боги были повержены, Ра и его союзники создали новые виды титанских творений, чтобы защищать и преобразовывать Азерот. Среди них были могучие могу с каменной кожей. Во главе с Ра они отправились в южные края мира и начали своё долгое служение хранителей.
+<BR/><BR/>
+Аман'Тул и его соотечественники-титаны внимательно наблюдали за этими событиями. Уверенные в том, что Азерот в безопасности в руках их слуг, они в конечном итоге покинули мир.
+<BR/><BR/>В штормовой день Ра и его последователи-могу поднялись на колоссальную гору, чтобы проводить титанов. Легенды гласят, что Хранитель ударил своим оружием по щиту, и стихии подчинились его воле. Дожди прекратились, а облака разошлись. Гора у их ног возвысилась ещё выше, а молнии и огонь озарили небеса, чтобы Ра и его последователи могли лучше разглядеть титанов.
+<BR/><BR/>
+"Наконец ветры завыли печальное прощание.
+"</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Fist of Ra-den, Part Five</H2> <HR/> <P> After the Old Gods were defeated, Ra and his allies created new kinds of titan-forged to protect and reshape Azeroth. Among them were the mighty stone-skinned mogu. Led by Ra, they journeyed to the southern reaches of the world and began their long guardianship. <BR/><BR/> Aman'Thul and his fellow titans closely watched these events unfold. Confident that Azeroth was safe in the hands of their servants, they eventually departed the world. <BR/><BR/> On a stormy day, Ra and his mogu followers ascended a colossal mountain to see the titans off. The legends say that the Highkeeper slammed his weapon against his shield, and the elements answered to his will. The rains ceased and the clouds parted. The mountain at their feet rose higher, and lightning and fire illuminated the skies so that Ra and his followers could better glimpse the titans. <BR/><BR/> Lastly, the winds howled a sorrowful farewell. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Кулак Ра-дена, часть пятая</H2>
+<HR/>
+<P>
+После того как Древние Боги были повержены, Ра и его союзники создали новые виды титанских творений, чтобы защищать и преобразовывать Азерот. Среди них были могучие могу с каменной кожей. Во главе с Ра они отправились в южные края мира и начали своё долгое служение хранителей.
+<BR/><BR/>
+Аман'Тул и его соотечественники-титаны внимательно наблюдали за этими событиями. Уверенные в том, что Азерот в безопасности в руках их слуг, они в конечном итоге покинули мир.
+<BR/><BR/>В штормовой день Ра и его последователи-могу поднялись на колоссальную гору, чтобы проводить титанов. Легенды гласят, что Хранитель ударил своим оружием по щиту, и стихии подчинились его воле. Дожди прекратились, а облака разошлись. Гора у их ног возвысилась ещё выше, а молнии и огонь озарили небеса, чтобы Ра и его последователи могли лучше разглядеть титанов.
+<BR/><BR/>
+"Наконец ветры завыли печальное прощание.
+"</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Fist of Ra-den, Part Six</H2> <HR/> <P> An excerpt from The Rise of the Thunder King, by the historian Llore: <BR/><BR/> "Many ages after the titans left Azeroth, a strange affliction called the curse of flesh took hold among the mogu. It weakened their stone forms and transformed them into creatures of flesh and blood. <BR/><BR/> "The mogu fragmented into warring clans. For years upon years, they fought each other for control of Azeroth's southern lands. From this crucible of violence, one mogu emerged and forged his people into an empire. <BR/><BR/>"His name was Lei Shen, the Thunder King, and his strength was without equal. <BR/><BR/> "Many tales exist about how Lei Shen acquired his power. The most widely accepted theory is that he stole it from a legendary being named Ra-den, which means "Master Ra" in the mogu tongue. <BR/><BR/> "But what of this creature's fabled artifacts, the Fist of Ra-den and the Highkeeper's Ward? Surely, Lei Shen would have taken them as well, but there is very little mention of the Thunder King using them." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Кулак Ра-дена, часть шестая</H2>
+<HR/>
+<P>
+Отрывок из книги «Восхождение Короля Грозы» историка Ллора:
+<BR/><BR/>
+«Многие эпохи спустя после того, как титаны покинули Азерот, среди могу разразилась странная болезнь, называемая проклятием плоти. Она ослабила их каменные формы и превратила их в существ из плоти и крови.
+<BR/><BR/>
+«Могу раскололись на воюющие кланы. Годы напролет они воевали друг с другом за контроль над южными землями Азерота. Из этой кузницы насилия один могу вышел победителем и превратил свой народ в империю.
+<BR/><BR/>«Его звали Лэй Шэнь, Король Грозы, и его сила не имела равных.»
+<BR/><BR/>
+«Существует множество рассказов о том, как Лэй Шэнь получил свою силу. Самая распространённая теория гласит, что он украл её у легендарного существа по имени Ра‑ден, что означает «Мастер Ра» в языке могу.»
+<BR/><BR/>
+«Но что насчёт легендарных артефактов этого существа, Кулака Ра‑дена и Оберега Высшего Хранителя? Конечно, Лэй Шэнь наверняка забрал бы их тоже, но о том, как Король Грозы их использует, почти ничего не упоминается.»</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Fist of Ra-den, Part Six</H2> <HR/> <P> An excerpt from The Rise of the Thunder King, by the historian Llore: <BR/><BR/> "Many ages after the titans left Azeroth, a strange affliction called the curse of flesh took hold among the mogu. It weakened their stone forms and transformed them into creatures of flesh and blood. <BR/><BR/> "The mogu fragmented into warring clans. For years upon years, they fought each other for control of Azeroth's southern lands. From this crucible of violence, one mogu emerged and forged his people into an empire. <BR/><BR/> "His name was Lei Shen, the Thunder King, and his strength was without equal. <BR/><BR/> "Many tales exist about how Lei Shen acquired his power. The most widely accepted theory is that he stole it from a legendary being named Ra-den, which means "Master Ra" in the mogu tongue. <BR/><BR/> "But what of this creature's fabled artifacts, the Fist of Ra-den and the Highkeeper's Ward? Surely, Lei Shen would have taken them as well, but there is very little mention of the Thunder King using them." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Кулак Ра-дена, часть шестая</H2>
+<HR/>
+<P>
+Отрывок из книги «Восхождение Короля Грозы» историка Ллора:
+<BR/><BR/>
+«Многие эпохи спустя после того, как титаны покинули Азерот, среди могу разразилась странная болезнь, называемая проклятием плоти. Она ослабила их каменные формы и превратила их в существ из плоти и крови.
+<BR/><BR/>
+«Могу раскололись на воюющие кланы. Годы напролет они воевали друг с другом за контроль над южными землями Азерота. Из этой кузницы насилия один могу вышел победителем и превратил свой народ в империю.
+<BR/><BR/>«Его звали Лэй Шэнь, Король Грозы, и его сила не имела равных.»
+<BR/><BR/>
+«Существует множество рассказов о том, как Лэй Шэнь получил свою силу. Самая распространённая теория гласит, что он украл её у легендарного существа по имени Ра‑ден, что означает «Мастер Ра» в языке могу.»
+<BR/><BR/>
+«Но что насчёт легендарных артефактов этого существа, Кулака Ра‑дена и Оберега Высшего Хранителя? Конечно, Лэй Шэнь наверняка забрал бы их тоже, но о том, как Король Грозы их использует, почти ничего не упоминается.»</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Fist of Ra-den, Part Eight</H2> <HR/> <P> Lei Shen gave the Fist of Ra-den and the Highkeeper's Ward to a gifted blacksmith, Forgemaster Deng. The Thunder King ordered him to unlock the artifacts' secrets, but he also warned the artisan not to harness their power for himself, or he would suffer grave consequences. <BR/><BR/> Deng promised Lei Shen that he would follow his command, but he secretly plotted to disobey his master. The blacksmith reasoned that if he could find a way to use the weapon and the shield, something the Thunder King had been unable to do, he could take control over the mogu empire himself. <BR/><BR/>While Deng was tampering with the Fist of Ra-den, a bolt of lightning tore down from the sky and slammed into him. The artifact absorbed most of the energy, which saved the blacksmith's life. <BR/><BR/> But Deng did not escape unharmed. The lightning left him forever disfigured. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Кулак Ра-дена, часть восьмая</H2>
+<HR/>
+<P>
+Лэй Шэнь передал Кулак Ра-дена и Оберег Высшего Хранителя талантливому кузнецу, Мастеру-кузнецу Дэнгу. Король Грозы приказал ему раскрыть тайны артефактов, но также предупредил ремесленника, что тот не должен присвоить их силу себе, иначе ему грозят тяжкие последствия.
+<BR/><BR/>
+Дэн пообещал Лэй Шэню, что будет следовать его приказам, но тайно замышлял ослушаться своего повелителя. Кузнец рассуждал, что если ему удастся найти способ использовать оружие и щит — то, чего не смог сделать Король Грозы, — он сможет сам захватить контроль над империей могу.
+<BR/><BR/>Пока Дэн возился с Кулаком Ра-дена, с неба сорвалась молния и ударила в него. Артефакт поглотил большую часть энергии, и это спасло кузнецу жизнь. 
+<BR/><BR/>
+Но Дэн не ушёл невредимым. Молния навсегда изуродовала его.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Fist of Ra-den, Part Eight</H2> <HR/> <P> Lei Shen gave the Fist of Ra-den and the Highkeeper's Ward to a gifted blacksmith, Forgemaster Deng. The Thunder King ordered him to unlock the artifacts' secrets, but he also warned the artisan not to harness their power for himself, or he would suffer grave consequences. <BR/><BR/> Deng promised Lei Shen that he would follow his command, but he secretly plotted to disobey his master. The blacksmith reasoned that if he could find a way to use the weapon and the shield, something the Thunder King had been unable to do, he could take control over the mogu empire himself. <BR/><BR/> While Deng was tampering with the Fist of Ra-den, a bolt of lightning tore down from the sky and slammed into him. The artifact absorbed most of the energy, which saved the blacksmith's life. <BR/><BR/> But Deng did not escape unharmed. The lightning left him forever disfigured. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Кулак Ра-дена, часть восьмая</H2>
+<HR/>
+<P>
+Лэй Шэнь передал Кулак Ра-дена и Оберег Высшего Хранителя талантливому кузнецу, Мастеру-кузнецу Дэнгу. Король Грозы приказал ему раскрыть тайны артефактов, но также предупредил ремесленника, что тот не должен присвоить их силу себе, иначе ему грозят тяжкие последствия.
+<BR/><BR/>
+Дэн пообещал Лэй Шэню, что будет следовать его приказам, но тайно замышлял ослушаться своего повелителя. Кузнец рассуждал, что если ему удастся найти способ использовать оружие и щит — то, чего не смог сделать Король Грозы, — он сможет сам захватить контроль над империей могу.
+<BR/><BR/>Пока Дэн возился с Кулаком Ра-дена, с неба сорвалась молния и ударила в него. Артефакт поглотил большую часть энергии, и это спасло кузнецу жизнь. 
+<BR/><BR/>
+Но Дэн не ушёл невредимым. Молния навсегда изуродовала его.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Fist of Ra-den, Part Eleven</H2> <HR/> <P> Though he was injured, Master Wan Snowdrift survived his encounter with the Fist of Ra-den. He and the other Shado-Pan feared that the weapon and its counterpart shield could do grave harm to the world if they fell into the wrong hands. To prevent this, they took the artifacts to Xuen, the White Tiger. <BR/><BR/> The White Tiger was one of the August Celestials, ancient and incredibly powerful creatures revered by the pandaren. Wise Xuen agreed with the Shado-Pan's assessment of the weapon and the shield. He secured them within his lair, the Temple of the White Tiger, where they would be safe. <BR/><BR/>Yet Xuen did not plan to keep them there forever. He knew the history of the artifacts. Though the mogu had used them for evil, the titan Aman'Thul had originally created them for good. <BR/><BR/> Xuen believed it was only a matter of time before a mortal arrived who was fit to wield the weapon and the shield for their intended purpose. <BR/><BR/> </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Кулак Ра-дена, часть одиннадцатая</H2>
+<HR/>
+<P>
+Несмотря на полученные ранения, Мастер Ван Снежный Сугроб выжил после встречи с Кулаком Ра-дена. Он и другие члены Теневой Панды опасались, что оружие и его парный щит могут нанести миру огромный вред, если попадут в чужие руки. Чтобы предотвратить это, они доставили артефакты Сюэню, Белому Тигру.
+<BR/><BR/>
+Белый Тигр был одним из Величественных Небесных существ, древних и невероятно могущественных созданий, почитаемых пандаренами. Мудрый Сюэн согласился с оценкой Теневой Панды относительно оружия и щита. Он надежно спрятал их в своём логове, Храме Белого Тигра, где они были в безопасности.
+<BR/><BR/>Но Сюэнь не собирался держать их там вечно. Он знал историю артефактов. Хотя могу применяли их во зло, титан Аман'Тул изначально создал их для добра. 
+<BR/><BR/>
+Сюэнь верил, что пройдёт время и придёт смертный, достойный владеть оружием и щитом по их первоначальному назначению.
+<BR/><BR/>
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">The Fist of Ra-den, Part Eleven</H2> <HR/> <P> Though he was injured, Master Wan Snowdrift survived his encounter with the Fist of Ra-den. He and the other Shado-Pan feared that the weapon and its counterpart shield could do grave harm to the world if they fell into the wrong hands. To prevent this, they took the artifacts to Xuen, the White Tiger. <BR/><BR/> The White Tiger was one of the August Celestials, ancient and incredibly powerful creatures revered by the pandaren. Wise Xuen agreed with the Shado-Pan's assessment of the weapon and the shield. He secured them within his lair, the Temple of the White Tiger, where they would be safe. <BR/><BR/> Yet Xuen did not plan to keep them there forever. He knew the history of the artifacts. Though the mogu had used them for evil, the titan Aman'Thul had originally created them for good. <BR/><BR/> Xuen believed it was only a matter of time before a mortal arrived who was fit to wield the weapon and the shield for their intended purpose. <BR/><BR/> </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Кулак Ра-дена, часть одиннадцатая</H2>
+<HR/>
+<P>
+Несмотря на полученные ранения, Мастер Ван Снежный Сугроб выжил после встречи с Кулаком Ра-дена. Он и другие члены Теневой Панды опасались, что оружие и его парный щит могут нанести миру огромный вред, если попадут в чужие руки. Чтобы предотвратить это, они доставили артефакты Сюэню, Белому Тигру.
+<BR/><BR/>
+Белый Тигр был одним из Величественных Небесных существ, древних и невероятно могущественных созданий, почитаемых пандаренами. Мудрый Сюэн согласился с оценкой Теневой Панды относительно оружия и щита. Он надежно спрятал их в своём логове, Храме Белого Тигра, где они были в безопасности.
+<BR/><BR/>Но Сюэнь не собирался держать их там вечно. Он знал историю артефактов. Хотя могу применяли их во зло, титан Аман'Тул изначально создал их для добра. 
+<BR/><BR/>
+Сюэнь верил, что пройдёт время и придёт смертный, достойный владеть оружием и щитом по их первоначальному назначению.
+<BR/><BR/>
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Doomhammer, Part Six</H2> <HR/> <P> From the writings of General Turalyon, recounting the battle between Orgrim Doomhammer and Lord Anduin Lothar: <BR/><BR/> "I drove my way through friend and foe alike in an effort to reach the two combatants. A massive blow from Orgrim crumpled Lothar's shield, but our leader answered with a fierce strike of his own, nearly rending the orc commander's breastplate. Orgrim tore his armor free even as Lothar discarded his shield. <BR/><BR/>"The two re-engaged, trading vicious blows. Punishment and pain were dealt and endured. Orgrim punched, forcing Lord Lothar back; the orc followed with an overhead swing that our leader attempted to block, but before my horrified eyes, the massive hammer clove through the mighty blade of Stormwind, smashing down into the helm of our beloved commander. <BR/><BR/> "With his broken blade and his final breath, Lord Lothar opened a gash across the chest of Orgrim. Then, the Lion of Azeroth fell, his life's essence draining out onto the battlefield." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Молот Рока, часть шестая</H2>
+<HR/>
+<P>
+Из записей генерала Туралиона, описывающих битву между Оргримом Молотом Рока и лордом Андуином Лотаром:
+<BR/><BR/>
+«Я пробивал себе путь сквозь друзей и врагов, стремясь добраться до двух противников. Мощный удар Оргрима погнул щит Лотара, но наш лидер ответил столь же яростным ударом, едва не разорвав нагрудник орочьего командира. Оргрим сорвал с себя доспех, в то время как Лотар отбросил свой щит.
+<BR/><BR/>«Они снова сошлись в бою, обмениваясь жестокими ударами. Они осыпали друг друга ударами, и каждый терпел боль. Оргрим ударил, отбросив лорда Лотара назад, а затем обрушил удар сверху. Наш лидер попытался блокировать его, но у меня на глазах, полных ужаса, массивный молот расколол могучий клинок Штормграда и вонзился в шлем нашего любимого командира.
+<BR/><BR/>
+«С разбитым клинком и последним вздохом лорд Лотар рассёк грудь Оргрима. Затем Лев Азерота пал, его жизнь угасла на поле боя.
+»</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Doomhammer, Part Six</H2> <HR/> <P> From the writings of General Turalyon, recounting the battle between Orgrim Doomhammer and Lord Anduin Lothar: <BR/><BR/> "I drove my way through friend and foe alike in an effort to reach the two combatants. A massive blow from Orgrim crumpled Lothar's shield, but our leader answered with a fierce strike of his own, nearly rending the orc commander's breastplate. Orgrim tore his armor free even as Lothar discarded his shield. <BR/><BR/> "The two re-engaged, trading vicious blows. Punishment and pain were dealt and endured. Orgrim punched, forcing Lord Lothar back; the orc followed with an overhead swing that our leader attempted to block, but before my horrified eyes, the massive hammer clove through the mighty blade of Stormwind, smashing down into the helm of our beloved commander. <BR/><BR/> "With his broken blade and his final breath, Lord Lothar opened a gash across the chest of Orgrim. Then, the Lion of Azeroth fell, his life's essence draining out onto the battlefield." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Молот Рока, часть шестая</H2>
+<HR/>
+<P>
+Из записей генерала Туралиона, описывающих битву между Оргримом Молотом Рока и лордом Андуином Лотаром:
+<BR/><BR/>
+«Я пробивал себе путь сквозь друзей и врагов, стремясь добраться до двух противников. Мощный удар Оргрима погнул щит Лотара, но наш лидер ответил столь же яростным ударом, едва не разорвав нагрудник орочьего командира. Оргрим сорвал с себя доспех, в то время как Лотар отбросил свой щит.
+<BR/><BR/>«Они снова сошлись в бою, обмениваясь жестокими ударами. Они осыпали друг друга ударами, и каждый терпел боль. Оргрим ударил, отбросив лорда Лотара назад, а затем обрушил удар сверху. Наш лидер попытался блокировать его, но у меня на глазах, полных ужаса, массивный молот расколол могучий клинок Штормграда и вонзился в шлем нашего любимого командира.
+<BR/><BR/>
+«С разбитым клинком и последним вздохом лорд Лотар рассёк грудь Оргрима. Затем Лев Азерота пал, его жизнь угасла на поле боя.
+»</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Sharas'dal, Scepter of Tides, Part Five</H2> <HR/> <P> An excerpt from Glory to the Queen Born of Stars: <BR/><BR/> "Of the wonders our queen brought to this world, perhaps none was so great as Lathar'Lazal. As masons constructed the temple, Azshara shaped the waters around it with the Scepter of Tides. She spoke the names of the rivers and the seas, and they moved at her command. Salt water from the roaring ocean and fresh water from the mountain streams trickled to Azshara's side. With the flick of her wrist, the queen partitioned them into great lakes that hugged Lathar'Lazal's sturdy foundation. <BR/><BR/>"Creatures of all kinds populated these waters, and they were at Azshara's beck and call. Whenever she walked the bridges of Lathar'Lazal, nearby schools of exotic fish would array themselves in colorful patterns. She even kept a colossal sea giant bound to one of the lakes. She used her scepter to make him perform tricks and feats of strength, much to the delight of the watching Highborne. Curious night elves from the far corners of the empire journeyed to Lathar'Lazal to study the mythical creature and his habits." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Шарас'дал, Скипетр приливов, часть пятая</H2>
+<HR/>
+<P>
+Фрагмент из «Слава Королеве, рождённой из звёзд»:
+<BR/><BR/>
+"Среди чудес, которые наша королева принесла в этот мир, пожалуй, ни одно не было столь великим, как Латар'Лазал. Пока каменотёсы возводили храм, Азшара формировала воды вокруг него Скипетром приливов. Она произносила имена рек и морей, и они двигались по её команде. Солёная вода ревущего океана и пресная вода горных ручейков стекались к ногам Азшары. Одним взмахом руки королева разделила их на великие озёра, обнимающие прочный фундамент Латар'Лазала.
+<BR/><BR/>"Существа всех видов населяли эти воды, и все они подчинялись воле Азшары. Когда она проходила по мостам Латар'Лазала, стайки диковинных рыб поблизости выстраивались в пёстрые узоры. Она даже держала в одном из озёр огромного морского великана. С помощью скипетра она заставляла его показывать трюки и силу, к великой радости Высокорожденных, наблюдавших за этим. Любопытные ночные эльфы со всех концов империи стекались в Латар'Лазал, чтобы изучить мифическое существо и его повадки."
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Sharas'dal, Scepter of Tides, Part Five</H2> <HR/> <P> An excerpt from Glory to the Queen Born of Stars: <BR/><BR/> "Of the wonders our queen brought to this world, perhaps none was so great as Lathar'Lazal. As masons constructed the temple, Azshara shaped the waters around it with the Scepter of Tides. She spoke the names of the rivers and the seas, and they moved at her command. Salt water from the roaring ocean and fresh water from the mountain streams trickled to Azshara's side. With the flick of her wrist, the queen partitioned them into great lakes that hugged Lathar'Lazal's sturdy foundation. <BR/><BR/> "Creatures of all kinds populated these waters, and they were at Azshara's beck and call. Whenever she walked the bridges of Lathar'Lazal, nearby schools of exotic fish would array themselves in colorful patterns. She even kept a colossal sea giant bound to one of the lakes. She used her scepter to make him perform tricks and feats of strength, much to the delight of the watching Highborne. Curious night elves from the far corners of the empire journeyed to Lathar'Lazal to study the mythical creature and his habits." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Шарас'дал, Скипетр приливов, часть пятая</H2>
+<HR/>
+<P>
+Фрагмент из «Слава Королеве, рождённой из звёзд»:
+<BR/><BR/>
+"Среди чудес, которые наша королева принесла в этот мир, пожалуй, ни одно не было столь великим, как Латар'Лазал. Пока каменотёсы возводили храм, Азшара формировала воды вокруг него Скипетром приливов. Она произносила имена рек и морей, и они двигались по её команде. Солёная вода ревущего океана и пресная вода горных ручейков стекались к ногам Азшары. Одним взмахом руки королева разделила их на великие озёра, обнимающие прочный фундамент Латар'Лазала.
+<BR/><BR/>"Существа всех видов населяли эти воды, и все они подчинялись воле Азшары. Когда она проходила по мостам Латар'Лазала, стайки диковинных рыб поблизости выстраивались в пёстрые узоры. Она даже держала в одном из озёр огромного морского великана. С помощью скипетра она заставляла его показывать трюки и силу, к великой радости Высокорожденных, наблюдавших за этим. Любопытные ночные эльфы со всех концов империи стекались в Латар'Лазал, чтобы изучить мифическое существо и его повадки."
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Sharas'dal, Scepter of Tides, Part Eight</H2> <HR/> <P> The War of the Ancients ended in catastrophe. Azshara's hubris and abuse of power would lead to the destruction of the Well of Eternity. The enormous lake buckled in upon itself, eventually igniting a monstrous explosion that shattered the world's surface. <BR/><BR/> Azshara watched these events unfold from her broken palace. She refused to believe that her dreams of paradise were dead, that the world she had once cradled in her palms was coming apart beneath her feet. Many of the Highborne were just as delusional as the queen, and they remained at her side. <BR/><BR/>As the ocean roared in to fill the void left by the destroyed Well of Eternity, Azshara raised Sharas'dal high. She wove a magical shield around herself and the Highborne, saving them from being crushed by the colossal waves. <BR/><BR/> But it was only a momentary reprieve. The howling ocean soon swallowed the queen, Sharas'dal, and her followers. <BR/><BR/> Then it sucked them down and down into darkness. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Шарас'дал, Скипетр приливов, часть восьмая</H2>
+<HR/>
+<P>
+Война Древних завершилась катастрофой. Гордыня Азшары и злоупотребление властью привели к разрушению Источника Вечности. Огромное озеро сжалось в себе, в конечном итоге вызвав монструальный взрыв, который разбил поверхность мира.
+<BR/><BR/>
+Азшара наблюдала за разворачивающимися событиями из своего разрушенного дворца. Она отказывалась верить, что её мечты о рае умерли, что мир, который она когда‑то держала в ладонях, разваливается под её ногами. Многие из Высокородных разделяли заблуждения королевы и остались рядом с ней.
+<BR/><BR/>Когда океан с ревом хлынул в пустоту, оставшуюся от разрушенного Колодца Вечности, Азшара высоко подняла Шарас'дал. Она сплела вокруг себя и Высокорожденных магический щит, и их не раздавило исполинскими волнами. 
+<BR/><BR/>
+Но это была лишь краткая отсрочка. Воющий океан вскоре поглотил королеву, Шарас'дал и ее последователей. 
+<BR/><BR/>
+А затем утянул их все вниз и вниз, во тьму.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Sharas'dal, Scepter of Tides, Part Eight</H2> <HR/> <P> The War of the Ancients ended in catastrophe. Azshara's hubris and abuse of power would lead to the destruction of the Well of Eternity. The enormous lake buckled in upon itself, eventually igniting a monstrous explosion that shattered the world's surface. <BR/><BR/> Azshara watched these events unfold from her broken palace. She refused to believe that her dreams of paradise were dead, that the world she had once cradled in her palms was coming apart beneath her feet. Many of the Highborne were just as delusional as the queen, and they remained at her side. <BR/><BR/> As the ocean roared in to fill the void left by the destroyed Well of Eternity, Azshara raised Sharas'dal high. She wove a magical shield around herself and the Highborne, saving them from being crushed by the colossal waves. <BR/><BR/> But it was only a momentary reprieve. The howling ocean soon swallowed the queen, Sharas'dal, and her followers. <BR/><BR/> Then it sucked them down and down into darkness. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Шарас'дал, Скипетр приливов, часть восьмая</H2>
+<HR/>
+<P>
+Война Древних завершилась катастрофой. Гордыня Азшары и злоупотребление властью привели к разрушению Источника Вечности. Огромное озеро сжалось в себе, в конечном итоге вызвав монструальный взрыв, который разбил поверхность мира.
+<BR/><BR/>
+Азшара наблюдала за разворачивающимися событиями из своего разрушенного дворца. Она отказывалась верить, что её мечты о рае умерли, что мир, который она когда‑то держала в ладонях, разваливается под её ногами. Многие из Высокородных разделяли заблуждения королевы и остались рядом с ней.
+<BR/><BR/>Когда океан с ревом хлынул в пустоту, оставшуюся от разрушенного Колодца Вечности, Азшара высоко подняла Шарас'дал. Она сплела вокруг себя и Высокорожденных магический щит, и их не раздавило исполинскими волнами. 
+<BR/><BR/>
+Но это была лишь краткая отсрочка. Воющий океан вскоре поглотил королеву, Шарас'дал и ее последователей. 
+<BR/><BR/>
+А затем утянул их все вниз и вниз, во тьму.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Sharas'dal, Scepter of Tides, Part Nine</H2> <HR/> <P> From a fragmented text called The Song of Scales, author unknown: <BR/><BR/> "They drifted into the abyss, but Azshara and her Highborne remained unbroken. <BR/><BR/> "The darkness around them was absolute, and so the queen willed Sharas'dal to bring them light. It did. <BR/><BR/> "Azshara's and the Highborne's blood ran cold, and so the queen willed Sharas'dal to warm them. It did. <BR/><BR/> "Their lungs burned for air, and so the queen willed Sharas'dal to let them breathe the water... but it did not. The scepter could not save them. Oblivion spread its arms and beckoned the desperate Highborne. <BR/><BR/>"As the ocean crushed the life from their bodies, ancient creatures stirred in the darkness. Their whispers flowed through the currents. Their powers wrapped tight around the queen and her servants. <BR/><BR/> "The Highborne became something new. Something more. <BR/><BR/> "A fleece of scales shimmered over their skin. Tails thrashed against the currents. The unknown entities made the queen and her followers one with the sea... they made them into the naga." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Шарас'дал, Скипетр приливов, часть девятая</H2>
+<HR/>
+<P>
+Из фрагментированного текста «Песнь Чешуи», автор неизвестен:
+<BR/><BR/>
+«Их уносило в бездну, но Азшара и её Высокорожденные остались непоколебимыми.
+<BR/><BR/>
+Тьма вокруг них была абсолютной, и потому королева повелела Шарас'далу принести им свет. И тот повиновался.
+<BR/><BR/>
+Кровь Азшары и Высокорожденных застыла в жилах, и потому королева повелела Шарас'далу согреть их. И тот повиновался.
+<BR/><BR/>
+Их лёгкие горели от нехватки воздуха, и потому королева повелела Шарас'далу позволить им дышать водой... но тот не смог. Скипетр не мог спасти их. Забвение раскинуло свои объятия и звало отчаявшихся Высокорожденных.
+<BR/><BR/>«Когда океан выжимал жизнь из их тел, древние существа зашевелились во тьме. Их шёпот струился по течениям. Их силы плотно обвились вокруг королевы и ее слуг.
+<BR/><BR/>
+"Высокорожденные превратились во что‑то новое. Во что‑то большее.
+<BR/><BR/>
+"Покрытая чешуёй шерсть мерцала на их коже. Хвосты извивались в течениях. Неизвестные существа сделали королеву и её последователей единым с морем… они превратили их в нага.
+"</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Sharas'dal, Scepter of Tides, Part Nine</H2> <HR/> <P> From a fragmented text called The Song of Scales, author unknown: <BR/><BR/> "They drifted into the abyss, but Azshara and her Highborne remained unbroken. <BR/><BR/> "The darkness around them was absolute, and so the queen willed Sharas'dal to bring them light. It did. <BR/><BR/> "Azshara's and the Highborne's blood ran cold, and so the queen willed Sharas'dal to warm them. It did. <BR/><BR/> "Their lungs burned for air, and so the queen willed Sharas'dal to let them breathe the water... but it did not. The scepter could not save them. Oblivion spread its arms and beckoned the desperate Highborne. <BR/><BR/> "As the ocean crushed the life from their bodies, ancient creatures stirred in the darkness. Their whispers flowed through the currents. Their powers wrapped tight around the queen and her servants. <BR/><BR/> "The Highborne became something new. Something more. <BR/><BR/> "A fleece of scales shimmered over their skin. Tails thrashed against the currents. The unknown entities made the queen and her followers one with the sea... they made them into the naga." </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Шарас'дал, Скипетр приливов, часть девятая</H2>
+<HR/>
+<P>
+Из фрагментированного текста «Песнь Чешуи», автор неизвестен:
+<BR/><BR/>
+«Их уносило в бездну, но Азшара и её Высокорожденные остались непоколебимыми.
+<BR/><BR/>
+Тьма вокруг них была абсолютной, и потому королева повелела Шарас'далу принести им свет. И тот повиновался.
+<BR/><BR/>
+Кровь Азшары и Высокорожденных застыла в жилах, и потому королева повелела Шарас'далу согреть их. И тот повиновался.
+<BR/><BR/>
+Их лёгкие горели от нехватки воздуха, и потому королева повелела Шарас'далу позволить им дышать водой... но тот не смог. Скипетр не мог спасти их. Забвение раскинуло свои объятия и звало отчаявшихся Высокорожденных.
+<BR/><BR/>«Когда океан выжимал жизнь из их тел, древние существа зашевелились во тьме. Их шёпот струился по течениям. Их силы плотно обвились вокруг королевы и ее слуг.
+<BR/><BR/>
+"Высокорожденные превратились во что‑то новое. Во что‑то большее.
+<BR/><BR/>
+"Покрытая чешуёй шерсть мерцала на их коже. Хвосты извивались в течениях. Неизвестные существа сделали королеву и её последователей единым с морем… они превратили их в нага.
+"</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Sharas'dal, Scepter of Tides, Part Eleven</H2> <HR/> <P> It was not long before the naga sea witches learned to harness Sharas'dal as Azshara had. With a swipe of the scepter, they drove thousands of aquatic predators into a frenzy and unleashed them against troublesome sea giants. With a whispered incantation, they boiled Kvaldir raiders from the inside out and scattered their remains to the currents. <BR/><BR/> When the sea witches were not wielding Sharas'dal, Azshara would often carry it at her side and reminisce about times long past. She still remembered Lord Xavius's promise: so long as she kept the scepter close, it would bring her prosperity and great power. <BR/><BR/>The queen had lost much, but she was not dead. Far from it. In her heart, she knew that one day her empire under the sea would eclipse even that of the ancient night elves. One day, the world would be hers again, and she would not let it slip through her fingers a second time. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Шарас'дал, Скипетр приливов, часть одиннадцатая</H2>
+<HR/>
+<P>
+Вскоре морские ведьмы-наги научились использовать Шарас'дал так же, как Азшара. Одним взмахом скипетра они приводили в бешенство тысячи водных хищников и направляли их против назойливых морских великанов. Шёпотом произнесённое заклинание закипало изнутри, превращая кальдирских налётчиков в пар, а их останки уносило течениями.
+<BR/><BR/>
+Когда морские ведьмы не использовали Шарас'дал, Азшара часто носила его при себе и вспоминала давно минувшие времена. Она всё ещё помнила обещание лорда Ксавия: пока она держала скипетр рядом, он принесёт ей процветание и великую власть.
+<BR/><BR/>Королева потеряла многое, но не умерла. Далеко не так. В душе она знала: однажды её империя под морем затмит даже империю древних ночных эльфов. Однажды мир снова будет её, и она не даст ему ускользнуть во второй раз.
+</P>
+</BODY></HTML><HTML><BODY> <H2 align="center">Sharas'dal, Scepter of Tides, Part Eleven</H2> <HR/> <P> It was not long before the naga sea witches learned to harness Sharas'dal as Azshara had. With a swipe of the scepter, they drove thousands of aquatic predators into a frenzy and unleashed them against troublesome sea giants. With a whispered incantation, they boiled Kvaldir raiders from the inside out and scattered their remains to the currents. <BR/><BR/> When the sea witches were not wielding Sharas'dal, Azshara would often carry it at her side and reminisce about times long past. She still remembered Lord Xavius's promise: so long as she kept the scepter close, it would bring her prosperity and great power. <BR/><BR/> The queen had lost much, but she was not dead. Far from it. In her heart, she knew that one day her empire under the sea would eclipse even that of the ancient night elves. One day, the world would be hers again, and she would not let it slip through her fingers a second time. </P> </BODY></HTML><HTML><BODY>
+<H2 align="center">Шарас'дал, Скипетр приливов, часть одиннадцатая</H2>
+<HR/>
+<P>
+Вскоре морские ведьмы-наги научились использовать Шарас'дал так же, как Азшара. Одним взмахом скипетра они приводили в бешенство тысячи водных хищников и направляли их против назойливых морских великанов. Шёпотом произнесённое заклинание закипало изнутри, превращая кальдирских налётчиков в пар, а их останки уносило течениями.
+<BR/><BR/>
+Когда морские ведьмы не использовали Шарас'дал, Азшара часто носила его при себе и вспоминала давно минувшие времена. Она всё ещё помнила обещание лорда Ксавия: пока она держала скипетр рядом, он принесёт ей процветание и великую власть.
+<BR/><BR/>Королева потеряла многое, но не умерла. Далеко не так. В душе она знала: однажды её империя под морем затмит даже империю древних ночных эльфов. Однажды мир снова будет её, и она не даст ему ускользнуть во второй раз.
+</P>
+</BODY></HTML>
 ]==])
