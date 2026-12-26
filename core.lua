@@ -208,11 +208,25 @@ ns.CollectAddonTitles = CollectAddonTitles
 
 -- Имя персонажа нужно и для поиска (сервер подставляет его вместо $N/$n),
 -- и для показа перевода (в русском тексте токен надо заменить обратно на имя).
-local function PlayerName()
+-- Имя кэшируем: UnitName("player") звался на каждом промахе перевода, а имя
+-- в течение сессии не меняется. До входа в мир (имя ещё неизвестно) пробуем снова.
+local playerName = nil
+local playerNameKnown = false
+local playerNameFunc = nil
+local function RawPlayerName()
   if type(_G.UnitName) ~= "function" then return nil end
   local ok, name = pcall(_G.UnitName, "player")
   if ok and type(name) == "string" and name ~= "" then return name end
   return nil
+end
+local function PlayerName()
+  local fn = _G.UnitName
+  if not playerNameKnown or fn ~= playerNameFunc then
+    playerName = RawPlayerName()
+    playerNameFunc = fn
+    if playerName then playerNameKnown = true end
+  end
+  return playerName
 end
 
 local function FormatOut(s)
@@ -259,11 +273,31 @@ local function CheckQuoted(s)
   return nil
 end
 
+-- Быстрый отказ: в строке нет ничего, что меняет Canonical ($, |, переводы строки,
+-- табы, двойные и краевые пробелы), значит Canonical(text) == text и промежуточных
+-- вариантов нет. Экономит 5 gsub + match на каждом промахе перевода.
+local function IsPlain(s)
+  if s:find("[%$|\r\n\t]") then return false end
+  if s:find("  ", 1, true) then return false end
+  if s:sub(1, 1) == " " or s:sub(-1) == " " then return false end
+  return true
+end
+
 local function Lookup(text)
   local key, hit = Check(text)
   if hit then return key, hit end
   key, hit = CheckQuoted(text)
   if hit then return key, hit end
+  local len = #text
+  if IsPlain(text) then
+    -- Длинный текст всё ещё может совпасть без пробелов (склеенные страницы).
+    if len > 200 then
+      local flat = text:gsub("%s+", "")
+      hit = dict["\0" .. flat]
+      if hit then return "\0" .. flat, hit end
+    end
+    return nil
+  end
   local canon = Canonical(text)
   if canon ~= text then
     key, hit = Check(canon)
@@ -285,7 +319,7 @@ local function Lookup(text)
   end
   -- Страница книги склеена из нескольких кусков: пробелы и переводы строки могут
   -- отличаться. Сравниваем без пробелов — для длинных текстов это безопасно.
-  if #text > 200 then
+  if len > 200 then
     local flat = canon:gsub("%s+", "")
     hit = dict["\0" .. flat]
     if hit then return "\0" .. flat, hit end
@@ -372,9 +406,39 @@ function ns.Translate(text)
   return nil
 end
 
+-- Последний обработанный текст каждого элемента (слабая таблица, ключи — рамки).
+-- Повторный обход с тем же текстом не зовёт Translate и SetText: подсказка и трекер
+-- за секунду обходятся десятки раз, а текст у них чаще всего не меняется.
+local lastText = setmetatable({}, { __mode = "k" })
+
+-- Обход списка детей/регионов без промежуточной таблицы: в 7.3.5 GetChildren() и
+-- GetRegions() возвращают значения списком, поэтому select(i, ...) вместо { ... }.
+local walk
+local function walkList(depth, ...)
+  local changed = false
+  local n = select("#", ...)
+  for i = 1, n do
+    if walk((select(i, ...)), depth) then changed = true end
+  end
+  return changed
+end
+
+-- Переводит текст элемента, если он изменился с прошлого раза.
+local function SetTranslated(region, txt)
+  if lastText[region] == txt then return false end
+  local ru = ns.Translate(txt)
+  if ru then
+    region:SetText(ru)
+    lastText[region] = ru
+    return true
+  end
+  lastText[region] = txt
+  return false
+end
+
 -- Обход видимых элементов интерфейса: всё, что совпало со словарём, показываем по-русски.
 -- Возвращает true, если текст в этой ветке изменился.
-local function walk(region, depth)
+walk = function(region, depth)
   if not region or depth > 14 then return false end
   -- pcall: у защищённых рамок (нитры, юнитфреймы) клиент отвечает ошибкой
   -- "Attempt to access forbidden object from code tainted by an AddOn".
@@ -390,8 +454,7 @@ local function walk(region, depth)
     local nm = region.GetName and region:GetName()
     local txt = region.GetText and region:GetText()
     if txt and #txt > 40 and not (nm and (nm:find("Chat") or nm:find("Macro") or nm:find("Search"))) then
-      local ru = ns.Translate(txt)
-      if ru then region:SetText(ru); changed = true end
+      if SetTranslated(region, txt) then changed = true end
     end
     return changed
   end
@@ -401,15 +464,9 @@ local function walk(region, depth)
   -- Книги и таблички рисует SimpleHTML: он разбирает HTML на части и держит текст сам.
   if objType == "SimpleHTML" then
     local txt = region.GetText and region:GetText()
-    if txt then
-      local ru = ns.Translate(txt)
-      if ru then region:SetText(ru); changed = true end
-    end
+    if txt and SetTranslated(region, txt) then changed = true end
     if region.GetRegions then
-      local parts = { region:GetRegions() }
-      for i = 1, #parts do
-        if walk(parts[i], depth + 1) then changed = true end
-      end
+      if walkList(depth + 1, region:GetRegions()) then changed = true end
     end
     return changed
   end
@@ -417,22 +474,13 @@ local function walk(region, depth)
   -- Обёрнутые Hyperlinks внутри SimpleHTML приходят кусками — ищем перевод по обрезке.
   if objType == "FontString" then
     local txt = region.GetText and region:GetText()
-    if txt then
-      local ru = ns.Translate(txt)
-      if ru then region:SetText(ru); changed = true end
-    end
+    if txt and SetTranslated(region, txt) then changed = true end
     return changed
   end
 
   if region.GetChildren then
-    local kids = { region:GetChildren() }
-    for i = 1, #kids do
-      if walk(kids[i], depth + 1) then changed = true end
-    end
-    local regions = { region:GetRegions() }
-    for i = 1, #regions do
-      if walk(regions[i], depth + 1) then changed = true end
-    end
+    if walkList(depth + 1, region:GetChildren()) then changed = true end
+    if walkList(depth + 1, region:GetRegions()) then changed = true end
   end
   return changed
 end
@@ -974,6 +1022,9 @@ for i = 1, #FRAME_EVENTS do driver:RegisterEvent(FRAME_EVENTS[i]) end
 driver:SetScript("OnEvent", function(self, event, arg1)
   if event == "PLAYER_LOGIN" then
     CollectAddonTitles()
+    playerName = RawPlayerName()
+    playerNameFunc = _G.UnitName
+    playerNameKnown = playerName ~= nil
     for i = 1, #CHAT_EVENTS do
       ChatFrame_AddMessageEventFilter(CHAT_EVENTS[i], ChatFilter)
     end

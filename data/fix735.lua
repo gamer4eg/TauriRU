@@ -34,3 +34,16 @@ ns.Add(ASTORIL_2, ASTORIL_2_RU, "quests")
 ns.Add(ASTORIL_3, ASTORIL_3_RU, "quests")
 ns.Add(ASTORIL_1 .. " " .. ASTORIL_2 .. " " .. ASTORIL_3,
     ASTORIL_1_RU .. " " .. ASTORIL_2_RU .. " " .. ASTORIL_3_RU, "quests")
+
+-- Задание 44057 «"Благородное" занятие» (Омнурон): прогресс и завершение.
+-- В снимке TDB 735 строк задания 44057 в quest_request_items и quest_offer_reward нет,
+-- английские тексты взяты с Warcraft Wiki / Wowpedia.
+ns.Add("Have your champions discovered anything about the fox hunt?",
+    "Твои защитники уже что-нибудь выяснили об охоте на лис?", "quests")
+local NOBLE_DONE_1 = "Yes, its all here, the location of the hunt for Volpin."
+local NOBLE_DONE_2 = "I'm sure there are better uses for a wonderful creature such as he than a pelt on some Noble's shoulders, don't you agree?"
+local NOBLE_DONE_1_RU = "Да, здесь всё: и место, где начнётся охота на Волпина."
+local NOBLE_DONE_2_RU = "Уверен, такому замечательному существу, как он, найдётся применение получше, чем шкура на плечах какого-нибудь аристократа, ты не согласен?"
+ns.Add(NOBLE_DONE_1 .. " " .. NOBLE_DONE_2, NOBLE_DONE_1_RU .. " " .. NOBLE_DONE_2_RU, "quests")
+ns.Add((NOBLE_DONE_1:gsub("its", "it's")) .. " " .. NOBLE_DONE_2,
+    NOBLE_DONE_1_RU .. " " .. NOBLE_DONE_2_RU, "quests")

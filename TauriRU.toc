@@ -37,9 +37,11 @@ data/chat.lua
 data/fix735.lua
 data/gameobjects.lua
 data/gossip.lua
+data/hunru.lua
 data/itemdesc.lua
 data/itemnames.lua
 data/keynames.lua
 data/linknames.lua
 data/npc_text.lua
 data/quests.lua
+data/questtext.lua
